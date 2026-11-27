@@ -45,6 +45,11 @@ export async function generateMetadata({
       canonical: `${SITE_URL}/${locale}`,
       languages: languageAlternates(""),
     },
+    // Set these in the hosting environment to verify the site with search engines.
+    verification: {
+      google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+      other: process.env.BING_SITE_VERIFICATION ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } : undefined,
+    },
     robots: shouldIndex
       ? { index: true, follow: true, googleBot: { index: true, follow: true } }
       : { index: false, follow: false, googleBot: { index: false, follow: false } },

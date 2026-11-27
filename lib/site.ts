@@ -26,9 +26,11 @@ export const ROUTES = [
 
 /** Build the hreflang alternates map for a given route across every locale. */
 export function languageAlternates(route: string): Record<string, string> {
-  return Object.fromEntries(
-    locales.map((locale) => [locale, `${SITE_URL}/${locale}${route}`]),
-  );
+  return {
+    ...Object.fromEntries(locales.map((locale) => [locale, `${SITE_URL}/${locale}${route}`])),
+    // Visitors whose language we do not offer are sent to the English page.
+    'x-default': `${SITE_URL}/en${route}`,
+  };
 }
 
 export { locales };

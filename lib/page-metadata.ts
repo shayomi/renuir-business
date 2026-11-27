@@ -12,6 +12,8 @@ const pages: Record<string, [string, string, string, string]> = {
 };
 const legalNamespaces: Record<string, string> = {'/privacy':'legal.privacy', '/terms':'legal.terms', '/cookies':'legal.cookies', '/accessibility':'legal.accessibility', '/imprint':'legal.imprint'};
 
+const shareImage = (locale: string) => ({ url: `${SITE_URL}/${locale}/opengraph-image`, width: 1200, height: 630, alt: 'Renuir: lost and found app' });
+
 export async function pageMetadata(locale: string, route: string): Promise<Metadata> {
   const german = locale === 'de';
   const entry = pages[route];
@@ -24,6 +26,7 @@ export async function pageMetadata(locale: string, route: string): Promise<Metad
   }
   const url = `${SITE_URL}/${locale}${route}`;
   return {metadataBase:new URL(SITE_URL), title, description, alternates: {canonical:url, languages:languageAlternates(route)},
-    openGraph:{title:`${title} | Renuir`, description, url, locale, type:'website', siteName:'Renuir'},
-    twitter:{title:`${title} | Renuir`, description, card:'summary_large_image'}};
+    // A page that sets its own Open Graph block drops the inherited share image, so name it here.
+    openGraph:{title:`${title} | Renuir`, description, url, locale, type:'website', siteName:'Renuir', images:[shareImage(locale)]},
+    twitter:{title:`${title} | Renuir`, description, card:'summary_large_image', images:[shareImage(locale).url]}};
 }
