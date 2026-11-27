@@ -40,7 +40,7 @@ export function homeStructuredData(locale: Locale, faqItems: { q: string; a: str
     legalName: 'Renuir UG (haftungsbeschränkt)', url: `${SITE_URL}/`, email: 'info@renuir.com',
     logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon`, width: 512, height: 512 },
     address: { '@type': 'PostalAddress', streetAddress: 'Hönower Wiesenweg 57', postalCode: '10318', addressLocality: 'Berlin', addressCountry: 'DE' },
-    sameAs: ['https://www.linkedin.com/company/renuir', appStoreLinks.google, appStoreLinks.apple].filter(Boolean) };
+    sameAs: ['https://www.linkedin.com/company/renuir', 'https://www.instagram.com/myrenuirapp', 'https://x.com/renuirug', appStoreLinks.google, appStoreLinks.apple].filter(Boolean) };
   const website = { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: 'Renuir', alternateName: ['Renuir Lost & Found', 'Renuir App'], url: `${SITE_URL}/`, inLanguage: locale,
     publisher: { '@id': `${SITE_URL}/#organization` } };
   const installUrls = [appStoreLinks.google, appStoreLinks.apple].filter(Boolean);
