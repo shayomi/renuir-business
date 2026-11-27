@@ -1,22 +1,19 @@
+import { ArrowRight } from "lucide-react";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { Button } from "@/components/ui/button";
 
-export default function NotFound() {
+export default async function NotFound() {
+  const t = await getTranslations("errors");
   return (
-    <main className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center">
-      <span className="font-mono text-[13px] font-medium uppercase tracking-[0.18em] text-primary">
-        404
-      </span>
-      <h1 className="mt-4 text-3xl font-medium tracking-tight text-foreground sm:text-4xl">
-        This page could not be found.
-      </h1>
-      <p className="mt-3 max-w-md text-[16px] text-muted-foreground">
-        The page you are looking for does not exist or may have moved.
-      </p>
-      <Link href="/" className="mt-8">
-        <Button size="lg" className="rounded-full">
-          Back to home
-        </Button>
+    <main id="main-content" className="shell flex min-h-[100dvh] flex-col justify-center py-36">
+      <p className="text-[clamp(4.5rem,14vw,10rem)] font-medium leading-none tracking-[-0.04em] text-brand-ink">404</p>
+      <h1 className="t-h2 mt-8 max-w-[18ch]">{t("notFoundTitle")}</h1>
+      <p className="t-lede mt-5 max-w-md">{t("notFoundBody")}</p>
+      <Link href="/" className="btn btn-brand btn-arrow mt-9 w-fit ps-6">
+        {t("backHome")}
+        <span className="disc">
+          <ArrowRight aria-hidden className="flip-rtl size-4" strokeWidth={1.75} />
+        </span>
       </Link>
     </main>
   );

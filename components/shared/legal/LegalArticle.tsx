@@ -50,7 +50,6 @@ export function LegalArticle({
       while (seen.has(id)) id = `${base}-${i++}`;
       seen.add(id);
       h.id = id;
-      h.classList.add("scroll-mt-28");
       return { id, text: h.textContent ?? "" };
     });
     setToc(items);
@@ -69,45 +68,33 @@ export function LegalArticle({
   }, [children]);
 
   return (
-    <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-12">
+    <div className="pt-10 sm:pt-14 lg:grid lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-16">
       <div>
-        <div
-          ref={articleRef}
-          className="legal-prose prose max-w-[70ch] prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-foreground prose-h2:text-[1.375rem] prose-p:text-muted-foreground prose-p:leading-[1.75] prose-li:text-muted-foreground prose-li:leading-[1.7] prose-li:my-1.5 prose-a:text-primary prose-a:font-medium prose-a:no-underline hover:prose-a:underline prose-strong:text-foreground dark:prose-invert"
-        >
+        <div ref={articleRef} className="prose-renuir">
           {children}
         </div>
 
         {disclaimer ? (
-          <aside
-            role="note"
-            className="shadow-soft mt-16 max-w-[70ch] rounded-2xl border border-border bg-muted/40 p-6"
-          >
-            <p className="text-sm leading-relaxed text-muted-foreground">
-              {disclaimer}
-            </p>
+          <aside role="note" className="mt-16 max-w-[68ch] rounded-[1.75rem] bg-sunken p-7">
+            <p className="t-small">{disclaimer}</p>
           </aside>
         ) : null}
       </div>
 
       {toc.length > 1 && (
-        <nav
-          aria-label={onThisPageLabel}
-          className="hidden lg:block"
-        >
-          <div className="sticky top-28 pt-1">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-              {onThisPageLabel}
-            </p>
-            <ul className="space-y-2.5 border-l border-border">
+        <nav aria-label={onThisPageLabel} className="hidden lg:block">
+          <div className="sticky top-28">
+            <p className="text-sm font-medium text-ink-3">{onThisPageLabel}</p>
+            <ul className="mt-4 space-y-1">
               {toc.map((item) => (
                 <li key={item.id}>
                   <a
                     href={`#${item.id}`}
-                    className={`-ml-px block border-l-2 pl-4 text-sm leading-snug transition-colors ${
+                    aria-current={activeId === item.id ? "location" : undefined}
+                    className={`block rounded-lg px-3 py-2 text-[0.9375rem] leading-snug transition-colors duration-300 ${
                       activeId === item.id
-                        ? "border-primary font-medium text-foreground"
-                        : "border-transparent text-muted-foreground hover:border-border hover:text-foreground"
+                        ? "bg-surface font-medium text-ink ring-1 ring-line"
+                        : "text-ink-2 hover:text-ink"
                     }`}
                   >
                     {item.text}

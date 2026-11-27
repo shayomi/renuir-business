@@ -1,10 +1,9 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { Button } from "@/components/ui/button";
-import { Cookie, X, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const CONSENT_KEY = "renuir-cookie-consent";
@@ -34,24 +33,27 @@ function storeConsent(consent: ConsentState) {
 
 export function CookieConsent() {
   const t = useTranslations("cookies.banner");
+  const policy = useTranslations("legal.cookies");
   const [visible, setVisible] = useState(false);
   const [showDetails, setShowDetails] = useState(false);
   const [analytics, setAnalytics] = useState(false);
   const [functional, setFunctional] = useState(false);
   const [closing, setClosing] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const returnFocus = useRef<HTMLElement | null>(null);
 
+  // Show on the first frame after hydration when no choice is stored yet.
   useEffect(() => {
-    const stored = getStoredConsent();
-    if (!stored) {
-      const timer = setTimeout(() => setVisible(true), 800);
-      return () => clearTimeout(timer);
-    }
+    if (getStoredConsent()) return;
+    const frame = requestAnimationFrame(() => setVisible(true));
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   // Allow a "Cookie settings" control (e.g. in the footer) to reopen the banner
   // so visitors can review or withdraw consent at any time.
   useEffect(() => {
     const open = () => {
+      returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       const stored = getStoredConsent();
       setAnalytics(stored?.analytics ?? false);
       setFunctional(stored?.functional ?? false);
@@ -66,7 +68,20 @@ export function CookieConsent() {
   const dismiss = useCallback(() => {
     setClosing(true);
     setTimeout(() => setVisible(false), 300);
+    returnFocus.current?.focus();
+    returnFocus.current = null;
   }, []);
+
+  // Opened from "Cookie settings": move focus into the dialog. Escape closes it without changes.
+  useEffect(() => {
+    if (!visible) return;
+    if (returnFocus.current) dialogRef.current?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && getStoredConsent()) dismiss();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [visible, dismiss]);
 
   const handleAcceptAll = useCallback(() => {
     storeConsent({
@@ -103,161 +118,78 @@ export function CookieConsent() {
   return (
     <div
       className={cn(
-        "fixed bottom-0 left-0 right-0 z-[60] p-4 sm:p-6 transition-all duration-300",
-        closing
-          ? "translate-y-full opacity-0"
-          : "translate-y-0 opacity-100 animate-in slide-in-from-bottom-5"
+        "fixed inset-x-0 bottom-0 z-[60] p-3 transition-[opacity,transform] duration-500 ease-(--ease-out-expo) sm:p-5",
+        closing ? "translate-y-6 opacity-0" : "translate-y-0 opacity-100"
       )}
       role="dialog"
       aria-label={t("title")}
     >
-      <div className="mx-auto max-w-md sm:ml-auto sm:mr-0 rounded-2xl border border-border/60 bg-card/95 backdrop-blur-xl shadow-2xl shadow-black/10 dark:shadow-black/30">
-        <div className="max-h-[75vh] overflow-y-auto p-4">
-          {/* Header */}
-          <div className="flex items-start justify-between gap-3">
-            <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 dark:bg-primary/15">
-                <Cookie className="h-5 w-5 text-primary" />
-              </div>
-              <div>
-                <h3 className="text-sm font-semibold text-foreground">
-                  {t("title")}
-                </h3>
-                <p className="mt-0.5 text-xs text-muted-foreground leading-relaxed">
-                  {t("description")}{" "}
-                  <Link
-                    href="/cookies"
-                    className="text-primary hover:underline underline-offset-2"
-                  >
-                    {t("learnMore")}
-                  </Link>
-                </p>
-              </div>
-            </div>
-            <button
-              onClick={handleDecline}
-              className="shrink-0 rounded-lg p-1.5 text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
-              aria-label={t("decline")}
-            >
-              <X className="h-4 w-4" />
-            </button>
-          </div>
+      <div ref={dialogRef} tabIndex={-1} className="lift-2 mx-auto max-w-md rounded-[1.75rem] bg-surface ring-1 ring-line outline-none sm:me-0">
+        <div className="max-h-[75dvh] overflow-y-auto p-6">
+          <h2 className="text-[1.0625rem] font-medium text-ink">{t("title")}</h2>
+          <p className="mt-2 text-[0.9375rem] leading-normal text-ink-2">
+            {t("description")}{" "}
+            <Link href="/cookies" className="link">
+              {policy("title")}
+            </Link>
+          </p>
 
-          {/* Expandable details */}
           <button
+            type="button"
+            aria-expanded={showDetails}
             onClick={() => setShowDetails(!showDetails)}
-            className="mt-3 flex w-full items-center justify-between rounded-lg bg-muted/60 dark:bg-muted/40 px-3 py-2 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors"
+            className="mt-4 inline-flex cursor-pointer items-center gap-1.5 text-[0.9375rem] font-medium text-ink-2 transition-colors duration-300 hover:text-ink"
           >
             {t("customize")}
-            <ChevronDown
-              className={cn(
-                "h-3.5 w-3.5 transition-transform duration-200",
-                showDetails && "rotate-180"
-              )}
-            />
+            <ChevronDown aria-hidden strokeWidth={1.75} className={cn("size-4 transition-transform duration-300", showDetails && "rotate-180")} />
           </button>
 
           {showDetails && (
-            <div className="mt-3 space-y-2.5 animate-in fade-in slide-in-from-top-1 duration-200">
-              {/* Necessary - always on */}
-              <div className="flex items-center justify-between rounded-lg border border-border/40 bg-muted/30 px-3 py-2.5">
-                <div>
-                  <p className="text-xs font-medium text-foreground">
-                    {t("necessary")}
-                  </p>
-                  <p className="text-[11px] text-muted-foreground">
-                    {t("necessaryDesc")}
-                  </p>
-                </div>
-                <div className="shrink-0 rounded-full bg-primary/15 px-2 py-0.5 text-[10px] font-medium text-primary">
-                  {t("alwaysOn")}
-                </div>
+            <div className="mt-3 animate-in fade-in slide-in-from-top-1 duration-300">
+              <div className="flex items-center justify-between gap-4 border-t border-line py-3.5">
+                <span>
+                  <span className="block text-[0.9375rem] font-medium text-ink">{t("necessary")}</span>
+                  <span className="mt-0.5 block text-sm text-ink-3">{t("necessaryDesc")}</span>
+                </span>
+                <span className="shrink-0 text-sm font-medium text-brand-ink">{t("alwaysOn")}</span>
               </div>
-
-              {/* Analytics */}
-              <label className="flex items-center justify-between rounded-lg border border-border/40 px-3 py-2.5 cursor-pointer hover:bg-muted/20 transition-colors">
-                <div>
-                  <p className="text-xs font-medium text-foreground">
-                    {t("analytics")}
-                  </p>
-                  <p className="text-[11px] text-muted-foreground">
-                    {t("analyticsDesc")}
-                  </p>
-                </div>
-                <div className="relative shrink-0">
-                  <input
-                    type="checkbox"
-                    checked={analytics}
-                    onChange={(e) => setAnalytics(e.target.checked)}
-                    className="peer sr-only"
-                  />
-                  <div className="h-5 w-9 rounded-full bg-muted peer-checked:bg-primary transition-colors" />
-                  <div className="absolute left-0.5 top-0.5 h-4 w-4 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-4" />
-                </div>
+              <label className="flex cursor-pointer items-center justify-between gap-4 border-t border-line py-3.5">
+                <span>
+                  <span className="block text-[0.9375rem] font-medium text-ink">{t("analytics")}</span>
+                  <span className="mt-0.5 block text-sm text-ink-3">{t("analyticsDesc")}</span>
+                </span>
+                <span className="relative shrink-0">
+                  <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} className="peer sr-only" />
+                  <span className="block h-6 w-11 rounded-full bg-ink-3 transition-colors duration-300 peer-checked:bg-brand peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-ink" />
+                  <span className="absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform duration-300 ease-(--ease-out-expo) peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
+                </span>
               </label>
-
-              {/* Functional */}
-              <label className="flex items-center justify-between rounded-lg border border-border/40 px-3 py-2.5 cursor-pointer hover:bg-muted/20 transition-colors">
-                <div>
-                  <p className="text-xs font-medium text-foreground">
-                    {t("functional")}
-                  </p>
-                  <p className="text-[11px] text-muted-foreground">
-                    {t("functionalDesc")}
-                  </p>
-                </div>
-                <div className="relative shrink-0">
-                  <input
-                    type="checkbox"
-                    checked={functional}
-                    onChange={(e) => setFunctional(e.target.checked)}
-                    className="peer sr-only"
-                  />
-                  <div className="h-5 w-9 rounded-full bg-muted peer-checked:bg-primary transition-colors" />
-                  <div className="absolute left-0.5 top-0.5 h-4 w-4 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-4" />
-                </div>
+              <label className="flex cursor-pointer items-center justify-between gap-4 border-t border-line py-3.5">
+                <span>
+                  <span className="block text-[0.9375rem] font-medium text-ink">{t("functional")}</span>
+                  <span className="mt-0.5 block text-sm text-ink-3">{t("functionalDesc")}</span>
+                </span>
+                <span className="relative shrink-0">
+                  <input type="checkbox" checked={functional} onChange={(e) => setFunctional(e.target.checked)} className="peer sr-only" />
+                  <span className="block h-6 w-11 rounded-full bg-ink-3 transition-colors duration-300 peer-checked:bg-brand peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-ink" />
+                  <span className="absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform duration-300 ease-(--ease-out-expo) peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
+                </span>
               </label>
             </div>
           )}
 
-          {/* Actions */}
-          <div className="mt-3 flex gap-2">
+          <div className="mt-5 grid grid-cols-2 gap-2.5">
+            <button type="button" onClick={handleDecline} className="btn btn-quiet min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+              {showDetails ? t("declineAll") : t("decline")}
+            </button>
             {showDetails ? (
-              <>
-                <Button
-                  onClick={handleDecline}
-                  variant="outline"
-                  size="sm"
-                  className="flex-1 rounded-xl text-xs h-9"
-                >
-                  {t("declineAll")}
-                </Button>
-                <Button
-                  onClick={handleSavePreferences}
-                  size="sm"
-                  className="flex-1 rounded-xl text-xs h-9 bg-primary text-primary-foreground hover:bg-primary/90"
-                >
-                  {t("savePreferences")}
-                </Button>
-              </>
+              <button type="button" onClick={handleSavePreferences} className="btn btn-brand min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+                {t("savePreferences")}
+              </button>
             ) : (
-              <>
-                <Button
-                  onClick={handleDecline}
-                  variant="outline"
-                  size="sm"
-                  className="flex-1 rounded-xl text-xs h-9"
-                >
-                  {t("decline")}
-                </Button>
-                <Button
-                  onClick={handleAcceptAll}
-                  size="sm"
-                  className="flex-1 rounded-xl text-xs h-9 bg-primary text-primary-foreground hover:bg-primary/90"
-                >
-                  {t("acceptAll")}
-                </Button>
-              </>
+              <button type="button" onClick={handleAcceptAll} className="btn btn-brand min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+                {t("acceptAll")}
+              </button>
             )}
           </div>
         </div>

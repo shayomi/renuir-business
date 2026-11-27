@@ -17,8 +17,8 @@ export const homeSeo: Record<Locale, { title: string; description: string }> = {
     description: 'Portefeuille, clés, téléphone ou animal perdu ? Signalez un objet perdu ou trouvé dans Renuir, comparez les correspondances proches et organisez une restitution sûre.' },
   pl: { title: 'Renuir: aplikacja rzeczy znalezionych | Zgłoś, porównaj, odzyskaj',
     description: 'Zgubiony portfel, klucze, telefon albo zwierzak? Zgłoś zgubę lub znalezisko w Renuir, porównaj dopasowania w okolicy i umów bezpieczny zwrot.' },
-  pt: { title: 'Renuir: app de perdidos e achados | Publica, compara e recupera',
-    description: 'Carteira, chaves, telemóvel ou animal perdido? Publica um objeto perdido ou encontrado no Renuir, compara correspondências perto de ti e combina uma devolução segura.' },
+  pt: { title: 'Renuir: app de perdidos e achados | Publique, compare e recupere',
+    description: 'Carteira, chaves, telemóvel ou animal perdido? Publique um objeto perdido ou encontrado na Renuir, compare correspondências perto de si e combine uma devolução segura.' },
   tr: { title: 'Renuir: kayıp eşya uygulaması | Bildir, karşılaştır, geri al',
     description: 'Cüzdan, anahtar, telefon ya da evcil hayvan mı kayıp? Renuir’de kayıp veya bulunan eşya ilanı ver, yakındaki eşleşmeleri karşılaştır ve güvenli bir teslim ayarla.' },
   ar: { title: 'Renuir: تطبيق المفقودات والموجودات | بلّغ، قارن، واسترجع',
@@ -31,7 +31,7 @@ const stripTags = (value: string) => value.replace(/<[^>]+>/g, '').trim();
  * Structured data for the home page. Every statement mirrors what is visible on
  * the page: the app, its free price, the published store listing and the FAQ.
  */
-export function homeStructuredData(locale: Locale, content: { faqQuestions: string[]; faqAnswers: string[] }) {
+export function homeStructuredData(locale: Locale, faqItems: { q: string; a: string }[]) {
   const url = `${SITE_URL}/${locale}`;
   const { title, description } = homeSeo[locale];
   const organization = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Renuir', url: SITE_URL,
@@ -46,8 +46,8 @@ export function homeStructuredData(locale: Locale, content: { faqQuestions: stri
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     publisher: { '@id': `${SITE_URL}/#organization` }, inLanguage: locale };
   const faq = { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: locale,
-    mainEntity: content.faqQuestions.map((question, index) => ({ '@type': 'Question', name: stripTags(question),
-      acceptedAnswer: { '@type': 'Answer', text: stripTags(content.faqAnswers[index] ?? '') } })) };
+    mainEntity: faqItems.map(({ q, a }) => ({ '@type': 'Question', name: stripTags(q),
+      acceptedAnswer: { '@type': 'Answer', text: stripTags(a) } })) };
   const page = { '@type': 'WebPage', '@id': url, url, name: title, description, inLanguage: locale,
     isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${url}#app` } };
   return { '@context': 'https://schema.org', '@graph': [organization, website, page, app, faq] };

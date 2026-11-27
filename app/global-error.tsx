@@ -15,16 +15,16 @@ export default function GlobalError({
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          fontFamily: "sans-serif",
+          fontFamily: "system-ui, -apple-system, 'Segoe UI', sans-serif",
           textAlign: "center",
           padding: "24px",
-          background: "#ffffff",
-          color: "#0b1220",
+          background: "#f4f5f7",
+          color: "#0b0d12",
         }}
       >
-        <h1 style={{ fontSize: 28, fontWeight: 600 }}>Something went wrong.</h1>
-        <p style={{ marginTop: 8, color: "#6b7280" }}>
-          Please refresh the page or try again.
+        <h1 style={{ fontSize: 32, fontWeight: 500, letterSpacing: "-0.02em", margin: 0 }}>Something went wrong.</h1>
+        <p style={{ marginTop: 12, color: "#474c59", fontSize: 17 }}>
+          That’s on us. Try again, or come back in a few minutes.
         </p>
         <button
           onClick={() => reset()}
@@ -34,9 +34,9 @@ export default function GlobalError({
             background: "#2438eb",
             color: "#fff",
             border: "none",
-            padding: "10px 24px",
-            fontSize: 15,
-            fontWeight: 600,
+            padding: "14px 26px",
+            fontSize: 16,
+            fontWeight: 500,
             cursor: "pointer",
           }}
         >

@@ -6,7 +6,7 @@
     "enterprise": "Kurumsal",
     "individual": "Müşteriler",
     "developers": "Geliştiriciler",
-    "getApp": "Uygulamayı indir",
+    "getApp": "Uygulamayı indirin",
     "help": "Yardım",
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
@@ -113,20 +113,20 @@
   "about": {
     "mission": {
       "eyebrow": "Neden varız",
-      "headline": "Kayıp eşya süreci bozuk. Biz altyapıyı onarıyoruz.",
-      "lead": "Her gün mekanlar, sahibine ulaştırılamayan eşyalar topluyor ve insanlar geri alabilecekleri eşyalardan vazgeçiyor.",
-      "body": "Kayıp veya bulunan bir eşya bildirin, olası eşleşmeleri inceleyin ve Renuir’de iadeyi planlayın.",
+      "headline": "Bulunan her eşya, sahibine dönüş yolunu hak eder.",
+      "lead": "Bulunan bir eşya ile onu arayan kişi, sanıldığından daha yakın olabilir. Onları buluşturacak bilgiler ise çoğu zaman dağınıktır.",
+      "body": "Renuir iki tarafı tek yerde buluşturur: bir şey kaybeden kişinin bildirimi, onu bulan kişinin bildirimi ve iadeyi uygulama içinden planlamanın bir yolu.",
       "stat1Label": "Kayıttan iadeye, her kayıp eşya için tek platform",
       "stat2Label": "Her ortak demo talebinde hedeflenen yanıt süresi",
       "stat3Label": "İlk günden itibaren AB veri koruma standartlarına uygun"
     },
     "hero": {
-      "headline": "Yardım etmek için buradayız",
-      "subtitle": "Renuir, insanların kaybettiklerini panik, baskı veya belirsizlik yaşamadan geri almalarına yardımcı olmak için var.",
+      "headline": "Kayıp ile bulunanı buluşturmanın daha net bir yolu.",
+      "subtitle": "Renuir; bildirimleri, olası eşleşmeleri ve iade planlamasını tek yerde toplar. İnsanlar ve ziyaret ettikleri mekânlar için.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
-      "ctaPrimary": "Demo planlayın",
-      "ctaSecondary": "Nasıl çalıştığını görün"
+      "ctaPrimary": "Bize ulaşın",
+      "ctaSecondary": "Uygulamayı indirin"
     },
     "team": {
       "headline": "Renuir'ün arkasındaki ekip",
@@ -155,7 +155,7 @@
     "contact": {
       "badge": "İletişim",
       "headline": "Konuşalım.",
-      "subtitle": "Renuir hakkında sorunuz mu var?",
+      "subtitle": "Renuir veya işletmenizdeki kayıp eşyalar hakkında sorunuz mu var? Bize yazın, e-postayla yanıtlayalım.",
       "sidebar": {
         "title": "İletişim Bilgileri",
         "emailLabel": "E-posta",
@@ -427,7 +427,7 @@
     "forIndividuals": "Bireysel Kullanıcılar İçin",
     "forIndividualsDesc": "Uygulamayı indirin ve eşyanızı geri almaya başlayın.",
     "forIndividualsCta": "Uygulamayı indir",
-    "tagline": "Kayıp eşyalar için kurtarma platformu. Bir kez bildirin, daha hızlı geri alın.",
+    "tagline": "Kayıp ile bulunanı buluşturmak, ayrıntıları kontrol etmek ve iadeyi planlamak için pratik bir yer.",
     "company": "Şirket",
     "legal": "Yasal",
     "forBusinesses": "İşletmeler İçin",
@@ -464,7 +464,7 @@
       "namePlaceholder": "Adınız",
       "organization": "Kuruluş",
       "organizationPlaceholder": "Varsa kuruluşunuz",
-      "email": "İş e-postası",
+      "email": "E-posta",
       "emailPlaceholder": "siz@ornek.com",
       "messageLabel": "Neyi öğrenmek istersiniz?",
       "messageOptional": "(isteğe bağlı)",
@@ -472,7 +472,7 @@
       "error": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
       "cta": "Kurulum talep edin",
       "successTitle": "Teşekkürler, alındı.",
-      "successBody": "Ekibimiz, mekanınızı kurmak için bir iş günü içinde sizinle iletişime geçecek."
+      "successBody": "Ekibimiz, talebiniz ve sonraki adımlar için sizinle iletişime geçecek."
     },
     "consentText": "Göndererek, Renuir tarafından iletişime geçilmesini kabul edersiniz.",
     "consentLink": "Gizlilik Politikası",
@@ -653,5 +653,13 @@
     "partial": "Şimdi Google Play’de. App Store bağlantısı, sayfa herkese açıldığında eklenecek.",
     "status": "Mağaza sayfaları herkese açıldığında App Store ve Google Play bağlantıları eklenecek.",
     "preview": "Nasıl çalıştığını görün"
+  },
+  "errors": {
+    "notFoundTitle": "Bu sayfayı bulamadık.",
+    "notFoundBody": "Bağlantı eski olabilir veya sayfa taşınmış olabilir.",
+    "backHome": "Ana sayfaya dönün",
+    "errorTitle": "Bir şeyler ters gitti.",
+    "errorBody": "Sorun bizden kaynaklanıyor. Tekrar deneyin veya birkaç dakika sonra yeniden gelin.",
+    "retry": "Tekrar deneyin"
   }
 }

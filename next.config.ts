@@ -36,6 +36,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Serve AVIF where the browser accepts it, WebP otherwise.
+  images: { formats: ['image/avif', 'image/webp'] },
   async redirects() {
     return [
       {

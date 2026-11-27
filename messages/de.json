@@ -6,7 +6,7 @@
     "enterprise": "Enterprise",
     "individual": "Privatpersonen",
     "developers": "Entwickler",
-    "getApp": "App entdecken",
+    "getApp": "App herunterladen",
     "help": "Hilfe",
     "openMenu": "Navigationsmenü öffnen",
     "closeMenu": "Navigationsmenü schließen",
@@ -129,18 +129,18 @@
       "eyebrow": "Warum es uns gibt",
       "headline": "Gute Funde brauchen einen Weg zurück.",
       "lead": "Ein gefundener Gegenstand und die Person, die ihn sucht, sind sich vielleicht näher als gedacht. Die verbindenden Informationen liegen oft verstreut.",
-      "body": "Melde Verlorenes oder Gefundenes, prüfe mögliche Treffer und vereinbare eine Rückgabe in Renuir.",
+      "body": "Renuir bringt beide Seiten an einen Ort: die Meldung der Person, die etwas verloren hat, die Meldung der Person, die es gefunden hat, und einen Weg, die Rückgabe in der App zu vereinbaren.",
       "stat1Label": "Plattform für jeden verlorenen Gegenstand, von der Erfassung bis zur Rückgabe",
       "stat2Label": "Angestrebte Reaktionszeit auf jede Partner-Demoanfrage",
       "stat3Label": "Von Tag eins an nach EU-Datenschutzstandards entwickelt"
     },
     "hero": {
       "headline": "Verlorenes und Gefundenes zusammenbringen.",
-      "subtitle": "Renuir verbindet Meldungen, mögliche Treffer und Rückgabeabsprachen – für Menschen und die Orte, die sie besuchen.",
+      "subtitle": "Renuir bringt Meldungen, mögliche Treffer und Rückgabeabsprachen an einem Ort zusammen, für Menschen und die Orte, die sie besuchen.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
       "ctaPrimary": "Kontakt aufnehmen",
-      "ctaSecondary": "App entdecken"
+      "ctaSecondary": "App herunterladen"
     },
     "team": {
       "headline": "Das Team hinter Renuir",
@@ -169,7 +169,7 @@
     "contact": {
       "badge": "Kontakt",
       "headline": "Sprechen wir miteinander.",
-      "subtitle": "Fragen zu Renuir?",
+      "subtitle": "Fragen zu Renuir oder zu Fundsachen im eigenen Betrieb? Schreib uns, wir antworten per E-Mail.",
       "sidebar": {
         "title": "Kontaktinformationen",
         "emailLabel": "E-Mail",
@@ -478,23 +478,23 @@
       "namePlaceholder": "Dein Name",
       "organization": "Organisation",
       "organizationPlaceholder": "Organisation (falls zutreffend)",
-      "email": "Geschäftliche E-Mail",
+      "email": "E-Mail",
       "emailPlaceholder": "du@beispiel.de",
-      "messageLabel": "Was möchten Sie wissen?",
+      "messageLabel": "Was möchtest du wissen?",
       "messageOptional": "(optional)",
       "messagePlaceholder": "Wie können wir dir helfen?",
-      "error": "Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder kontaktieren Sie uns per E-Mail.",
+      "error": "Deine Anfrage konnte nicht gesendet werden. Bitte versuch es erneut oder schreib uns per E-Mail.",
       "cta": "Onboarding anfragen",
       "successTitle": "Vielen Dank, das ist eingegangen.",
-      "successBody": "Unser Team meldet sich zu Ihrer Anfrage und den nächsten Schritten."
+      "successBody": "Unser Team meldet sich zu deiner Anfrage und den nächsten Schritten."
     },
-    "consentText": "Mit dem Absenden stimmen Sie zu, dass Renuir Sie zu Ihrer Anfrage kontaktieren darf.",
+    "consentText": "Mit dem Absenden stimmst du zu, dass Renuir dich zu deiner Anfrage kontaktieren darf.",
     "consentLink": "Datenschutzerklärung",
     "validation": {
-      "name": "Bitte geben Sie Ihren Namen ein.",
-      "company": "Bitte geben Sie Ihre Organisation ein.",
-      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-      "message": "Bitte begrenzen Sie Ihre Nachricht auf 1.200 Zeichen."
+      "name": "Bitte gib deinen Namen ein.",
+      "company": "Bitte gib deine Organisation ein.",
+      "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "message": "Bitte kürze deine Nachricht auf höchstens 1.200 Zeichen."
     },
     "onThisPage": "Auf dieser Seite"
   },
@@ -645,13 +645,13 @@
   "cookies": {
     "banner": {
       "title": "Cookie-Einstellungen",
-      "description": "Wir verwenden Cookies, um Ihre Erfahrung zu verbessern.",
+      "description": "Wir verwenden Cookies, um dein Erlebnis zu verbessern.",
       "learnMore": "Mehr erfahren",
       "customize": "Einstellungen verwalten",
       "necessary": "Notwendig",
       "necessaryDesc": "Erforderlich für die Grundfunktionen der Website.",
       "analytics": "Analyse",
-      "analyticsDesc": "Helfen uns zu verstehen, wie Sie die Website nutzen.",
+      "analyticsDesc": "Helfen uns zu verstehen, wie du die Website nutzt.",
       "functional": "Funktional",
       "functionalDesc": "Ermöglichen personalisierte Funktionen.",
       "alwaysOn": "Immer aktiv",
@@ -667,5 +667,13 @@
     "partial": "Jetzt bei Google Play verfügbar. Der Link zum App Store folgt, sobald der Eintrag öffentlich ist.",
     "status": "Die Links zu App Store und Google Play folgen, sobald die Einträge öffentlich sind.",
     "preview": "So funktioniert’s"
+  },
+  "errors": {
+    "notFoundTitle": "Diese Seite haben wir nicht gefunden.",
+    "notFoundBody": "Der Link ist vielleicht veraltet oder die Seite wurde verschoben.",
+    "backHome": "Zur Startseite",
+    "errorTitle": "Etwas ist schiefgelaufen.",
+    "errorBody": "Das liegt an uns. Versuch es noch einmal oder komm in ein paar Minuten wieder.",
+    "retry": "Erneut versuchen"
   }
 }

@@ -6,7 +6,7 @@
     "enterprise": "Enterprise",
     "individual": "For people",
     "developers": "Developers",
-    "getApp": "Explore the app",
+    "getApp": "Get the app",
     "help": "Help",
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu",
@@ -129,18 +129,18 @@
       "eyebrow": "Why we exist",
       "headline": "Good finds deserve a way back.",
       "lead": "A found item and the person looking for it may be closer than they think. The information that connects them is often scattered.",
-      "body": "Report a lost or found item, explore possible matches and arrange a return in Renuir.",
+      "body": "Renuir puts both sides in one place: a report from the person who lost something, a report from the person who found it, and a way to arrange the return in the app.",
       "stat1Label": "Platform for every lost item, from log to return",
       "stat2Label": "Target response on every partner demo request",
       "stat3Label": "Built to EU data-protection standards from day one"
     },
     "hero": {
       "headline": "A clearer way to connect lost and found.",
-      "subtitle": "Renuir brings reports, possible matches and return arrangements together—for people and the places they visit.",
+      "subtitle": "Renuir brings reports, possible matches and return arrangements into one place, for people and the places they visit.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
       "ctaPrimary": "Contact us",
-      "ctaSecondary": "Explore the app"
+      "ctaSecondary": "Get the app"
     },
     "team": {
       "headline": "The team behind Renuir",
@@ -169,7 +169,7 @@
     "contact": {
       "badge": "Contact us",
       "headline": "Let’s talk.",
-      "subtitle": "Questions about Renuir?",
+      "subtitle": "Questions about Renuir, or about lost property at your venue? Send us a message and we’ll reply by email.",
       "sidebar": {
         "title": "Contact Information",
         "emailLabel": "Email",
@@ -478,7 +478,7 @@
       "namePlaceholder": "Your name",
       "organization": "Organization",
       "organizationPlaceholder": "Organization, if applicable",
-      "email": "Work email",
+      "email": "Email",
       "emailPlaceholder": "you@example.com",
       "messageLabel": "What would you like to know?",
       "messageOptional": "(optional)",
@@ -667,5 +667,13 @@
     "partial": "Available now on Google Play. The App Store link will be added when the listing is public.",
     "status": "App Store and Google Play links will be added when the listings are public.",
     "preview": "See how it works"
+  },
+  "errors": {
+    "notFoundTitle": "We couldn’t find that page.",
+    "notFoundBody": "The link may be out of date, or the page may have moved.",
+    "backHome": "Back to home",
+    "errorTitle": "Something went wrong.",
+    "errorBody": "That’s on us. Try again, or come back in a few minutes.",
+    "retry": "Try again"
   }
 }

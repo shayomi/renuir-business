@@ -1,7 +1,10 @@
 import { LegalPageLayout } from '@/components/shared/legal/LegalPageLayout';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = { robots: { index: false, follow: false } };
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return { title: locale === 'de' ? 'Kontolöschung abbrechen' : 'Cancel account deletion', robots: { index: false, follow: false } };
+}
 
 export default async function CancelDeletionPage({ params }: { params: Promise<{locale: string}> }) {
   const { locale } = await params;

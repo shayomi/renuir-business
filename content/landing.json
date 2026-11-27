@@ -1,0 +1,1378 @@
+{
+  "de": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Warum Renuir"
+        },
+        {
+          "id": "how",
+          "label": "So funktioniert’s"
+        },
+        {
+          "id": "safety",
+          "label": "Sicherheit"
+        },
+        {
+          "id": "venues",
+          "label": "Für Unternehmen"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ"
+        }
+      ],
+      "language": "Sprache"
+    },
+    "cta": "App herunterladen",
+    "contact": "Kontakt aufnehmen",
+    "hero": {
+      "titleLines": [
+        "Etwas verloren?",
+        "Hol es dir zurück."
+      ],
+      "lede": "Melde, was du verloren oder gefunden hast, erhalte Hinweise auf mögliche Treffer in deiner Nähe und vereinbare die Rückgabe direkt in der App.",
+      "proof": [
+        "Kostenlos posten",
+        "Benachrichtigungen über mögliche Treffer",
+        "Deine Nummer bleibt privat"
+      ],
+      "imageAlt": "Renuir zeigt einen starken Treffer für eine verlorene schwarze Ledergeldbörse"
+    },
+    "stores": {
+      "appleSmall": "Laden im",
+      "googleSmall": "Jetzt bei"
+    },
+    "why": {
+      "title": "Weniger suchen. Leichter wiederfinden.",
+      "lede": "Fundbüros, Gruppenchats und soziale Netzwerke: Überall könnte ein Hinweis warten. Renuir bringt Verlust- und Fundmeldungen an einem Ort zusammen.",
+      "oldTitle": "Der übliche Weg",
+      "oldItems": [
+        "In unzähligen Nachbarschaftsgruppen posten und hoffen",
+        "Fundbüros einzeln abtelefonieren",
+        "Jeden Tag durch Beiträge scrollen",
+        "Fremden die eigene Telefonnummer geben"
+      ],
+      "newItems": [
+        "Ein Ort für deine Verlust- oder Fundmeldung",
+        "KI-gestützter Vergleich möglicher Treffer",
+        "Benachrichtigungen über mögliche Treffer",
+        "In der App chatten und die Rückgabe vereinbaren"
+      ]
+    },
+    "how": {
+      "title": "Vom Verlust zurück in deine Hände.",
+      "lede": "Drei Schritte. Dazwischen sucht Renuir für dich.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Verlustmeldung einer Geldbörse mit Details aus dem Foto",
+          "title": "Posten",
+          "body": "Ergänze Fotos, eine Beschreibung sowie Ort und Zeitpunkt. Mit deiner Zustimmung kann die KI Details für deine Meldung vorschlagen."
+        },
+        {
+          "image": "ph3",
+          "alt": "Gegenüberstellung mit einem starken Treffer",
+          "title": "Treffer erhalten",
+          "body": "Vergleiche Fund- und Verlustmeldungen anhand von Fotos, Ort und Zeit. KI-Vorschläge helfen bei der Suche, beweisen aber kein Eigentum."
+        },
+        {
+          "image": "ph5",
+          "alt": "Sechsstelliger Übergabecode und Bestätigung der Übergabe",
+          "title": "Zurückbekommen",
+          "body": "Vereinbart einen öffentlichen Treffpunkt und bestätigt die persönliche Rückgabe mit einem einmaligen Übergabecode."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Egal, auf welcher Seite du stehst.",
+      "cards": [
+        {
+          "label": "Ich habe etwas verloren",
+          "title": "Nicht mehr suchen. Einfach benachrichtigt werden.",
+          "body": "Beschreibe deinen verlorenen Gegenstand. Prüfe Funde in deiner Nähe und mögliche Treffer."
+        },
+        {
+          "label": "Ich habe etwas gefunden",
+          "title": "Mit wenigen Taps zurückgeben.",
+          "body": "Teile deinen Fund, prüfe Eigentumsmerkmale und vereinbare eine Übergabe."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Privat, bis es wieder in den richtigen Händen ist.",
+      "lede": "Veröffentliche keine eindeutigen Erkennungsmerkmale. Prüfe das Eigentum, trefft euch öffentlich und melde unangemessene Inhalte in der App.",
+      "imageAlt": "Anonymer Chat zwischen Besitzer und Finder mit vorgeschlagenem Treffen in einem Café",
+      "facts": [
+        {
+          "title": "Anonymer Chat",
+          "body": "Schreibt euch in der App und prüft besondere Merkmale, bevor ihr eine Rückgabe vereinbart. Zum Chatten müsst ihr keine Telefonnummer teilen."
+        },
+        {
+          "title": "Besitzprüfung",
+          "body": "Finder fragen nach Details, die nur der echte Besitzer kennt."
+        },
+        {
+          "title": "Sichere Treffpunkte",
+          "body": "Wähle einen öffentlichen Ort wie einen Bahnhof, eine Bibliothek oder eine Polizeiwache."
+        },
+        {
+          "title": "Einmaliger Übergabecode",
+          "body": "Ein 6-stelliger Code bestätigt die Rückgabe vor Ort."
+        }
+      ]
+    },
+    "pets": {
+      "title": "Bei einem vermissten Haustier sucht die ganze Nachbarschaft mit.",
+      "lede": "Melde ein vermisstes Tier oder teile eine Sichtung mit Ort und Foto. Prüfe Sichtungen, um deine weitere Suche zu planen.",
+      "imageAlt": "Karte mit einem vermissten Corgi-Welpen und Sichtungen von Nachbarn"
+    },
+    "venues": {
+      "title": "Du betreibst ein Hotel, einen Flughafen oder eine Location?",
+      "body": "Fragen zu Fundsachen in deiner Einrichtung? Sprich mit uns."
+    },
+    "faq": {
+      "title": "Häufige Fragen.",
+      "ledePrefix": "Noch etwas offen? Schreib an",
+      "items": [
+        {
+          "q": "Ist Renuir kostenlos?",
+          "a": "Ja. Meldungen ansehen und eigene posten ist kostenlos. Zum Mitmachen brauchst du ein Konto, und vor dem Veröffentlichen kann eine Verifizierung nötig sein. Boosts sind optional und kostenpflichtig."
+        },
+        {
+          "q": "Was kann ich auf Renuir melden?",
+          "a": "Alles, was im Alltag verloren geht oder gefunden wird: Geldbörsen, Schlüssel, Handys, Taschen, Ausweise, Schmuck, Kopfhörer und mehr. Du kannst auch ein vermisstes Haustier melden oder eine Sichtung teilen."
+        },
+        {
+          "q": "Bedeutet ein Treffer, dass es mein Gegenstand ist?",
+          "a": "Nein. Ein vorgeschlagener Treffer ist eine Möglichkeit. Vergleiche Fotos und besondere Merkmale und besprecht sie, bevor ihr die Rückgabe vereinbart."
+        },
+        {
+          "q": "Was passiert, wenn es noch keinen Treffer gibt?",
+          "a": "Halte deine Meldung aktuell und prüfe Funde in deiner Nähe. Renuir kann nicht garantieren, dass ein Gegenstand gemeldet, zugeordnet oder zurückgegeben wird."
+        },
+        {
+          "q": "Wie vereinbaren wir eine Rückgabe?",
+          "a": "Vereinbart in der App Ort und Zeit. Ein Übergabecode bestätigt den Austausch. Versand hängt von den verfügbaren Optionen für diese Rückgabe ab."
+        },
+        {
+          "q": "Muss ich sensible Angaben teilen?",
+          "a": "Veröffentliche keine Passwörter, vollständigen Ausweisdokumente oder Zahlungsdaten und sende sie nicht per E-Mail. Teile nur die Informationen, die zur Prüfung nötig sind."
+        },
+        {
+          "q": "Wo bekomme ich die App?",
+          "a": "Renuir ist jetzt bei Google Play verfügbar. Den offiziellen Link zum App Store ergänzen wir hier, sobald er verfügbar ist."
+        }
+      ]
+    },
+    "final": {
+      "title": "Vielleicht hat es schon jemand gefunden.",
+      "body": "Als Gast kannst du Meldungen ansehen. Zum Mitmachen brauchst du ein Konto. Vor dem Veröffentlichen kann eine Verifizierung nötig sein. Optionale Boosts sind kostenpflichtig."
+    }
+  },
+  "en": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Why Renuir"
+        },
+        {
+          "id": "how",
+          "label": "How it works"
+        },
+        {
+          "id": "safety",
+          "label": "Safety"
+        },
+        {
+          "id": "venues",
+          "label": "For venues"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ"
+        }
+      ],
+      "language": "Language"
+    },
+    "cta": "Get the app",
+    "contact": "Contact us",
+    "hero": {
+      "titleLines": [
+        "Lost something?",
+        "Let’s get it back."
+      ],
+      "lede": "Report what you lost or found, get alerts for possible matches nearby, and arrange the return in the app.",
+      "proof": [
+        "Free to post",
+        "Notifications about possible matches",
+        "Your number stays private"
+      ],
+      "imageAlt": "Renuir showing a strong match for a lost black leather wallet"
+    },
+    "stores": {
+      "appleSmall": "Download on the",
+      "googleSmall": "Get it on"
+    },
+    "why": {
+      "title": "Less searching. A clearer way back.",
+      "lede": "Lost-property offices, group chats and social posts each hold part of the picture. Renuir helps owners and finders connect in one place.",
+      "oldTitle": "The usual way",
+      "oldItems": [
+        "Post in a dozen neighborhood groups and hope",
+        "Call lost-property offices one by one",
+        "Scroll through posts and check back every day",
+        "Give your phone number to strangers"
+      ],
+      "newItems": [
+        "One place for your lost or found report",
+        "AI-assisted comparisons of possible matches",
+        "Notifications about possible matches",
+        "In-app chat to arrange a return"
+      ]
+    },
+    "how": {
+      "title": "From lost to back in your hands.",
+      "lede": "Three steps. Renuir handles the searching in between.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Reporting a lost wallet with details suggested from the photo",
+          "title": "Post it",
+          "body": "Add photos, a description, and where and when. With your permission, AI can suggest details for your report."
+        },
+        {
+          "image": "ph3",
+          "alt": "Side-by-side comparison showing a strong match",
+          "title": "Get matched",
+          "body": "Compare lost and found reports using photos, location and timing. AI suggestions help you look; they do not prove ownership."
+        },
+        {
+          "image": "ph5",
+          "alt": "A six-digit handover code and a handed-over confirmation",
+          "title": "Get it back",
+          "body": "Agree on a public meeting place and confirm an in-person return with a one-time handover code."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Whichever side you’re on.",
+      "cards": [
+        {
+          "label": "I lost something",
+          "title": "Stop searching. Start getting notified.",
+          "body": "Describe your lost item. Check nearby finds and possible matches."
+        },
+        {
+          "label": "I found something",
+          "title": "Return it in a few taps.",
+          "body": "Share what you found, check ownership details and arrange a handover."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Private until it’s back in the right hands.",
+      "lede": "Keep identifying details out of public posts. Check ownership, meet in a public place, and report inappropriate content in the app.",
+      "imageAlt": "Anonymous chat between an owner and a finder with a proposed meeting at a public café",
+      "facts": [
+        {
+          "title": "Anonymous chat",
+          "body": "Message the other person in the app and check identifying details before arranging a return. You do not need to share your phone number to chat."
+        },
+        {
+          "title": "Ownership check",
+          "body": "Finders ask for details only the real owner would know."
+        },
+        {
+          "title": "Safe meeting spots",
+          "body": "Pick a public place like a station, library or police station."
+        },
+        {
+          "title": "One-time handover code",
+          "body": "A 6-digit code confirms the return in person."
+        }
+      ]
+    },
+    "pets": {
+      "title": "A missing pet gets the whole neighborhood looking.",
+      "lede": "Report a missing pet or share a sighting with a location and photo. Review sightings to help decide where to look next.",
+      "imageAlt": "Map with a missing corgi puppy and sightings shared by neighbors"
+    },
+    "venues": {
+      "title": "Run a hotel, airport or venue?",
+      "body": "Questions about lost property at your venue? Talk to us."
+    },
+    "faq": {
+      "title": "Questions, answered.",
+      "ledePrefix": "Something else? Write to",
+      "items": [
+        {
+          "q": "Is Renuir free to use?",
+          "a": "Yes. Browsing reports and posting your own is free. You need an account to take part, and publishing may require verification. Boosts are optional and paid."
+        },
+        {
+          "q": "What can I report on Renuir?",
+          "a": "Anything you lost or found in everyday life: wallets, keys, phones, bags, ID cards, jewellery, headphones and more. You can also report a missing pet or share a sighting."
+        },
+        {
+          "q": "Does a match mean it is my item?",
+          "a": "No. A suggested match is a possibility. Compare photos and identifying details, then discuss them with the other person before arranging a return."
+        },
+        {
+          "q": "What if there is no match yet?",
+          "a": "Keep your report accurate and review nearby finds. Renuir cannot guarantee that an item will be reported, matched or returned."
+        },
+        {
+          "q": "How do we arrange a return?",
+          "a": "Use the app to agree on a place and time. A handover code confirms the exchange. Delivery depends on the options available for that return."
+        },
+        {
+          "q": "Do I need to share sensitive information?",
+          "a": "Keep passwords, full identity documents and payment details out of public reports and email. Share only the information needed to help assess the item."
+        },
+        {
+          "q": "Where can I get the app?",
+          "a": "Renuir is available on Google Play now. We’ll add the official App Store link here when it is available."
+        }
+      ]
+    },
+    "final": {
+      "title": "Somebody might already have it.",
+      "body": "Browse reports as a guest. Create an account to take part. Publishing may require verification. Optional Boosts are paid."
+    }
+  },
+  "ar": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "لماذا Renuir"
+        },
+        {
+          "id": "how",
+          "label": "كيف يعمل"
+        },
+        {
+          "id": "safety",
+          "label": "الأمان"
+        },
+        {
+          "id": "venues",
+          "label": "للأعمال"
+        },
+        {
+          "id": "faq",
+          "label": "الأسئلة الشائعة"
+        }
+      ],
+      "language": "اللغة"
+    },
+    "cta": "حمّل التطبيق",
+    "contact": "تواصل معنا",
+    "hero": {
+      "titleLines": [
+        "فقدت شيئًا؟",
+        "لنستعده معًا."
+      ],
+      "lede": "بلّغ عمّا فقدته أو وجدته، واحصل على تنبيهات بالتطابقات المحتملة القريبة منك، ورتّب الإرجاع داخل التطبيق.",
+      "proof": [
+        "النشر مجاني",
+        "إشعارات بالتطابقات المحتملة",
+        "رقمك يبقى خاصًا"
+      ],
+      "imageAlt": "Renuir يعرض تطابقًا قويًا لمحفظة جلدية سوداء مفقودة"
+    },
+    "stores": {
+      "appleSmall": "حمّله من",
+      "googleSmall": "احصل عليه من"
+    },
+    "why": {
+      "title": "بحث أقل. طريق أوضح لاستعادة مفقوداتك.",
+      "lede": "مكاتب المفقودات ومجموعات الدردشة ومنشورات التواصل: قد تجد دليلاً في أي منها. يجمع Renuir بلاغات المفقودات والمعثورات في مكان واحد.",
+      "oldTitle": "الطريقة المعتادة",
+      "oldItems": [
+        "النشر في عشرات مجموعات الحي على أمل",
+        "الاتصال بمكاتب المفقودات واحدًا تلو الآخر",
+        "تصفّح المنشورات والتحقق كل يوم",
+        "إعطاء رقم هاتفك لأشخاص غرباء"
+      ],
+      "newItems": [
+        "مكان واحد لبلاغك عن غرض مفقود أو موجود",
+        "مقارنة التطابقات المحتملة بمساعدة الذكاء الاصطناعي",
+        "إشعارات بالتطابقات المحتملة",
+        "دردشة داخل التطبيق لترتيب الإعادة"
+      ]
+    },
+    "how": {
+      "title": "من الفقدان إلى يديك من جديد.",
+      "lede": "ثلاث خطوات، وRenuir يتولى البحث بينها.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "الإبلاغ عن محفظة مفقودة مع تفاصيل مقترحة من الصورة",
+          "title": "انشره",
+          "body": "أضف الصور والوصف والمكان والوقت. بموافقتك، يمكن للذكاء الاصطناعي اقتراح تفاصيل لبلاغك."
+        },
+        {
+          "image": "ph3",
+          "alt": "مقارنة جنبًا إلى جنب تُظهر تطابقًا قويًا",
+          "title": "احصل على تطابق",
+          "body": "قارن الصور والأماكن والأوقات. تساعد اقتراحات الذكاء الاصطناعي في البحث، لكنها لا تثبت الملكية."
+        },
+        {
+          "image": "ph5",
+          "alt": "رمز تسليم من ستة أرقام وتأكيد التسليم",
+          "title": "استعده",
+          "body": "اتفقا على مكان عام وأكّدا الإعادة وجهًا لوجه برمز تسليم يُستخدم مرة واحدة."
+        }
+      ]
+    },
+    "sides": {
+      "title": "أيًّا كان موقعك.",
+      "cards": [
+        {
+          "label": "فقدت شيئًا",
+          "title": "توقف عن البحث. ودع الإشعارات تصلك.",
+          "body": "صِف غرضك المفقود. راجع الأغراض الموجودة بالقرب منك والتطابقات المحتملة."
+        },
+        {
+          "label": "وجدت شيئًا",
+          "title": "أعِده بلمسات قليلة.",
+          "body": "شارك ما وجدته وتحقق من تفاصيل الملكية ورتّب التسليم."
+        }
+      ]
+    },
+    "safety": {
+      "title": "خصوصيتك محفوظة حتى يعود الغرض إلى صاحبه.",
+      "lede": "لا تنشر التفاصيل المميّزة علنًا. تحقّق من الملكية والتقِ في مكان عام وأبلغ عن المحتوى غير المناسب في التطبيق.",
+      "imageAlt": "محادثة مجهولة الهوية بين صاحب الغرض ومن وجده مع اقتراح لقاء في مقهى",
+      "facts": [
+        {
+          "title": "محادثة مجهولة الهوية",
+          "body": "تبادل الرسائل في التطبيق وتحقق من التفاصيل المميّزة قبل الاتفاق على الإعادة. لا تحتاج إلى مشاركة رقم هاتفك للدردشة."
+        },
+        {
+          "title": "التحقق من الملكية",
+          "body": "يسأل من وجد الغرض عن تفاصيل لا يعرفها إلا صاحبه الحقيقي."
+        },
+        {
+          "title": "أماكن لقاء آمنة",
+          "body": "اختر مكانًا عامًا مثل محطة أو مكتبة أو مركز شرطة."
+        },
+        {
+          "title": "رمز تسليم لمرة واحدة",
+          "body": "رمز من 6 أرقام يؤكد الإعادة وجهًا لوجه."
+        }
+      ]
+    },
+    "pets": {
+      "title": "عندما يُفقد حيوانك الأليف، يبحث الحي كله معك.",
+      "lede": "أبلغ عن حيوان مفقود أو شارك مشاهدة مع موقع وصورة. راجع المشاهدات لتحديد المكان التالي للبحث.",
+      "imageAlt": "خريطة لجرو كورجي مفقود مع مشاهدات شاركها الجيران"
+    },
+    "venues": {
+      "title": "تدير فندقًا أو مطارًا أو منشأة؟",
+      "body": "لديك أسئلة حول المفقودات في منشأتك؟ تواصل معنا."
+    },
+    "faq": {
+      "title": "أسئلة وأجوبة.",
+      "ledePrefix": "سؤال آخر؟ راسلنا على",
+      "items": [
+        {
+          "q": "هل Renuir مجاني؟",
+          "a": "نعم. تصفّح البلاغات ونشر بلاغك مجاني. تحتاج إلى حساب للمشاركة، وقد يتطلب النشر التحقق. خدمات Boost اختيارية ومدفوعة."
+        },
+        {
+          "q": "ما الذي يمكنني الإبلاغ عنه في Renuir؟",
+          "a": "كل ما يُفقد أو يُعثر عليه في الحياة اليومية: المحافظ والمفاتيح والهواتف والحقائب وبطاقات الهوية والمجوهرات وسماعات الأذن وغيرها. ويمكنك أيضًا الإبلاغ عن حيوان أليف مفقود أو مشاركة مشاهدة."
+        },
+        {
+          "q": "هل يعني التطابق أن الغرض لي؟",
+          "a": "لا. التطابق المقترح مجرد احتمال. قارن الصور والسمات المميزة وتحدث مع الطرف الآخر قبل ترتيب الإعادة."
+        },
+        {
+          "q": "ماذا لو لم يوجد تطابق بعد؟",
+          "a": "حدّث بلاغك وراجع الأغراض الموجودة القريبة. لا يضمن Renuir الإبلاغ عن الغرض أو مطابقته أو إعادته."
+        },
+        {
+          "q": "كيف نرتب الإعادة؟",
+          "a": "اتفقا على المكان والوقت داخل التطبيق. يؤكد رمز التسليم إتمام التبادل. ويعتمد الشحن على الخيارات المتاحة لهذه الإعادة."
+        },
+        {
+          "q": "هل يجب مشاركة معلومات حساسة؟",
+          "a": "لا تنشر كلمات المرور أو وثائق الهوية الكاملة أو بيانات الدفع في البلاغات العامة أو البريد الإلكتروني. شارك فقط المعلومات اللازمة لتقييم الغرض."
+        },
+        {
+          "q": "أين يمكنني تنزيل التطبيق؟",
+          "a": "Renuir متاح الآن على Google Play. سنضيف رابط App Store الرسمي هنا عند توفره."
+        }
+      ]
+    },
+    "final": {
+      "title": "ربما وجده أحدهم بالفعل.",
+      "body": "تصفّح البلاغات كضيف. أنشئ حسابًا للمشاركة. قد يتطلب النشر التحقق. خدمات Boost الاختيارية مدفوعة."
+    }
+  },
+  "es": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Por qué Renuir"
+        },
+        {
+          "id": "how",
+          "label": "Cómo funciona"
+        },
+        {
+          "id": "safety",
+          "label": "Seguridad"
+        },
+        {
+          "id": "venues",
+          "label": "Para empresas"
+        },
+        {
+          "id": "faq",
+          "label": "Preguntas"
+        }
+      ],
+      "language": "Idioma"
+    },
+    "cta": "Descargar la app",
+    "contact": "Contáctanos",
+    "hero": {
+      "titleLines": [
+        "¿Perdiste algo?",
+        "Recupéralo."
+      ],
+      "lede": "Publica lo que perdiste o encontraste, recibe avisos de posibles coincidencias cerca de ti y acuerda la devolución en la app.",
+      "proof": [
+        "Publicar es gratis",
+        "Avisos de posibles coincidencias",
+        "Tu número sigue siendo privado"
+      ],
+      "imageAlt": "Renuir muestra una coincidencia alta para una cartera de cuero negra perdida"
+    },
+    "stores": {
+      "appleSmall": "Descárgalo en el",
+      "googleSmall": "Disponible en"
+    },
+    "why": {
+      "title": "Menos búsquedas. Un camino más claro para recuperarlo.",
+      "lede": "Oficinas de objetos perdidos, chats y redes sociales: las pistas están repartidas. Renuir reúne los avisos de objetos perdidos y encontrados en un solo lugar.",
+      "oldTitle": "Lo de siempre",
+      "oldItems": [
+        "Publicar en decenas de grupos del barrio y esperar",
+        "Llamar a las oficinas de objetos perdidos una por una",
+        "Revisar publicaciones todos los días",
+        "Dar tu número de teléfono a desconocidos"
+      ],
+      "newItems": [
+        "Un lugar para tus publicaciones",
+        "Comparación de posibles coincidencias con IA",
+        "Avisos de posibles coincidencias",
+        "Chat en la app para acordar la devolución"
+      ]
+    },
+    "how": {
+      "title": "De perdido a otra vez en tus manos.",
+      "lede": "Tres pasos. Renuir se encarga de buscar entre medias.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Reporte de una cartera perdida con detalles sugeridos a partir de la foto",
+          "title": "Publícalo",
+          "body": "Añade fotos, una descripción, el lugar y la fecha. Con tu permiso, la IA puede sugerir detalles para tu publicación."
+        },
+        {
+          "image": "ph3",
+          "alt": "Comparación lado a lado con una coincidencia alta",
+          "title": "Recibe coincidencias",
+          "body": "Compara fotos, lugares y fechas. Las sugerencias de IA ayudan a buscar, pero no prueban la propiedad."
+        },
+        {
+          "image": "ph5",
+          "alt": "Código de entrega de seis dígitos y confirmación de entrega",
+          "title": "Recupéralo",
+          "body": "Acuerda un lugar público y confirma la devolución en persona con un código de entrega de un solo uso."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Estés del lado que estés.",
+      "cards": [
+        {
+          "label": "Perdí algo",
+          "title": "Deja de buscar. Empieza a recibir avisos.",
+          "body": "Describe tu objeto perdido. Revisa objetos encontrados cerca y posibles coincidencias."
+        },
+        {
+          "label": "Encontré algo",
+          "title": "Devuélvelo en unos toques.",
+          "body": "Publica lo que encontraste, comprueba detalles de propiedad y acuerda la entrega."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Privado hasta que vuelva a las manos correctas.",
+      "lede": "No publiques detalles identificativos únicos. Comprueba la propiedad, queda en un lugar público y denuncia contenido inapropiado desde la app.",
+      "imageAlt": "Chat anónimo entre dueño y quien lo encontró con una cita propuesta en una cafetería",
+      "facts": [
+        {
+          "title": "Chat anónimo",
+          "body": "Habla en la app y comprueba detalles identificativos antes de acordar la devolución. No necesitas compartir tu teléfono para chatear."
+        },
+        {
+          "title": "Verificación de propiedad",
+          "body": "Quien lo encontró pregunta detalles que solo el verdadero dueño conoce."
+        },
+        {
+          "title": "Puntos de encuentro seguros",
+          "body": "Elige un lugar público, como una estación, una biblioteca o una comisaría."
+        },
+        {
+          "title": "Código de entrega único",
+          "body": "Un código de 6 dígitos confirma la devolución en persona."
+        }
+      ]
+    },
+    "pets": {
+      "title": "Si se pierde tu mascota, todo el barrio la busca.",
+      "lede": "Publica una mascota perdida o comparte un avistamiento con ubicación y foto. Revisa los avistamientos para orientar tu búsqueda.",
+      "imageAlt": "Mapa con un cachorro corgi perdido y avistamientos de vecinos"
+    },
+    "venues": {
+      "title": "¿Gestionas un hotel, un aeropuerto o un recinto?",
+      "body": "¿Preguntas sobre objetos perdidos en tu establecimiento? Hablemos."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes.",
+      "ledePrefix": "¿Algo más? Escríbenos a",
+      "items": [
+        {
+          "q": "¿Renuir es gratis?",
+          "a": "Sí. Ver publicaciones y publicar las tuyas es gratis. Necesitas una cuenta para participar y publicar puede requerir verificación. Los Boosts son opcionales y de pago."
+        },
+        {
+          "q": "¿Qué puedo publicar en Renuir?",
+          "a": "Cualquier cosa que pierdas o encuentres en el día a día: carteras, llaves, móviles, bolsos, documentos de identidad, joyas, auriculares y más. También puedes avisar de una mascota perdida o compartir un avistamiento."
+        },
+        {
+          "q": "¿Una coincidencia significa que es mi objeto?",
+          "a": "No. Una coincidencia sugerida es una posibilidad. Compara las fotos y los detalles identificativos y habla con la otra persona antes de acordar la devolución."
+        },
+        {
+          "q": "¿Y si todavía no hay coincidencias?",
+          "a": "Mantén tu publicación actualizada y revisa los hallazgos cercanos. Renuir no garantiza que un objeto se publique, coincida o se devuelva."
+        },
+        {
+          "q": "¿Cómo acordamos una devolución?",
+          "a": "Usa la app para acordar lugar y hora. Un código de entrega confirma el intercambio. El envío depende de las opciones disponibles para esa devolución."
+        },
+        {
+          "q": "¿Tengo que compartir información sensible?",
+          "a": "No publiques contraseñas, documentos de identidad completos ni datos de pago. Comparte solo lo necesario para comprobar el objeto."
+        },
+        {
+          "q": "¿Dónde consigo la app?",
+          "a": "Renuir ya está disponible en Google Play. Añadiremos aquí el enlace oficial a App Store cuando esté disponible."
+        }
+      ]
+    },
+    "final": {
+      "title": "Puede que alguien ya lo tenga.",
+      "body": "Explora publicaciones como invitado. Crea una cuenta para participar. Publicar puede requerir verificación. Los Boosts opcionales son de pago."
+    }
+  },
+  "fr": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Pourquoi Renuir"
+        },
+        {
+          "id": "how",
+          "label": "Comment ça marche"
+        },
+        {
+          "id": "safety",
+          "label": "Sécurité"
+        },
+        {
+          "id": "venues",
+          "label": "Pour les pros"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ"
+        }
+      ],
+      "language": "Langue"
+    },
+    "cta": "Télécharger l’app",
+    "contact": "Nous contacter",
+    "hero": {
+      "titleLines": [
+        "Perdu quelque chose ?",
+        "On le retrouve."
+      ],
+      "lede": "Signalez ce que vous avez perdu ou trouvé, recevez des alertes sur les correspondances possibles à proximité et organisez la restitution dans l’app.",
+      "proof": [
+        "Publication gratuite",
+        "Notifications de correspondances possibles",
+        "Votre numéro reste privé"
+      ],
+      "imageAlt": "Renuir affiche une forte correspondance pour un portefeuille en cuir noir perdu"
+    },
+    "stores": {
+      "appleSmall": "Télécharger dans l’",
+      "googleSmall": "Disponible sur"
+    },
+    "why": {
+      "title": "Moins de recherches. Plus de chances de se retrouver.",
+      "lede": "Objets trouvés, groupes de discussion, réseaux sociaux : les indices sont dispersés. Renuir réunit les annonces de perte et de découverte au même endroit.",
+      "oldTitle": "La méthode habituelle",
+      "oldItems": [
+        "Publier dans des dizaines de groupes de quartier",
+        "Appeler les bureaux des objets trouvés un par un",
+        "Parcourir les annonces tous les jours",
+        "Donner votre numéro à des inconnus"
+      ],
+      "newItems": [
+        "Un seul endroit pour vos signalements",
+        "Comparaison des pistes assistée par IA",
+        "Notifications de correspondances possibles",
+        "Une messagerie pour organiser la restitution"
+      ]
+    },
+    "how": {
+      "title": "De perdu à de nouveau entre vos mains.",
+      "lede": "Trois étapes. Entre les deux, Renuir cherche pour vous.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Signalement d’un portefeuille perdu avec des détails suggérés à partir de la photo",
+          "title": "Publiez",
+          "body": "Ajoutez des photos, une description, un lieu et une date. Avec votre accord, l’IA peut suggérer des détails pour votre signalement."
+        },
+        {
+          "image": "ph3",
+          "alt": "Comparaison côte à côte avec une forte correspondance",
+          "title": "Recevez des correspondances",
+          "body": "Comparez les photos, les lieux et les dates. Les suggestions de l’IA aident à chercher, mais ne prouvent pas la propriété."
+        },
+        {
+          "image": "ph5",
+          "alt": "Code de remise à six chiffres et confirmation de remise",
+          "title": "Récupérez-le",
+          "body": "Choisissez un lieu public et confirmez la remise en personne avec un code à usage unique."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Quel que soit votre côté.",
+      "cards": [
+        {
+          "label": "J’ai perdu quelque chose",
+          "title": "Arrêtez de chercher. Soyez prévenu.",
+          "body": "Décrivez l’objet perdu. Consultez les objets trouvés à proximité et les correspondances possibles."
+        },
+        {
+          "label": "J’ai trouvé quelque chose",
+          "title": "Rendez-le en quelques gestes.",
+          "body": "Signalez votre trouvaille, vérifiez les détails de propriété et organisez la remise."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Privé jusqu’au retour entre de bonnes mains.",
+      "lede": "Gardez les détails distinctifs hors des publications publiques. Vérifiez la propriété, rencontrez-vous dans un lieu public et signalez les contenus inappropriés dans l’app.",
+      "imageAlt": "Chat anonyme entre propriétaire et personne qui a trouvé, avec un rendez-vous proposé dans un café",
+      "facts": [
+        {
+          "title": "Chat anonyme",
+          "body": "Discutez dans l’app et vérifiez les signes distinctifs avant de convenir d’une restitution. Inutile de partager votre numéro de téléphone pour discuter."
+        },
+        {
+          "title": "Vérification de propriété",
+          "body": "La personne qui a trouvé l’objet pose des questions que seul le vrai propriétaire peut connaître."
+        },
+        {
+          "title": "Lieux de rendez-vous sûrs",
+          "body": "Choisissez un lieu public comme une gare, une bibliothèque ou un commissariat."
+        },
+        {
+          "title": "Code de remise unique",
+          "body": "Un code à 6 chiffres confirme la remise en personne."
+        }
+      ]
+    },
+    "pets": {
+      "title": "Un animal disparu, et tout le quartier cherche.",
+      "lede": "Signalez un animal perdu ou partagez une observation avec un lieu et une photo. Consultez les observations pour orienter vos recherches.",
+      "imageAlt": "Carte avec un chiot corgi perdu et des signalements de voisins"
+    },
+    "venues": {
+      "title": "Vous gérez un hôtel, un aéroport ou un lieu public ?",
+      "body": "Des questions sur les objets trouvés dans votre établissement ? Contactez-nous."
+    },
+    "faq": {
+      "title": "Questions fréquentes.",
+      "ledePrefix": "Autre chose ? Écrivez à",
+      "items": [
+        {
+          "q": "Renuir est-il gratuit ?",
+          "a": "Oui. Consulter les annonces et publier les vôtres est gratuit. Il faut un compte pour participer, et une vérification peut être nécessaire pour publier. Les Boosts sont facultatifs et payants."
+        },
+        {
+          "q": "Que puis-je signaler sur Renuir ?",
+          "a": "Tout ce qui se perd ou se trouve au quotidien : portefeuilles, clés, téléphones, sacs, papiers d’identité, bijoux, écouteurs et plus encore. Vous pouvez aussi signaler un animal perdu ou partager une observation."
+        },
+        {
+          "q": "Une correspondance signifie-t-elle que c’est mon objet ?",
+          "a": "Non. Une suggestion reste une possibilité. Comparez les photos et les signes distinctifs, puis échangez avec l’autre personne avant de convenir d’un retour."
+        },
+        {
+          "q": "Et s’il n’y a pas encore de correspondance ?",
+          "a": "Gardez votre signalement à jour et consultez les trouvailles à proximité. Renuir ne garantit ni le signalement, ni la correspondance, ni le retour d’un objet."
+        },
+        {
+          "q": "Comment organiser un retour ?",
+          "a": "Convenez du lieu et de l’heure dans l’app. Un code de remise confirme l’échange. La livraison dépend des options disponibles pour ce retour."
+        },
+        {
+          "q": "Dois-je partager des informations sensibles ?",
+          "a": "Ne publiez pas de mots de passe, de pièces d’identité complètes ou de données de paiement. Partagez uniquement les informations nécessaires pour vérifier l’objet."
+        },
+        {
+          "q": "Où télécharger l’app ?",
+          "a": "Renuir est maintenant disponible sur Google Play. Nous ajouterons ici le lien officiel App Store dès qu’il sera disponible."
+        }
+      ]
+    },
+    "final": {
+      "title": "Quelqu’un l’a peut-être déjà trouvé.",
+      "body": "Consultez les annonces en tant qu’invité. Créez un compte pour participer. Une vérification peut être nécessaire pour publier. Les Boosts facultatifs sont payants."
+    }
+  },
+  "pl": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Dlaczego Renuir"
+        },
+        {
+          "id": "how",
+          "label": "Jak to działa"
+        },
+        {
+          "id": "safety",
+          "label": "Bezpieczeństwo"
+        },
+        {
+          "id": "venues",
+          "label": "Dla firm"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ"
+        }
+      ],
+      "language": "Język"
+    },
+    "cta": "Pobierz aplikację",
+    "contact": "Skontaktuj się",
+    "hero": {
+      "titleLines": [
+        "Zgubiłeś coś?",
+        "Odzyskaj to."
+      ],
+      "lede": "Zgłoś zgubę lub znalezisko, otrzymuj powiadomienia o możliwych dopasowaniach w okolicy i umów zwrot w aplikacji.",
+      "proof": [
+        "Ogłoszenia za darmo",
+        "Powiadomienia o możliwych dopasowaniach",
+        "Twój numer pozostaje prywatny"
+      ],
+      "imageAlt": "Renuir pokazuje silne dopasowanie dla zgubionego czarnego skórzanego portfela"
+    },
+    "stores": {
+      "appleSmall": "Pobierz w",
+      "googleSmall": "Pobierz z"
+    },
+    "why": {
+      "title": "Mniej szukania. Łatwiej odnaleźć zgubę.",
+      "lede": "Biura rzeczy znalezionych, czaty grupowe i media społecznościowe: wskazówki są w różnych miejscach. Renuir łączy ogłoszenia o zgubach i znaleziskach w jednym miejscu.",
+      "oldTitle": "Tak jak zwykle",
+      "oldItems": [
+        "Publikowanie w dziesiątkach lokalnych grup",
+        "Dzwonienie po kolei do biur rzeczy znalezionych",
+        "Codzienne przeglądanie ogłoszeń",
+        "Podawanie numeru telefonu obcym osobom"
+      ],
+      "newItems": [
+        "Jedno miejsce na zgłoszenie zguby lub znaleziska",
+        "Porównywanie możliwych dopasowań z pomocą AI",
+        "Powiadomienia o możliwych dopasowaniach",
+        "Czat w aplikacji do ustalenia zwrotu"
+      ]
+    },
+    "how": {
+      "title": "Od zguby z powrotem do Twoich rąk.",
+      "lede": "Trzy kroki. Szukaniem w międzyczasie zajmuje się Renuir.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Zgłoszenie zgubionego portfela ze szczegółami podpowiedzianymi na podstawie zdjęcia",
+          "title": "Dodaj ogłoszenie",
+          "body": "Dodaj zdjęcia, opis, miejsce i czas. Za Twoją zgodą AI może zaproponować szczegóły zgłoszenia."
+        },
+        {
+          "image": "ph3",
+          "alt": "Porównanie obok siebie z silnym dopasowaniem",
+          "title": "Otrzymaj dopasowania",
+          "body": "Porównaj zdjęcia, miejsca i daty. Sugestie AI pomagają w poszukiwaniach, ale nie są dowodem własności."
+        },
+        {
+          "image": "ph5",
+          "alt": "Sześciocyfrowy kod przekazania i potwierdzenie przekazania",
+          "title": "Odzyskaj zgubę",
+          "body": "Ustal publiczne miejsce spotkania i potwierdź osobisty zwrot jednorazowym kodem przekazania."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Niezależnie od tego, po której stronie jesteś.",
+      "cards": [
+        {
+          "label": "Zgubiłem coś",
+          "title": "Przestań szukać. Dostawaj powiadomienia.",
+          "body": "Opisz zgubę. Sprawdź pobliskie znaleziska i możliwe dopasowania."
+        },
+        {
+          "label": "Znalazłem coś",
+          "title": "Oddaj w kilku krokach.",
+          "body": "Zgłoś znalezisko, sprawdź szczegóły własności i umów przekazanie."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Prywatnie, aż wróci do właściwych rąk.",
+      "lede": "Nie ujawniaj publicznie cech pozwalających potwierdzić własność. Sprawdzaj właściciela, spotykaj się publicznie i zgłaszaj nieodpowiednie treści w aplikacji.",
+      "imageAlt": "Anonimowy czat właściciela ze znalazcą z propozycją spotkania w kawiarni",
+      "facts": [
+        {
+          "title": "Anonimowy czat",
+          "body": "Pisz w aplikacji i sprawdź cechy szczególne przed ustaleniem zwrotu. Nie musisz udostępniać numeru telefonu, aby rozmawiać."
+        },
+        {
+          "title": "Weryfikacja własności",
+          "body": "Znalazca pyta o szczegóły, które zna tylko prawdziwy właściciel."
+        },
+        {
+          "title": "Bezpieczne miejsca spotkań",
+          "body": "Wybierz miejsce publiczne, np. dworzec, bibliotekę lub komisariat."
+        },
+        {
+          "title": "Jednorazowy kod przekazania",
+          "body": "6-cyfrowy kod potwierdza zwrot na miejscu."
+        }
+      ]
+    },
+    "pets": {
+      "title": "Gdy zaginie pupil, szuka cała okolica.",
+      "lede": "Zgłoś zaginięcie zwierzęcia lub dodaj obserwację ze zdjęciem i lokalizacją. Przeglądaj obserwacje, aby zaplanować dalsze poszukiwania.",
+      "imageAlt": "Mapa z zaginionym szczeniakiem corgi i obserwacjami sąsiadów"
+    },
+    "venues": {
+      "title": "Prowadzisz hotel, lotnisko lub obiekt?",
+      "body": "Pytania o rzeczy znalezione w Twoim obiekcie? Porozmawiajmy."
+    },
+    "faq": {
+      "title": "Pytania i odpowiedzi.",
+      "ledePrefix": "Coś jeszcze? Napisz na",
+      "items": [
+        {
+          "q": "Czy Renuir jest darmowy?",
+          "a": "Tak. Przeglądanie zgłoszeń i dodawanie własnych jest bezpłatne. Aby uczestniczyć, potrzebujesz konta, a publikacja może wymagać weryfikacji. Boosty są opcjonalne i płatne."
+        },
+        {
+          "q": "Co mogę zgłosić w Renuir?",
+          "a": "Wszystko, co gubi się lub znajduje na co dzień: portfele, klucze, telefony, torby, dowody osobiste, biżuterię, słuchawki i nie tylko. Możesz też zgłosić zaginione zwierzę lub podzielić się informacją, gdzie je widziano."
+        },
+        {
+          "q": "Czy dopasowanie oznacza, że to mój przedmiot?",
+          "a": "Nie. Sugestia to tylko możliwość. Porównaj zdjęcia i cechy przedmiotu, a następnie porozmawiaj z drugą osobą przed ustaleniem zwrotu."
+        },
+        {
+          "q": "Co jeśli nie ma jeszcze dopasowania?",
+          "a": "Aktualizuj zgłoszenie i sprawdzaj znaleziska w pobliżu. Renuir nie gwarantuje zgłoszenia, dopasowania ani zwrotu przedmiotu."
+        },
+        {
+          "q": "Jak ustalić zwrot?",
+          "a": "Ustalcie miejsce i czas w aplikacji. Kod przekazania potwierdza wymianę. Wysyłka zależy od dostępnych opcji dla danego zwrotu."
+        },
+        {
+          "q": "Czy muszę udostępniać wrażliwe dane?",
+          "a": "Nie publikuj haseł, pełnych dokumentów tożsamości ani danych płatniczych. Udostępniaj tylko informacje potrzebne do sprawdzenia przedmiotu."
+        },
+        {
+          "q": "Gdzie pobrać aplikację?",
+          "a": "Renuir jest już dostępny w Google Play. Oficjalny link do App Store dodamy tutaj, gdy będzie dostępny."
+        }
+      ]
+    },
+    "final": {
+      "title": "Może ktoś już to znalazł.",
+      "body": "Przeglądaj zgłoszenia jako gość. Załóż konto, aby uczestniczyć. Publikacja może wymagać weryfikacji. Opcjonalne Boosty są płatne."
+    }
+  },
+  "pt": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Porquê a Renuir"
+        },
+        {
+          "id": "how",
+          "label": "Como funciona"
+        },
+        {
+          "id": "safety",
+          "label": "Segurança"
+        },
+        {
+          "id": "venues",
+          "label": "Para empresas"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ"
+        }
+      ],
+      "language": "Idioma"
+    },
+    "cta": "Descarregar a app",
+    "contact": "Fale connosco",
+    "hero": {
+      "titleLines": [
+        "Perdeu algo?",
+        "Vamos recuperá-lo."
+      ],
+      "lede": "Publique o que perdeu ou encontrou, receba alertas de possíveis correspondências por perto e combine a devolução na app.",
+      "proof": [
+        "Publicar é grátis",
+        "Notificações de possíveis correspondências",
+        "O seu número fica privado"
+      ],
+      "imageAlt": "A Renuir mostra uma correspondência forte para uma carteira de pele preta perdida"
+    },
+    "stores": {
+      "appleSmall": "Descarregar na",
+      "googleSmall": "Disponível no"
+    },
+    "why": {
+      "title": "Menos procura. Um caminho mais simples para reencontrar.",
+      "lede": "Balcões de perdidos e achados, conversas de grupo e redes sociais: as pistas estão dispersas. A Renuir reúne os anúncios num só lugar.",
+      "oldTitle": "O costume",
+      "oldItems": [
+        "Publicar em dezenas de grupos do bairro e esperar",
+        "Ligar para os perdidos e achados um a um",
+        "Ver publicações todos os dias",
+        "Dar o seu número a desconhecidos"
+      ],
+      "newItems": [
+        "Um lugar para as suas publicações",
+        "Comparação de possíveis correspondências com IA",
+        "Notificações de possíveis correspondências",
+        "Conversa na app para combinar a devolução"
+      ]
+    },
+    "how": {
+      "title": "De perdido a novamente nas suas mãos.",
+      "lede": "Três passos. Pelo meio, a Renuir procura por si.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Reporte de uma carteira perdida com detalhes sugeridos a partir da foto",
+          "title": "Publique",
+          "body": "Adicione fotografias, uma descrição, o local e a data. Com a sua autorização, a IA pode sugerir detalhes para a publicação."
+        },
+        {
+          "image": "ph3",
+          "alt": "Comparação lado a lado com uma correspondência forte",
+          "title": "Receba correspondências",
+          "body": "Compare fotografias, locais e datas. As sugestões de IA ajudam na pesquisa, mas não comprovam a propriedade."
+        },
+        {
+          "image": "ph5",
+          "alt": "Código de entrega de seis dígitos e confirmação de entrega",
+          "title": "Recupere-o",
+          "body": "Combine um local público e confirme a devolução presencial com um código de entrega de utilização única."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Seja qual for o seu lado.",
+      "cards": [
+        {
+          "label": "Perdi algo",
+          "title": "Pare de procurar. Comece a receber avisos.",
+          "body": "Descreva o objeto perdido. Consulte achados próximos e possíveis correspondências."
+        },
+        {
+          "label": "Encontrei algo",
+          "title": "Devolva em poucos toques.",
+          "body": "Publique o que encontrou, verifique detalhes de propriedade e combine a entrega."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Privado até voltar às mãos certas.",
+      "lede": "Não publique detalhes identificativos únicos. Verifique a propriedade, encontre-se num local público e denuncie conteúdo inadequado na app.",
+      "imageAlt": "Conversa anónima entre o dono e quem encontrou, com um encontro proposto num café",
+      "facts": [
+        {
+          "title": "Conversa anónima",
+          "body": "Troque mensagens na app e verifique detalhes distintivos antes de combinar a devolução. Não precisa de partilhar o telefone para conversar."
+        },
+        {
+          "title": "Verificação de propriedade",
+          "body": "Quem encontrou pergunta detalhes que só o verdadeiro dono conhece."
+        },
+        {
+          "title": "Pontos de encontro seguros",
+          "body": "Escolha um local público, como uma estação, uma biblioteca ou uma esquadra."
+        },
+        {
+          "title": "Código de entrega único",
+          "body": "Um código de 6 dígitos confirma a devolução em pessoa."
+        }
+      ]
+    },
+    "pets": {
+      "title": "Um animal desaparecido, e o bairro inteiro procura.",
+      "lede": "Publique um animal desaparecido ou partilhe um avistamento com localização e fotografia. Consulte avistamentos para orientar a procura.",
+      "imageAlt": "Mapa com um cachorro corgi perdido e avistamentos de vizinhos"
+    },
+    "venues": {
+      "title": "Gere um hotel, um aeroporto ou um espaço?",
+      "body": "Dúvidas sobre objetos perdidos no seu estabelecimento? Fale connosco."
+    },
+    "faq": {
+      "title": "Perguntas frequentes.",
+      "ledePrefix": "Mais alguma coisa? Escreva para",
+      "items": [
+        {
+          "q": "A Renuir é gratuita?",
+          "a": "Sim. Ver publicações e criar as suas é gratuito. Precisa de uma conta para participar e publicar pode exigir verificação. Os Boosts são opcionais e pagos."
+        },
+        {
+          "q": "O que posso publicar na Renuir?",
+          "a": "Tudo o que se perde ou encontra no dia a dia: carteiras, chaves, telemóveis, malas, documentos de identificação, joias, auscultadores e muito mais. Também pode publicar um animal desaparecido ou partilhar um avistamento."
+        },
+        {
+          "q": "Uma correspondência significa que o objeto é meu?",
+          "a": "Não. Uma sugestão é apenas uma possibilidade. Compare as fotos e os detalhes identificativos e fale com a outra pessoa antes de combinar a devolução."
+        },
+        {
+          "q": "E se ainda não houver correspondências?",
+          "a": "Mantenha a publicação atualizada e consulte os objetos encontrados nas proximidades. A Renuir não garante que um objeto seja publicado, identificado ou devolvido."
+        },
+        {
+          "q": "Como combinamos a devolução?",
+          "a": "Use a app para combinar o local e a hora. Um código de entrega confirma a troca. O envio depende das opções disponíveis para essa devolução."
+        },
+        {
+          "q": "Preciso de partilhar informações sensíveis?",
+          "a": "Não publique palavras-passe, documentos de identificação completos nem dados de pagamento. Partilhe apenas o necessário para verificar o objeto."
+        },
+        {
+          "q": "Onde posso obter a app?",
+          "a": "A Renuir já está disponível no Google Play. Vamos adicionar aqui o link oficial da App Store quando estiver disponível."
+        }
+      ]
+    },
+    "final": {
+      "title": "Talvez alguém já o tenha.",
+      "body": "Explore publicações como visitante. Crie uma conta para participar. Publicar pode exigir verificação. Os Boosts opcionais são pagos."
+    }
+  },
+  "tr": {
+    "nav": {
+      "links": [
+        {
+          "id": "why",
+          "label": "Neden Renuir"
+        },
+        {
+          "id": "how",
+          "label": "Nasıl çalışır"
+        },
+        {
+          "id": "safety",
+          "label": "Güvenlik"
+        },
+        {
+          "id": "venues",
+          "label": "İşletmeler için"
+        },
+        {
+          "id": "faq",
+          "label": "SSS"
+        }
+      ],
+      "language": "Dil"
+    },
+    "cta": "Uygulamayı indirin",
+    "contact": "Bize ulaşın",
+    "hero": {
+      "titleLines": [
+        "Bir şey mi kaybettiniz?",
+        "Geri alalım."
+      ],
+      "lede": "Kaybettiğiniz veya bulduğunuz eşyayı bildirin, yakındaki olası eşleşmeler için bildirim alın ve iadeyi uygulama içinden planlayın.",
+      "proof": [
+        "İlan vermek ücretsiz",
+        "Olası eşleşmeler hakkında bildirimler",
+        "Numaranız gizli kalır"
+      ],
+      "imageAlt": "Renuir, kayıp siyah deri cüzdan için güçlü bir eşleşme gösteriyor"
+    },
+    "stores": {
+      "appleSmall": "Hemen indirin",
+      "googleSmall": "Buradan alın"
+    },
+    "why": {
+      "title": "Daha az arama. Eşyanızı bulmak için daha net bir yol.",
+      "lede": "Kayıp eşya büroları, grup sohbetleri ve sosyal medya: ipuçları farklı yerlerde. Renuir, kayıp ve bulunan eşya ilanlarını tek yerde buluşturur.",
+      "oldTitle": "Alışılmış yol",
+      "oldItems": [
+        "Onlarca mahalle grubunda paylaşıp ummak",
+        "Kayıp eşya bürolarını tek tek aramak",
+        "Her gün ilanlara bakmak",
+        "Telefon numaranızı yabancılara vermek"
+      ],
+      "newItems": [
+        "Kayıp veya bulunan eşya bildiriminiz için tek yer",
+        "Olası eşleşmelerin yapay zekâ destekli karşılaştırması",
+        "Olası eşleşmeler hakkında bildirimler",
+        "İadeyi planlamak için uygulama içi sohbet"
+      ]
+    },
+    "how": {
+      "title": "Kayıptan tekrar elinize.",
+      "lede": "Üç adım. Aradaki aramayı Renuir yapar.",
+      "steps": [
+        {
+          "image": "ph2",
+          "alt": "Fotoğraftan önerilen ayrıntılarla kayıp cüzdan bildirimi",
+          "title": "İlan verin",
+          "body": "Fotoğraf, açıklama, yer ve zaman ekleyin. İzninizle yapay zekâ bildiriminiz için ayrıntılar önerebilir."
+        },
+        {
+          "image": "ph3",
+          "alt": "Güçlü eşleşmeyi gösteren yan yana karşılaştırma",
+          "title": "Eşleşin",
+          "body": "Fotoğrafları, yerleri ve zamanları karşılaştırın. Yapay zekâ önerileri aramaya yardımcı olur; sahipliği kanıtlamaz."
+        },
+        {
+          "image": "ph5",
+          "alt": "Altı haneli teslim kodu ve teslim onayı",
+          "title": "Geri alın",
+          "body": "Halka açık bir buluşma yeri seçin ve yüz yüze iadeyi tek kullanımlık teslim koduyla onaylayın."
+        }
+      ]
+    },
+    "sides": {
+      "title": "Hangi tarafta olursanız olun.",
+      "cards": [
+        {
+          "label": "Bir şey kaybettim",
+          "title": "Aramayı bırakın. Bildirim alın.",
+          "body": "Kaybolan eşyanızı tarif edin. Yakındaki bulunan eşyaları ve olası eşleşmeleri inceleyin."
+        },
+        {
+          "label": "Bir şey buldum",
+          "title": "Birkaç dokunuşla geri verin.",
+          "body": "Bulduğunuz eşyayı paylaşın, sahiplik ayrıntılarını kontrol edin ve teslimi planlayın."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Doğru ellere ulaşana kadar gizli.",
+      "lede": "Ayırt edici ayrıntıları herkese açık gönderilerde paylaşmayın. Sahipliği kontrol edin, halka açık bir yerde buluşun ve uygunsuz içeriği uygulamada bildirin.",
+      "imageAlt": "Eşya sahibi ile bulan kişi arasında, bir kafede buluşma önerisi içeren anonim sohbet",
+      "facts": [
+        {
+          "title": "Anonim sohbet",
+          "body": "İadeyi planlamadan önce uygulamada mesajlaşın ve ayırt edici ayrıntıları kontrol edin. Sohbet için telefon numaranızı paylaşmanız gerekmez."
+        },
+        {
+          "title": "Sahiplik kontrolü",
+          "body": "Bulan kişi, yalnızca gerçek sahibinin bileceği ayrıntıları sorar."
+        },
+        {
+          "title": "Güvenli buluşma noktaları",
+          "body": "İstasyon, kütüphane veya karakol gibi herkese açık bir yer seçin."
+        },
+        {
+          "title": "Tek kullanımlık teslim kodu",
+          "body": "6 haneli bir kod, teslimi yüz yüze onaylar."
+        }
+      ]
+    },
+    "pets": {
+      "title": "Dostunuz kaybolduğunda bütün mahalle arar.",
+      "lede": "Kayıp bir evcil hayvanı bildirin veya konum ve fotoğrafla bir görülme paylaşın. Aramayı yönlendirmek için görülmeleri inceleyin.",
+      "imageAlt": "Kayıp bir corgi yavrusu ve komşuların paylaştığı görülme bildirimleriyle harita"
+    },
+    "venues": {
+      "title": "Bir otel, havalimanı veya mekân mı işletiyorsunuz?",
+      "body": "İşletmenizdeki kayıp eşyalar hakkında sorunuz mu var? Bize ulaşın."
+    },
+    "faq": {
+      "title": "Sık sorulan sorular.",
+      "ledePrefix": "Başka bir sorunuz mu var? Yazın:",
+      "items": [
+        {
+          "q": "Renuir ücretsiz mi?",
+          "a": "Evet. Bildirimleri incelemek ve kendi bildiriminizi yayınlamak ücretsizdir. Katılmak için hesap gerekir ve yayınlamak doğrulama gerektirebilir. Boostlar isteğe bağlı ve ücretlidir."
+        },
+        {
+          "q": "Renuir’de neleri bildirebilirim?",
+          "a": "Günlük hayatta kaybolan veya bulunan her şeyi: cüzdan, anahtar, telefon, çanta, kimlik kartı, takı, kulaklık ve daha fazlası. Kayıp bir evcil hayvanı da bildirebilir veya bir görülme paylaşabilirsiniz."
+        },
+        {
+          "q": "Eşleşme, eşyanın benim olduğu anlamına mı gelir?",
+          "a": "Hayır. Önerilen eşleşme yalnızca bir olasılıktır. Fotoğrafları ve ayırt edici özellikleri karşılaştırın, iade ayarlamadan önce diğer kişiyle konuşun."
+        },
+        {
+          "q": "Henüz eşleşme yoksa ne yapmalıyım?",
+          "a": "Bildiriminizi güncel tutun ve yakındaki bulunan eşyaları inceleyin. Renuir, bir eşyanın bildirilmesini, eşleşmesini veya iade edilmesini garanti etmez."
+        },
+        {
+          "q": "İadeyi nasıl ayarlarız?",
+          "a": "Uygulamada yer ve saat belirleyin. Teslim kodu değişimi doğrular. Kargo, o iade için mevcut seçeneklere bağlıdır."
+        },
+        {
+          "q": "Hassas bilgileri paylaşmam gerekir mi?",
+          "a": "Şifreleri, tam kimlik belgelerini veya ödeme bilgilerini herkese açık bildirimlerde ya da e-postalarda paylaşmayın. Yalnızca eşyayı değerlendirmek için gereken bilgileri paylaşın."
+        },
+        {
+          "q": "Uygulamayı nereden indirebilirim?",
+          "a": "Renuir artık Google Play’de. Resmî App Store bağlantısını hazır olduğunda buraya ekleyeceğiz."
+        }
+      ]
+    },
+    "final": {
+      "title": "Belki birisi çoktan buldu.",
+      "body": "Misafir olarak bildirimleri inceleyin. Katılmak için hesap oluşturun. Yayınlamak doğrulama gerektirebilir. İsteğe bağlı Boostlar ücretlidir."
+    }
+  }
+}

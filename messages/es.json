@@ -113,20 +113,20 @@
   "about": {
     "mission": {
       "eyebrow": "Por qué existimos",
-      "headline": "La gestión de objetos perdidos está rota. Nosotros arreglamos la base.",
-      "lead": "Cada día, los establecimientos acumulan objetos que nadie puede vincular a un propietario, y las personas renuncian a cosas que podrían haber recuperado.",
-      "body": "Publica un objeto perdido o encontrado, revisa posibles coincidencias y acuerda la devolución en Renuir.",
+      "headline": "Lo encontrado merece un camino de vuelta.",
+      "lead": "Un objeto encontrado y la persona que lo busca pueden estar más cerca de lo que creen. La información que los conecta suele estar dispersa.",
+      "body": "Renuir reúne a las dos partes en un solo lugar: la publicación de quien perdió algo, la de quien lo encontró y una forma de acordar la devolución en la app.",
       "stat1Label": "Plataforma para cada objeto perdido, desde el registro hasta la devolución",
       "stat2Label": "Tiempo de respuesta previsto para cada solicitud de demostración de socios",
       "stat3Label": "Diseñado según los estándares de protección de datos de la UE desde el primer día"
     },
     "hero": {
-      "headline": "Estamos aquí para ayudar",
-      "subtitle": "Renuir existe para ayudar a las personas a recuperar lo que han perdido, sin pánico, presión ni incertidumbre.",
+      "headline": "Una forma más clara de reunir lo perdido y lo encontrado.",
+      "subtitle": "Renuir reúne publicaciones, posibles coincidencias y acuerdos de devolución en un solo lugar, para las personas y los lugares que visitan.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
-      "ctaPrimary": "Reservar una demo",
-      "ctaSecondary": "Ver cómo funciona"
+      "ctaPrimary": "Contáctanos",
+      "ctaSecondary": "Descargar la app"
     },
     "team": {
       "headline": "El equipo detrás de Renuir",
@@ -155,7 +155,7 @@
     "contact": {
       "badge": "Contáctanos",
       "headline": "Hablemos.",
-      "subtitle": "¿Preguntas sobre Renuir?",
+      "subtitle": "¿Preguntas sobre Renuir o sobre los objetos perdidos en tu establecimiento? Escríbenos y te responderemos por correo.",
       "sidebar": {
         "title": "Información de contacto",
         "emailLabel": "Email",
@@ -427,7 +427,7 @@
     "forIndividuals": "Para Particulares",
     "forIndividualsDesc": "Descarga la app y empieza a recuperar.",
     "forIndividualsCta": "Descargar la app",
-    "tagline": "La plataforma de recuperación para objetos perdidos. Reporta una vez, recupera más rápido.",
+    "tagline": "Un lugar práctico para reunir lo perdido y lo encontrado, comprobar los detalles y acordar la devolución.",
     "company": "Empresa",
     "legal": "Legal",
     "forBusinesses": "Para Empresas",
@@ -464,7 +464,7 @@
       "namePlaceholder": "Tu nombre",
       "organization": "Organización",
       "organizationPlaceholder": "Organización, si corresponde",
-      "email": "Correo de trabajo",
+      "email": "Correo electrónico",
       "emailPlaceholder": "tu@ejemplo.es",
       "messageLabel": "¿Qué te gustaría saber?",
       "messageOptional": "(opcional)",
@@ -472,7 +472,7 @@
       "error": "Algo salió mal. Inténtalo de nuevo.",
       "cta": "Solicitar incorporación",
       "successTitle": "Gracias, recibido.",
-      "successBody": "Nuestro equipo se pondrá en contacto en un plazo de un día laborable para configurar tu establecimiento."
+      "successBody": "Nuestro equipo se pondrá en contacto contigo sobre tu consulta y los siguientes pasos."
     },
     "consentText": "Al enviar, aceptas que Renuir se ponga en contacto contigo.",
     "consentLink": "Política de privacidad",
@@ -653,5 +653,13 @@
     "partial": "Ya disponible en Google Play. Añadiremos el enlace a App Store cuando la ficha sea pública.",
     "status": "Añadiremos los enlaces de App Store y Google Play cuando las fichas sean públicas.",
     "preview": "Ver cómo funciona"
+  },
+  "errors": {
+    "notFoundTitle": "No hemos encontrado esa página.",
+    "notFoundBody": "Puede que el enlace esté desactualizado o que la página se haya movido.",
+    "backHome": "Volver al inicio",
+    "errorTitle": "Algo ha salido mal.",
+    "errorBody": "Es cosa nuestra. Inténtalo de nuevo o vuelve en unos minutos.",
+    "retry": "Reintentar"
   }
 }

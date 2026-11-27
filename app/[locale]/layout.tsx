@@ -5,8 +5,11 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { SITE_URL, shouldIndex, languageAlternates } from "@/lib/site";
 import "../globals.css";
-import "@/components/product/supplied.css";
-import Footer from "@/components/shared/footer/Footer";
+import { preload } from "react-dom";
+import Footer from "@/components/site/Footer";
+import Header from "@/components/site/Header";
+import { RevealObserver } from "@/components/site/Reveal";
+import { getLanding } from "@/content/landing";
 import { CookieConsent } from "@/components/shared/CookieConsent";
 import { ConsentedAnalytics } from "@/components/shared/ConsentedAnalytics";
 
@@ -76,21 +79,40 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const messages = await getMessages();
+  // Client components only need these namespaces. Sending the whole catalogue (legal
+  // texts included) would add well over 100 KB of HTML to every page.
+  const pick = (key: string) => (messages as Record<string, unknown>)[key];
+  const legal = pick("legal") as Record<string, Record<string, unknown>> | undefined;
+  const clientMessages = {
+    nav: pick("nav"),
+    common: pick("common"),
+    cookies: pick("cookies"),
+    errors: pick("errors"),
+    downloads: pick("downloads"),
+    legal: { cookies: { title: legal?.cookies?.title } },
+  } as typeof messages;
   const t = await getTranslations("nav");
   const dir = locale === "ar" ? "rtl" : "ltr";
+  const content = getLanding(locale);
+
+  // The two cuts that paint the first screen.
+  preload("/fonts/neue/web/PPNeueMontreal-Medium.woff2", { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  preload("/fonts/neue/web/PPNeueMontreal-Regular.woff2", { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
 
   return (
-    <html lang={locale} dir={dir} suppressHydrationWarning>
-      <body className="antialiased bg-background">
+    <html lang={locale} dir={dir} data-scroll-behavior="smooth" suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white focus:outline-none"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:start-4 focus:z-[100] focus:rounded-full focus:bg-brand focus:px-5 focus:py-3 focus:text-white"
         >
           {t("skip")}
         </a>
-        <NextIntlClientProvider locale={locale} messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={clientMessages}>
+          <Header links={content.nav.links} cta={content.cta} languageLabel={content.nav.language} />
           {children}
           <Footer />
+          <RevealObserver />
           <CookieConsent />
           <ConsentedAnalytics />
         </NextIntlClientProvider>

@@ -1,10 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight, Check, Copy, ExternalLink, Smartphone } from "lucide-react";
+import { ArrowUpRight, Check, Copy } from "lucide-react";
 
+import { Logo } from "@/components/site/Logo";
 import { appStoreLinks } from "@/lib/app-stores";
 
 const IOS_STORE_URL: string = appStoreLinks.apple;
@@ -13,8 +12,9 @@ const ANDROID_STORE_URL: string = appStoreLinks.google;
 type PostDeepLinkLandingProps = { postId: string };
 
 const getPreferredStoreUrl = () => {
-  if (typeof navigator === "undefined") return IOS_STORE_URL;
-  return /android/i.test(navigator.userAgent) ? ANDROID_STORE_URL : IOS_STORE_URL;
+  // Fall back to whichever store has a public listing.
+  if (typeof navigator === "undefined") return IOS_STORE_URL || ANDROID_STORE_URL;
+  return /android/i.test(navigator.userAgent) ? ANDROID_STORE_URL || IOS_STORE_URL : IOS_STORE_URL || ANDROID_STORE_URL;
 };
 
 const isMobileBrowser = () =>
@@ -22,7 +22,7 @@ const isMobileBrowser = () =>
 
 export default function PostDeepLinkLanding({ postId }: PostDeepLinkLandingProps) {
   const [status, setStatus] = useState<"checking" | "ready" | "not-opened">("checking");
-  const [storeUrl, setStoreUrl] = useState(IOS_STORE_URL);
+  const [storeUrl, setStoreUrl] = useState(IOS_STORE_URL || ANDROID_STORE_URL);
   const [copied, setCopied] = useState(false);
   const manualLaunchCleanup = useRef<(() => void) | null>(null);
   const appUrl = useMemo(() => `com.renuir.app://post/${encodeURIComponent(postId)}`, [postId]);
@@ -106,52 +106,54 @@ export default function PostDeepLinkLanding({ postId }: PostDeepLinkLandingProps
     }
   };
 
+  const statusText =
+    status === "checking"
+      ? "Opening Renuir..."
+      : status === "not-opened"
+        ? "Renuir did not open. Install the app, then open this link again."
+        : "On a computer? Open this link on your phone to view the post in the app.";
+
   return (
-    <main id="main-content" className="min-h-screen bg-[#f5f7fb] text-[#15171f]">
-      <div className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-5 py-5 sm:px-8 sm:py-8">
-        <header className="flex items-center justify-between">
-          <Link href="/" aria-label="Renuir home" className="inline-flex items-center gap-2">
-            <Image src="/images/icons/renuirlogo.png" alt="Renuir" width={108} height={36} priority className="h-auto w-[92px] sm:w-[108px]" />
-          </Link>
-          <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#596174]">Shared post</span>
-        </header>
-
-        <section className="grid flex-1 items-center gap-10 py-12 md:grid-cols-[1.05fr_0.95fr] md:gap-16 md:py-16">
-          <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#dce2ef] bg-white px-3.5 py-2 text-sm font-semibold text-[#596174] shadow-sm">
-              <Smartphone className="size-4 text-[#2541e8]" aria-hidden="true" />
-              Renuir lost &amp; found
-            </div>
-            <h1 className="max-w-xl text-[2.55rem] font-black leading-[1.02] tracking-[-0.045em] text-[#111521] sm:text-6xl">This post is waiting in the Renuir app.</h1>
-            <p className="mt-6 max-w-lg text-base leading-7 text-[#626a7c] sm:text-lg">Open the shared post to view the item, contact the poster, and help return it to its owner.</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a href={appUrl} onClick={handleOpenApp} className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-[#2541e8] px-5 text-sm font-bold text-white shadow-[0_12px_28px_rgba(37,65,232,0.25)] transition hover:bg-[#1d35c6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2541e8]">Open in Renuir <ArrowUpRight className="size-4" aria-hidden="true" /></a>
-              {storeUrl ? (<a href={storeUrl} className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-[#d5dbe8] bg-white px-5 text-sm font-bold text-[#202638] transition hover:border-[#2541e8] hover:text-[#2541e8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2541e8]">Get the app <ExternalLink className="size-4" aria-hidden="true" /></a>) : (
-                <button type="button" disabled title="Download link not available yet" className="inline-flex h-12 cursor-not-allowed items-center justify-center gap-2 rounded-xl border border-[#d5dbe8] bg-white px-5 text-sm font-bold text-[#202638] opacity-60">Get the app <ExternalLink className="size-4" aria-hidden="true" /></button>
-              )}
-            </div>
-            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold text-[#2541e8]">
-              {IOS_STORE_URL && <a href={IOS_STORE_URL} className="hover:underline">App Store</a>}
-              {ANDROID_STORE_URL && <a href={ANDROID_STORE_URL} className="hover:underline">Google Play</a>}
-              <button type="button" onClick={handleCopy} className="inline-flex items-center gap-1.5 text-[#596174] hover:text-[#2541e8]" aria-label="Copy share link">
-                {copied ? <Check className="size-4 text-emerald-600" aria-hidden="true" /> : <Copy className="size-4" aria-hidden="true" />}
-                {copied ? "Copied" : "Copy link"}
+    <main id="main-content" className="shell pb-24 pt-36 sm:pb-32 sm:pt-44">
+      <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
+        <div>
+          <h1 className="t-h1 max-w-[14ch]">Open this post in Renuir.</h1>
+          <p className="t-lede rise mt-7 max-w-lg" style={{ "--rise-i": 1 } as React.CSSProperties}>
+            See the item, message the person who posted it and help get it back to its owner.
+          </p>
+          <div className="rise mt-9 flex flex-wrap gap-3" style={{ "--rise-i": 2 } as React.CSSProperties}>
+            <a href={appUrl} onClick={handleOpenApp} className="btn btn-brand btn-arrow ps-6">
+              Open in Renuir
+              <span className="disc">
+                <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden="true" />
+              </span>
+            </a>
+            {storeUrl ? (
+              <a href={storeUrl} className="btn btn-quiet">Get the app</a>
+            ) : (
+              <button type="button" disabled className="btn btn-quiet cursor-not-allowed opacity-50">
+                Get the app
               </button>
-            </div>
-            <p className="mt-6 min-h-5 text-sm text-[#596174]" aria-live="polite">
-              {status === "checking" ? "Trying to open Renuir..." : status === "not-opened" ? "Renuir did not open. Get the app, then tap this link again." : "You can also open this link on a desktop browser."}
-            </p>
+            )}
           </div>
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 text-[0.9375rem]">
+            {IOS_STORE_URL && <a href={IOS_STORE_URL} className="link">App Store</a>}
+            {ANDROID_STORE_URL && <a href={ANDROID_STORE_URL} className="link">Google Play</a>}
+            <button type="button" onClick={handleCopy} className="inline-flex cursor-pointer items-center gap-2 font-medium text-ink-2 transition-colors duration-300 hover:text-ink">
+              {copied ? <Check className="size-4 text-brand-ink" strokeWidth={2} aria-hidden="true" /> : <Copy className="size-4" strokeWidth={1.5} aria-hidden="true" />}
+              {copied ? "Link copied" : "Copy link"}
+            </button>
+          </div>
+          <p className="t-small mt-7 min-h-6" aria-live="polite">{statusText}</p>
+        </div>
 
-          <div className="relative overflow-hidden rounded-3xl bg-[#17214a] p-6 text-white shadow-[0_24px_70px_rgba(23,33,74,0.18)] sm:p-8">
-            <div className="absolute -right-16 -top-16 size-48 rounded-full border-[26px] border-[#6477ef]/25" aria-hidden="true" />
-            <div className="relative">
-              <div className="flex items-start justify-between"><div><p className="text-xs font-bold uppercase tracking-[0.18em] text-[#b7c0ff]">Shared post</p><p className="mt-3 text-3xl font-black tracking-[-0.03em]">#{postId}</p></div><div className="flex size-11 items-center justify-center rounded-2xl bg-white/10 text-[#c9d0ff]"><Smartphone className="size-5" aria-hidden="true" /></div></div>
-              <div className="mt-14 rounded-2xl border border-white/10 bg-white/[0.08] p-5"><p className="text-sm font-semibold text-white/90">Continue in the app</p><p className="mt-2 text-sm leading-6 text-[#c8cff0]">Your post ID is carried across automatically, so you can continue without searching.</p></div>
-              <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-[#b7c0ff]"><span className="size-2 rounded-full bg-emerald-400" aria-hidden="true" />Secure link</div>
-            </div>
+        <div className="stage-in stage-brand flex aspect-[5/4] flex-col justify-between rounded-3xl p-8 sm:p-11">
+          <Logo className="h-8 w-auto self-start" />
+          <div>
+            <p className="text-[0.9375rem] text-white/75">Shared post</p>
+            <p className="mt-2 text-[clamp(3rem,7vw,5rem)] font-medium leading-none tracking-[-0.03em]">#{postId}</p>
           </div>
-        </section>
+        </div>
       </div>
     </main>
   );

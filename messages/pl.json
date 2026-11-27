@@ -113,20 +113,20 @@
   "about": {
     "mission": {
       "eyebrow": "Dlaczego istniejemy",
-      "headline": "Obsługa rzeczy znalezionych jest niewydolna. My naprawiamy jej fundamenty.",
-      "lead": "Każdego dnia obiekty gromadzą przedmioty, których nie da się powiązać z właścicielem, a ludzie rezygnują z rzeczy, które mogliby odzyskać.",
-      "body": "Zgłoś zgubę lub znalezisko, sprawdź możliwe dopasowania i umów zwrot w Renuir.",
+      "headline": "Dobre znaleziska zasługują na drogę powrotną.",
+      "lead": "Znaleziona rzecz i osoba, która jej szuka, mogą być bliżej siebie, niż się wydaje. Informacje, które je łączą, są często rozproszone.",
+      "body": "Renuir łączy obie strony w jednym miejscu: zgłoszenie osoby, która coś zgubiła, zgłoszenie osoby, która to znalazła, oraz możliwość umówienia zwrotu w aplikacji.",
       "stat1Label": "Platforma dla każdego zgubionego przedmiotu, od rejestracji po zwrot",
       "stat2Label": "Docelowy czas odpowiedzi na każdą prośbę partnera o prezentację",
       "stat3Label": "Zbudowana zgodnie z unijnymi standardami ochrony danych od pierwszego dnia"
     },
     "hero": {
-      "headline": "Jesteśmy tu, by pomóc",
-      "subtitle": "Renuir istnieje, by pomagać ludziom odzyskiwać to, co zgubili, bez paniki, presji i niepewności.",
+      "headline": "Prostszy sposób, by połączyć zguby ze znaleziskami.",
+      "subtitle": "Renuir łączy zgłoszenia, możliwe dopasowania i ustalenia dotyczące zwrotu w jednym miejscu, dla ludzi i miejsc, które odwiedzają.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
-      "ctaPrimary": "Umów demo",
-      "ctaSecondary": "Zobacz, jak to działa"
+      "ctaPrimary": "Skontaktuj się",
+      "ctaSecondary": "Pobierz aplikację"
     },
     "team": {
       "headline": "Zespół stojący za Renuir",
@@ -155,7 +155,7 @@
     "contact": {
       "badge": "Kontakt",
       "headline": "Porozmawiajmy.",
-      "subtitle": "Pytania o Renuir?",
+      "subtitle": "Masz pytania o Renuir albo o rzeczy znalezione w Twoim obiekcie? Napisz do nas, odpowiemy e-mailem.",
       "sidebar": {
         "title": "Dane kontaktowe",
         "emailLabel": "E-mail",
@@ -427,7 +427,7 @@
     "forIndividuals": "Dla osób prywatnych",
     "forIndividualsDesc": "Pobierz aplikację i zacznij odzyskiwać.",
     "forIndividualsCta": "Pobierz aplikację",
-    "tagline": "Platforma odzyskiwania zgubionych rzeczy. Zgłoś raz, odzyskaj szybciej.",
+    "tagline": "Praktyczne miejsce, by połączyć zguby ze znaleziskami, sprawdzić szczegóły i umówić zwrot.",
     "company": "Firma",
     "legal": "Prawne",
     "forBusinesses": "Dla firm",
@@ -464,7 +464,7 @@
       "namePlaceholder": "Twoje imię",
       "organization": "Organizacja",
       "organizationPlaceholder": "Organizacja, jeśli dotyczy",
-      "email": "Służbowy adres e-mail",
+      "email": "Adres e-mail",
       "emailPlaceholder": "ty@przyklad.pl",
       "messageLabel": "O czym chciałbyś się dowiedzieć?",
       "messageOptional": "(opcjonalnie)",
@@ -472,7 +472,7 @@
       "error": "Coś poszło nie tak. Spróbuj ponownie.",
       "cta": "Poproś o wdrożenie",
       "successTitle": "Dziękujemy, przyjęliśmy zgłoszenie.",
-      "successBody": "Nasz zespół skontaktuje się w ciągu jednego dnia roboczego, aby skonfigurować Twój obiekt."
+      "successBody": "Nasz zespół skontaktuje się z Tobą w sprawie zapytania i kolejnych kroków."
     },
     "consentText": "Wysyłając, zgadzasz się na kontakt ze strony Renuir.",
     "consentLink": "Polityka prywatności",
@@ -653,5 +653,13 @@
     "partial": "Już dostępne w Google Play. Link do App Store dodamy, gdy strona aplikacji będzie publiczna.",
     "status": "Dodamy linki do App Store i Google Play, gdy strony aplikacji będą publiczne.",
     "preview": "Zobacz, jak to działa"
+  },
+  "errors": {
+    "notFoundTitle": "Nie znaleźliśmy tej strony.",
+    "notFoundBody": "Link może być nieaktualny albo strona została przeniesiona.",
+    "backHome": "Wróć na stronę główną",
+    "errorTitle": "Coś poszło nie tak.",
+    "errorBody": "To po naszej stronie. Spróbuj ponownie albo wróć za kilka minut.",
+    "retry": "Spróbuj ponownie"
   }
 }

@@ -6,7 +6,7 @@
     "enterprise": "Grands comptes",
     "individual": "Particuliers",
     "developers": "Développeurs",
-    "getApp": "Télécharger l'app",
+    "getApp": "Télécharger l’app",
     "help": "Aide",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
@@ -113,20 +113,20 @@
   "about": {
     "mission": {
       "eyebrow": "Pourquoi nous existons",
-      "headline": "Les objets perdus, un système défaillant. Nous réparons la tuyauterie.",
-      "lead": "Chaque jour, des établissements récupèrent des objets que personne ne peut relier à un propriétaire, et des gens renoncent à des affaires qu'ils auraient pu retrouver.",
-      "body": "Signalez un objet perdu ou trouvé, comparez les correspondances possibles et organisez sa restitution dans Renuir.",
+      "headline": "Chaque trouvaille mérite un chemin de retour.",
+      "lead": "Un objet trouvé et la personne qui le cherche sont peut-être plus proches qu’on ne le pense. Les informations qui les relient sont souvent dispersées.",
+      "body": "Renuir réunit les deux côtés au même endroit : le signalement de la personne qui a perdu un objet, celui de la personne qui l’a trouvé, et un moyen d’organiser la restitution dans l’app.",
       "stat1Label": "Une plateforme pour chaque objet perdu, de l'enregistrement à la restitution",
       "stat2Label": "Délai de réponse visé pour chaque demande de démo de partenaire",
       "stat3Label": "Conçu selon les normes européennes de protection des données dès le premier jour"
     },
     "hero": {
-      "headline": "Nous sommes là pour aider",
-      "subtitle": "Renuir existe pour aider chacun à retrouver ce qu'il a perdu, sans panique, sans pression et sans incertitude.",
+      "headline": "Une façon plus claire de réunir objets perdus et trouvés.",
+      "subtitle": "Renuir réunit signalements, correspondances possibles et organisation des restitutions au même endroit, pour les personnes et les lieux qu’elles fréquentent.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
-      "ctaPrimary": "Reserver une demo",
-      "ctaSecondary": "Voir comment ca marche"
+      "ctaPrimary": "Nous contacter",
+      "ctaSecondary": "Télécharger l’app"
     },
     "team": {
       "headline": "L'équipe derrière Renuir",
@@ -155,7 +155,7 @@
     "contact": {
       "badge": "Nous contacter",
       "headline": "Parlons-en.",
-      "subtitle": "Une question sur Renuir ?",
+      "subtitle": "Une question sur Renuir ou sur les objets trouvés dans votre établissement ? Écrivez-nous, nous vous répondrons par e-mail.",
       "sidebar": {
         "title": "Coordonnées",
         "emailLabel": "E-mail",
@@ -427,7 +427,7 @@
     "forIndividuals": "Pour les particuliers",
     "forIndividualsDesc": "Télécharge l'app et commence à récupérer tes objets.",
     "forIndividualsCta": "Télécharger l'app",
-    "tagline": "La plateforme de restitution des objets perdus. Signalez une fois, récupérez plus vite.",
+    "tagline": "Un endroit pratique pour réunir objets perdus et trouvés, vérifier les détails et organiser la restitution.",
     "company": "Entreprise",
     "legal": "Mentions légales",
     "forBusinesses": "Pour les entreprises",
@@ -464,7 +464,7 @@
       "namePlaceholder": "Votre nom",
       "organization": "Organisation",
       "organizationPlaceholder": "Organisation, le cas échéant",
-      "email": "E-mail professionnel",
+      "email": "E-mail",
       "emailPlaceholder": "vous@exemple.fr",
       "messageLabel": "Que souhaitez-vous savoir ?",
       "messageOptional": "(facultatif)",
@@ -472,7 +472,7 @@
       "error": "Une erreur est survenue. Veuillez réessayer.",
       "cta": "Demander l'intégration",
       "successTitle": "Merci, c'est enregistré.",
-      "successBody": "Notre équipe vous contactera sous un jour ouvré pour configurer votre établissement."
+      "successBody": "Notre équipe vous contactera au sujet de votre demande et des prochaines étapes."
     },
     "consentText": "En soumettant, vous acceptez d'être contacté par Renuir.",
     "consentLink": "Politique de confidentialité",
@@ -653,5 +653,13 @@
     "partial": "Disponible dès maintenant sur Google Play. Le lien App Store sera ajouté dès que la fiche sera publique.",
     "status": "Les liens App Store et Google Play seront ajoutés lorsque les fiches seront publiques.",
     "preview": "Découvrir le fonctionnement"
+  },
+  "errors": {
+    "notFoundTitle": "Nous n’avons pas trouvé cette page.",
+    "notFoundBody": "Le lien est peut-être obsolète ou la page a été déplacée.",
+    "backHome": "Retour à l’accueil",
+    "errorTitle": "Une erreur s’est produite.",
+    "errorBody": "C’est de notre côté. Réessayez ou revenez dans quelques minutes.",
+    "retry": "Réessayer"
   }
 }

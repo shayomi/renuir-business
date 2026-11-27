@@ -6,7 +6,7 @@
     "enterprise": "Empresas",
     "individual": "Clientes",
     "developers": "Desenvolvedores",
-    "getApp": "Baixe o app",
+    "getApp": "Descarregar a app",
     "help": "Ajuda",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
@@ -105,7 +105,7 @@
       "q5": "Preciso de partilhar informações sensíveis?",
       "a5": "Não publique palavras-passe, documentos de identificação completos nem dados de pagamento. Partilhe apenas o necessário para verificar o objeto.",
       "q6": "Onde posso obter a app?",
-      "a6": "O Renuir já está disponível no Google Play. Vamos adicionar aqui o link oficial da App Store quando estiver disponível.",
+      "a6": "A Renuir já está disponível no Google Play. Vamos adicionar aqui o link oficial da App Store quando estiver disponível.",
       "help": "Precisa de ajuda com uma publicação ou a sua conta?",
       "helpCta": "Consultar o suporte"
     }
@@ -113,20 +113,20 @@
   "about": {
     "mission": {
       "eyebrow": "Porque existimos",
-      "headline": "Os perdidos e achados estão avariados. Nós arranjamos a canalização.",
-      "lead": "Todos os dias, os estabelecimentos recolhem objetos que ninguém consegue devolver ao dono, e as pessoas desistem de coisas que poderiam ter recuperado.",
-      "body": "Publique um objeto perdido ou encontrado, analise possíveis correspondências e combine a devolução no Renuir.",
+      "headline": "O que se encontra merece um caminho de volta.",
+      "lead": "Um objeto encontrado e a pessoa que o procura podem estar mais perto do que pensam. A informação que os liga está muitas vezes dispersa.",
+      "body": "A Renuir junta os dois lados num só lugar: a publicação de quem perdeu algo, a de quem o encontrou e uma forma de combinar a devolução na app.",
       "stat1Label": "Plataforma para cada objeto perdido, do registo à devolução",
       "stat2Label": "Tempo de resposta previsto a cada pedido de demonstração de parceiros",
       "stat3Label": "Construída segundo as normas de proteção de dados da UE desde o primeiro dia"
     },
     "hero": {
-      "headline": "Estamos aqui pra ajudar",
-      "subtitle": "A Renuir existe para ajudar pessoas a recuperar o que perderam, sem pânico, pressão ou incerteza.",
+      "headline": "Uma forma mais clara de ligar perdidos e achados.",
+      "subtitle": "A Renuir junta publicações, possíveis correspondências e a combinação da devolução num só lugar, para as pessoas e os locais que visitam.",
       "googlePlay": "Google Play",
       "appleStore": "App Store",
-      "ctaPrimary": "Agendar uma demo",
-      "ctaSecondary": "Veja como funciona"
+      "ctaPrimary": "Fale connosco",
+      "ctaSecondary": "Descarregar a app"
     },
     "team": {
       "headline": "O time por trás da Renuir",
@@ -155,7 +155,7 @@
     "contact": {
       "badge": "Fale conosco",
       "headline": "Vamos conversar.",
-      "subtitle": "Dúvidas sobre o Renuir?",
+      "subtitle": "Dúvidas sobre a Renuir ou sobre objetos perdidos no seu estabelecimento? Escreva-nos e respondemos por e-mail.",
       "sidebar": {
         "title": "Informações de contato",
         "emailLabel": "E-mail",
@@ -427,13 +427,13 @@
     "forIndividuals": "Para Pessoas",
     "forIndividualsDesc": "Baixe o app e comece a recuperar.",
     "forIndividualsCta": "Baixe o app",
-    "tagline": "A plataforma de recuperação para achados e perdidos. Registre uma vez, recupere mais rápido.",
+    "tagline": "Um lugar prático para ligar perdidos e achados, verificar os detalhes e combinar a devolução.",
     "company": "Empresa",
     "legal": "Jurídico",
     "forBusinesses": "Para Empresas",
     "forConsumers": "Para Consumidores",
     "developersLink": "Desenvolvedores",
-    "contactLink": "Contato",
+    "contactLink": "Contacto",
     "support": "Suporte",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Serviço",
@@ -464,7 +464,7 @@
       "namePlaceholder": "O seu nome",
       "organization": "Organização",
       "organizationPlaceholder": "Organização, se aplicável",
-      "email": "Email profissional",
+      "email": "Email",
       "emailPlaceholder": "nome@exemplo.pt",
       "messageLabel": "O que gostaria de saber?",
       "messageOptional": "(opcional)",
@@ -472,9 +472,9 @@
       "error": "Algo correu mal. Tente novamente.",
       "cta": "Solicitar integração",
       "successTitle": "Obrigado, está registado.",
-      "successBody": "A nossa equipa entrará em contacto no prazo de um dia útil para configurar o seu estabelecimento."
+      "successBody": "A nossa equipa entrará em contacto consigo sobre o seu pedido e os próximos passos."
     },
-    "consentText": "Ao enviar, concordas em ser contactado pela Renuir.",
+    "consentText": "Ao enviar, concorda em ser contactado pela Renuir.",
     "consentLink": "Política de Privacidade",
     "validation": {
       "name": "Introduza o seu nome.",
@@ -631,20 +631,20 @@
   "cookies": {
     "banner": {
       "title": "Preferências de cookies",
-      "description": "Usamos cookies para melhorar sua experiência.",
+      "description": "Usamos cookies para melhorar a sua experiência.",
       "learnMore": "Saiba mais",
-      "customize": "Gerenciar preferências",
+      "customize": "Gerir preferências",
       "necessary": "Essenciais",
       "necessaryDesc": "Necessários para o funcionamento do site.",
       "analytics": "Analíticos",
-      "analyticsDesc": "Ajudam a entender como você usa o site.",
+      "analyticsDesc": "Ajudam-nos a perceber como utiliza o site.",
       "functional": "Funcionais",
       "functionalDesc": "Permitem funcionalidades personalizadas.",
       "alwaysOn": "Sempre ativos",
       "acceptAll": "Aceitar tudo",
       "decline": "Recusar",
       "declineAll": "Recusar tudo",
-      "savePreferences": "Salvar preferências"
+      "savePreferences": "Guardar preferências"
     }
   },
   "downloads": {
@@ -653,5 +653,13 @@
     "partial": "Já disponível no Google Play. O link para a App Store será adicionado quando a página for pública.",
     "status": "Os links da App Store e do Google Play serão adicionados quando as páginas forem públicas.",
     "preview": "Veja como funciona"
+  },
+  "errors": {
+    "notFoundTitle": "Não encontrámos essa página.",
+    "notFoundBody": "A ligação pode estar desatualizada ou a página pode ter sido movida.",
+    "backHome": "Voltar ao início",
+    "errorTitle": "Algo correu mal.",
+    "errorBody": "O problema é nosso. Tente novamente ou volte dentro de alguns minutos.",
+    "retry": "Tentar novamente"
   }
 }

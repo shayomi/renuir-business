@@ -1,4 +1,4 @@
-import { Plus } from "lucide-react";
+import { Faq } from "@/components/site/Faq";
 import { pageMetadata } from "@/lib/page-metadata";
 import { getTranslations } from "next-intl/server";
 import { LegalPageLayout } from "@/components/shared/legal/LegalPageLayout";
@@ -18,18 +18,8 @@ export default async function SupportPage({
       description={german ? "Hilfe zu Meldungen, möglichen Treffern, Übergaben und deinem Konto." : "Help with reports, possible matches, handovers and your account."}
     >
       <section>
-        <h2>{faq("headline")}</h2>
-        <div className="support-faq">
-          {[1, 2, 3, 4, 5, 6].map(i => (
-            <details key={i} className="group border-b border-border">
-              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 py-4 font-medium marker:content-none focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
-                {faq(`q${i}`)}
-                <Plus aria-hidden className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-45" />
-              </summary>
-              <p>{faq(`a${i}`)}</p>
-            </details>
-          ))}
-        </div>
+        <h2 className="!mb-6">{faq("headline")}</h2>
+        <Faq items={[1, 2, 3, 4, 5, 6].map((i) => ({ q: faq(`q${i}`), a: faq(`a${i}`) }))} />
       </section>
       <section>
         <h2>{german ? "Wir helfen dir" : "We're here to help"}</h2>
