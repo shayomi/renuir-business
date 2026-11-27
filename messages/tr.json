@@ -105,7 +105,7 @@
       "q5": "Hassas bilgileri paylaşmam gerekir mi?",
       "a5": "Şifreleri, tam kimlik belgelerini veya ödeme bilgilerini herkese açık bildirimlerde ya da e-postalarda paylaşmayın. Yalnızca eşyayı değerlendirmek için gereken bilgileri paylaşın.",
       "q6": "Uygulamayı nereden indirebilirim?",
-      "a6": "Mağaza bağlantıları henüz herkese açık değil. Resmî App Store ve Google Play bağlantılarını hazır olduğunda ekleyeceğiz.",
+      "a6": "Renuir artık Google Play’de. Resmî App Store bağlantısını hazır olduğunda buraya ekleyeceğiz.",
       "help": "Bildiriminiz veya hesabınızla ilgili yardım mı gerekiyor?",
       "helpCta": "Destek sayfasına gidin"
     }
@@ -650,6 +650,7 @@
   "downloads": {
     "platforms": "iOS ve Android için",
     "unavailable": "İndirme bağlantısı henüz mevcut değil",
+    "partial": "Şimdi Google Play’de. App Store bağlantısı, sayfa herkese açıldığında eklenecek.",
     "status": "Mağaza sayfaları herkese açıldığında App Store ve Google Play bağlantıları eklenecek.",
     "preview": "Nasıl çalıştığını görün"
   }

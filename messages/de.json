@@ -119,7 +119,7 @@
       "q5": "Muss ich sensible Angaben teilen?",
       "a5": "Veröffentliche keine Passwörter, vollständigen Ausweisdokumente oder Zahlungsdaten und sende sie nicht per E-Mail. Teile nur die Informationen, die zur Prüfung nötig sind.",
       "q6": "Wo bekomme ich die App?",
-      "a6": "Die Store-Links sind noch nicht öffentlich. Wir ergänzen die offiziellen Links zu App Store und Google Play hier, sobald sie verfügbar sind.",
+      "a6": "Renuir ist jetzt bei Google Play verfügbar. Den offiziellen Link zum App Store ergänzen wir hier, sobald er verfügbar ist.",
       "help": "Brauchst du Hilfe zu einer Meldung oder deinem Konto?",
       "helpCta": "Zum Support"
     }
@@ -664,6 +664,7 @@
   "downloads": {
     "platforms": "Für iOS und Android",
     "unavailable": "Download-Link noch nicht verfügbar",
+    "partial": "Jetzt bei Google Play verfügbar. Der Link zum App Store folgt, sobald der Eintrag öffentlich ist.",
     "status": "Die Links zu App Store und Google Play folgen, sobald die Einträge öffentlich sind.",
     "preview": "So funktioniert’s"
   }

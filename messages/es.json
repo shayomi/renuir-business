@@ -105,7 +105,7 @@
       "q5": "¿Tengo que compartir información sensible?",
       "a5": "No publiques contraseñas, documentos de identidad completos ni datos de pago. Comparte solo lo necesario para comprobar el objeto.",
       "q6": "¿Dónde consigo la app?",
-      "a6": "Los enlaces de las tiendas aún no son públicos. Añadiremos los enlaces oficiales de App Store y Google Play cuando estén disponibles.",
+      "a6": "Renuir ya está disponible en Google Play. Añadiremos aquí el enlace oficial a App Store cuando esté disponible.",
       "help": "¿Necesitas ayuda con una publicación o tu cuenta?",
       "helpCta": "Visitar soporte"
     }
@@ -650,6 +650,7 @@
   "downloads": {
     "platforms": "Para iOS y Android",
     "unavailable": "Enlace de descarga aún no disponible",
+    "partial": "Ya disponible en Google Play. Añadiremos el enlace a App Store cuando la ficha sea pública.",
     "status": "Añadiremos los enlaces de App Store y Google Play cuando las fichas sean públicas.",
     "preview": "Ver cómo funciona"
   }

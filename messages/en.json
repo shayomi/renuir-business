@@ -119,7 +119,7 @@
       "q5": "Do I need to share sensitive information?",
       "a5": "Keep passwords, full identity documents and payment details out of public reports and email. Share only the information needed to help assess the item.",
       "q6": "Where can I get the app?",
-      "a6": "The store links are not public yet. We’ll add the official App Store and Google Play links here when they are available.",
+      "a6": "Renuir is available on Google Play now. We’ll add the official App Store link here when it is available.",
       "help": "Need help with a report or your account?",
       "helpCta": "Visit Support"
     }
@@ -664,6 +664,7 @@
   "downloads": {
     "platforms": "For iOS and Android",
     "unavailable": "Download link not available yet",
+    "partial": "Available now on Google Play. The App Store link will be added when the listing is public.",
     "status": "App Store and Google Play links will be added when the listings are public.",
     "preview": "See how it works"
   }
