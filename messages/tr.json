@@ -107,7 +107,9 @@
       "q6": "Uygulamayı nereden indirebilirim?",
       "a6": "Renuir artık Google Play’de. Resmî App Store bağlantısını hazır olduğunda buraya ekleyeceğiz.",
       "help": "Bildiriminiz veya hesabınızla ilgili yardım mı gerekiyor?",
-      "helpCta": "Destek sayfasına gidin"
+      "helpCta": "Destek sayfasına gidin",
+      "q7": "Renuir resmî bir kayıp eşya bürosu mu?",
+      "a7": "Hayır. Renuir, bir şey kaybeden kişilerle onu bulan kişileri buluşturan bir uygulamadır. Birçok ülkede bulunan eşyaların yetkili kayıp eşya bürosuna bildirilmesi veya teslim edilmesi gerekir. Örneğin Almanya’da bu, değeri 10 euroyu aşan buluntular için geçerlidir (§ 965 BGB). Renuir bu yükümlülüğün yerini tutmaz; bulunduğunuz yerdeki kuralları kontrol edin."
     }
   },
   "about": {

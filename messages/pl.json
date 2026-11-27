@@ -107,7 +107,9 @@
       "q6": "Gdzie pobrać aplikację?",
       "a6": "Renuir jest już dostępny w Google Play. Oficjalny link do App Store dodamy tutaj, gdy będzie dostępny.",
       "help": "Potrzebujesz pomocy ze zgłoszeniem lub kontem?",
-      "helpCta": "Przejdź do pomocy"
+      "helpCta": "Przejdź do pomocy",
+      "q7": "Czy Renuir jest oficjalnym biurem rzeczy znalezionych?",
+      "a7": "Nie. Renuir to aplikacja, która łączy osoby, które coś zgubiły, z osobami, które to znalazły. W wielu krajach znalezione rzeczy trzeba zgłosić lub oddać do lokalnego biura rzeczy znalezionych. W Niemczech dotyczy to na przykład znalezisk o wartości powyżej 10 euro (§ 965 BGB). Renuir nie zastępuje tego obowiązku, dlatego sprawdź przepisy obowiązujące tam, gdzie jesteś."
     }
   },
   "about": {

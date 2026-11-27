@@ -121,7 +121,9 @@
       "q6": "Where can I get the app?",
       "a6": "Renuir is available on Google Play now. We’ll add the official App Store link here when it is available.",
       "help": "Need help with a report or your account?",
-      "helpCta": "Visit Support"
+      "helpCta": "Visit Support",
+      "q7": "Is Renuir an official lost property office?",
+      "a7": "No. Renuir is an app that connects people who lost something with people who found it. In many countries you must report found items to the local lost property authority. In Germany this applies to finds worth more than €10 (§ 965 BGB), and items found in public buildings or on public transport belong with that office or operator (§ 978 BGB). Renuir does not replace this duty, so check the rules where you are."
     }
   },
   "about": {

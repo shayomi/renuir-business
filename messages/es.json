@@ -107,7 +107,9 @@
       "q6": "¿Dónde consigo la app?",
       "a6": "Renuir ya está disponible en Google Play. Añadiremos aquí el enlace oficial a App Store cuando esté disponible.",
       "help": "¿Necesitas ayuda con una publicación o tu cuenta?",
-      "helpCta": "Visitar soporte"
+      "helpCta": "Visitar soporte",
+      "q7": "¿Es Renuir una oficina oficial de objetos perdidos?",
+      "a7": "No. Renuir es una app que conecta a quien ha perdido algo con quien lo ha encontrado. En muchos países es obligatorio comunicar o entregar los objetos encontrados a la oficina de objetos perdidos local. En Alemania, por ejemplo, se aplica a hallazgos de más de 10 euros (§ 965 BGB). Renuir no sustituye esta obligación, así que consulta las normas de tu lugar."
     }
   },
   "about": {

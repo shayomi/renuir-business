@@ -121,7 +121,9 @@
       "q6": "Wo bekomme ich die App?",
       "a6": "Renuir ist jetzt bei Google Play verfügbar. Den offiziellen Link zum App Store ergänzen wir hier, sobald er verfügbar ist.",
       "help": "Brauchst du Hilfe zu einer Meldung oder deinem Konto?",
-      "helpCta": "Zum Support"
+      "helpCta": "Zum Support",
+      "q7": "Ist Renuir ein amtliches Fundbüro?",
+      "a7": "Nein. Renuir ist eine App, die Menschen, die etwas verloren haben, mit Findern zusammenbringt. Wer in Deutschland etwas im Wert von mehr als 10 Euro findet, muss den Fund unverzüglich der zuständigen Fundbehörde melden (§ 965 BGB). Funde in Behörden oder öffentlichen Verkehrsmitteln gehören dort abgegeben (§ 978 BGB). Renuir ersetzt diese Pflicht nicht."
     }
   },
   "about": {

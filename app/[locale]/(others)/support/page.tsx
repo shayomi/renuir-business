@@ -19,7 +19,7 @@ export default async function SupportPage({
     >
       <section>
         <h2 className="!mb-6">{faq("headline")}</h2>
-        <Faq items={[1, 2, 3, 4, 5, 6].map((i) => ({ q: faq(`q${i}`), a: faq(`a${i}`) }))} />
+        <Faq items={[1, 2, 3, 4, 5, 6, 7].map((i) => ({ q: faq(`q${i}`), a: faq(`a${i}`) }))} />
       </section>
       <section>
         <h2>{german ? "Wir helfen dir" : "We're here to help"}</h2>

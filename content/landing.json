@@ -145,6 +145,10 @@
           "a": "Alles, was im Alltag verloren geht oder gefunden wird: Geldbörsen, Schlüssel, Handys, Taschen, Ausweise, Schmuck, Kopfhörer und mehr. Du kannst auch ein vermisstes Haustier melden oder eine Sichtung teilen."
         },
         {
+          "q": "Ist Renuir ein amtliches Fundbüro?",
+          "a": "Nein. Renuir ist eine App, die Menschen, die etwas verloren haben, mit Findern zusammenbringt. Wer in Deutschland etwas im Wert von mehr als 10 Euro findet, muss den Fund unverzüglich der zuständigen Fundbehörde melden (§ 965 BGB). Funde in Behörden oder öffentlichen Verkehrsmitteln gehören dort abgegeben (§ 978 BGB). Renuir ersetzt diese Pflicht nicht."
+        },
+        {
           "q": "Bedeutet ein Treffer, dass es mein Gegenstand ist?",
           "a": "Nein. Ein vorgeschlagener Treffer ist eine Möglichkeit. Vergleiche Fotos und besondere Merkmale und besprecht sie, bevor ihr die Rückgabe vereinbart."
         },
@@ -315,6 +319,10 @@
         {
           "q": "What can I report on Renuir?",
           "a": "Anything you lost or found in everyday life: wallets, keys, phones, bags, ID cards, jewellery, headphones and more. You can also report a missing pet or share a sighting."
+        },
+        {
+          "q": "Is Renuir an official lost property office?",
+          "a": "No. Renuir is an app that connects people who lost something with people who found it. In many countries you must report found items to the local lost property authority. In Germany this applies to finds worth more than €10 (§ 965 BGB), and items found in public buildings or on public transport belong with that office or operator (§ 978 BGB). Renuir does not replace this duty, so check the rules where you are."
         },
         {
           "q": "Does a match mean it is my item?",
@@ -489,6 +497,10 @@
           "a": "كل ما يُفقد أو يُعثر عليه في الحياة اليومية: المحافظ والمفاتيح والهواتف والحقائب وبطاقات الهوية والمجوهرات وسماعات الأذن وغيرها. ويمكنك أيضًا الإبلاغ عن حيوان أليف مفقود أو مشاركة مشاهدة."
         },
         {
+          "q": "هل Renuir مكتب مفقودات رسمي؟",
+          "a": "لا. Renuir تطبيق يربط بين من فقد شيئًا ومن عثر عليه. في كثير من الدول يجب الإبلاغ عن الأغراض التي يُعثر عليها أو تسليمها إلى مكتب المفقودات المختص. في ألمانيا مثلًا ينطبق ذلك على ما تزيد قيمته على 10 يورو (المادة 965 من القانون المدني الألماني BGB). لا يُغني Renuir عن هذا الالتزام، لذا تحقّق من القواعد المعمول بها حيث تكون."
+        },
+        {
           "q": "هل يعني التطابق أن الغرض لي؟",
           "a": "لا. التطابق المقترح مجرد احتمال. قارن الصور والسمات المميزة وتحدث مع الطرف الآخر قبل ترتيب الإعادة."
         },
@@ -659,6 +671,10 @@
         {
           "q": "¿Qué puedo publicar en Renuir?",
           "a": "Cualquier cosa que pierdas o encuentres en el día a día: carteras, llaves, móviles, bolsos, documentos de identidad, joyas, auriculares y más. También puedes avisar de una mascota perdida o compartir un avistamiento."
+        },
+        {
+          "q": "¿Es Renuir una oficina oficial de objetos perdidos?",
+          "a": "No. Renuir es una app que conecta a quien ha perdido algo con quien lo ha encontrado. En muchos países es obligatorio comunicar o entregar los objetos encontrados a la oficina de objetos perdidos local. En Alemania, por ejemplo, se aplica a hallazgos de más de 10 euros (§ 965 BGB). Renuir no sustituye esta obligación, así que consulta las normas de tu lugar."
         },
         {
           "q": "¿Una coincidencia significa que es mi objeto?",
@@ -833,6 +849,10 @@
           "a": "Tout ce qui se perd ou se trouve au quotidien : portefeuilles, clés, téléphones, sacs, papiers d’identité, bijoux, écouteurs et plus encore. Vous pouvez aussi signaler un animal perdu ou partager une observation."
         },
         {
+          "q": "Renuir est-il un bureau officiel des objets trouvés ?",
+          "a": "Non. Renuir est une application qui met en relation les personnes qui ont perdu un objet et celles qui l’ont trouvé. Dans de nombreux pays, il faut déclarer ou remettre les objets trouvés au service des objets trouvés local. En Allemagne, par exemple, c’est obligatoire pour les objets de plus de 10 euros (§ 965 BGB). Renuir ne remplace pas cette obligation : vérifiez les règles applicables là où vous êtes."
+        },
+        {
           "q": "Une correspondance signifie-t-elle que c’est mon objet ?",
           "a": "Non. Une suggestion reste une possibilité. Comparez les photos et les signes distinctifs, puis échangez avec l’autre personne avant de convenir d’un retour."
         },
@@ -1003,6 +1023,10 @@
         {
           "q": "Co mogę zgłosić w Renuir?",
           "a": "Wszystko, co gubi się lub znajduje na co dzień: portfele, klucze, telefony, torby, dowody osobiste, biżuterię, słuchawki i nie tylko. Możesz też zgłosić zaginione zwierzę lub podzielić się informacją, gdzie je widziano."
+        },
+        {
+          "q": "Czy Renuir jest oficjalnym biurem rzeczy znalezionych?",
+          "a": "Nie. Renuir to aplikacja, która łączy osoby, które coś zgubiły, z osobami, które to znalazły. W wielu krajach znalezione rzeczy trzeba zgłosić lub oddać do lokalnego biura rzeczy znalezionych. W Niemczech dotyczy to na przykład znalezisk o wartości powyżej 10 euro (§ 965 BGB). Renuir nie zastępuje tego obowiązku, dlatego sprawdź przepisy obowiązujące tam, gdzie jesteś."
         },
         {
           "q": "Czy dopasowanie oznacza, że to mój przedmiot?",
@@ -1177,6 +1201,10 @@
           "a": "Tudo o que se perde ou encontra no dia a dia: carteiras, chaves, telemóveis, malas, documentos de identificação, joias, auscultadores e muito mais. Também pode publicar um animal desaparecido ou partilhar um avistamento."
         },
         {
+          "q": "A Renuir é um serviço oficial de perdidos e achados?",
+          "a": "Não. A Renuir é uma app que liga quem perdeu algo a quem o encontrou. Em muitos países, os objetos encontrados têm de ser comunicados ou entregues ao serviço local de perdidos e achados. Na Alemanha, por exemplo, isto aplica-se a objetos de valor superior a 10 euros (§ 965 BGB). A Renuir não substitui esta obrigação, por isso consulte as regras do local onde está."
+        },
+        {
           "q": "Uma correspondência significa que o objeto é meu?",
           "a": "Não. Uma sugestão é apenas uma possibilidade. Compare as fotos e os detalhes identificativos e fale com a outra pessoa antes de combinar a devolução."
         },
@@ -1347,6 +1375,10 @@
         {
           "q": "Renuir’de neleri bildirebilirim?",
           "a": "Günlük hayatta kaybolan veya bulunan her şeyi: cüzdan, anahtar, telefon, çanta, kimlik kartı, takı, kulaklık ve daha fazlası. Kayıp bir evcil hayvanı da bildirebilir veya bir görülme paylaşabilirsiniz."
+        },
+        {
+          "q": "Renuir resmî bir kayıp eşya bürosu mu?",
+          "a": "Hayır. Renuir, bir şey kaybeden kişilerle onu bulan kişileri buluşturan bir uygulamadır. Birçok ülkede bulunan eşyaların yetkili kayıp eşya bürosuna bildirilmesi veya teslim edilmesi gerekir. Örneğin Almanya’da bu, değeri 10 euroyu aşan buluntular için geçerlidir (§ 965 BGB). Renuir bu yükümlülüğün yerini tutmaz; bulunduğunuz yerdeki kuralları kontrol edin."
         },
         {
           "q": "Eşleşme, eşyanın benim olduğu anlamına mı gelir?",
