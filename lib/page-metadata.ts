@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { SITE_URL, languageAlternates } from './site';
+import { SITE_URL, languageAlternates, localeUrl } from './site';
 
 const pages: Record<string, [string, string, string, string]> = {
   '/solutions': ['Lost and found for businesses', 'Fundsachen für Unternehmen', 'Explore item reporting, possible matches and coordinated returns for your team.', 'Fundmeldungen, mögliche Treffer und abgestimmte Rückgaben für Ihr Team.'],
@@ -36,7 +36,7 @@ export async function pageMetadata(locale: string, route: string): Promise<Metad
     title = t('title');
     description = title;
   }
-  const url = `${SITE_URL}/${locale}${route}`;
+  const url = localeUrl(locale, route);
   // The About title already names the brand, so it skips the "| Renuir" suffix.
   const pageTitle = route === '/about-us' ? { absolute: title } : title;
   return {metadataBase:new URL(SITE_URL), title: pageTitle, description, alternates: {canonical:url, languages:languageAlternates(route)},

@@ -1,6 +1,6 @@
 import type { Locale } from '@/i18n/config';
 import { appStoreLinks } from './app-stores';
-import { SITE_URL } from './site';
+import { SITE_URL, localeUrl } from './site';
 
 /**
  * Search titles and descriptions for the home page. They name the brand and the
@@ -32,11 +32,16 @@ const stripTags = (value: string) => value.replace(/<[^>]+>/g, '').trim();
  * the page: the app, its free price, the published store listing and the FAQ.
  */
 export function homeStructuredData(locale: Locale, faqItems: { q: string; a: string }[]) {
-  const url = `${SITE_URL}/${locale}`;
+  const url = localeUrl(locale);
   const { title, description } = homeSeo[locale];
-  const organization = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Renuir', url: SITE_URL,
-    logo: `${SITE_URL}/icon`, sameAs: [appStoreLinks.google, appStoreLinks.apple].filter(Boolean) };
-  const website = { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: 'Renuir', url: SITE_URL, inLanguage: locale,
+  // The legal name, address and profiles let search engines connect this site with the
+  // company already listed in the commercial register and business directories.
+  const organization = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Renuir',
+    legalName: 'Renuir UG (haftungsbeschränkt)', url: `${SITE_URL}/`, email: 'info@renuir.com',
+    logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon`, width: 512, height: 512 },
+    address: { '@type': 'PostalAddress', streetAddress: 'Hönower Wiesenweg 57', postalCode: '10318', addressLocality: 'Berlin', addressCountry: 'DE' },
+    sameAs: ['https://www.linkedin.com/company/renuir', appStoreLinks.google, appStoreLinks.apple].filter(Boolean) };
+  const website = { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: 'Renuir', alternateName: ['Renuir Lost & Found', 'Renuir App'], url: `${SITE_URL}/`, inLanguage: locale,
     publisher: { '@id': `${SITE_URL}/#organization` } };
   const installUrls = [appStoreLinks.google, appStoreLinks.apple].filter(Boolean);
   const app = { '@type': 'MobileApplication', '@id': `${url}#app`, name: 'Renuir: AI Lost & Found', description, url,

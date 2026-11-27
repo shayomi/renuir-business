@@ -3,7 +3,7 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import { SITE_URL, shouldIndex, languageAlternates } from "@/lib/site";
+import { SITE_URL, shouldIndex, languageAlternates, localeUrl } from "@/lib/site";
 import "../globals.css";
 import { preload } from "react-dom";
 import Footer from "@/components/site/Footer";
@@ -36,7 +36,7 @@ export async function generateMetadata({
       description,
       type: "website",
       siteName: "Renuir",
-      url: `${SITE_URL}/${locale}`,
+      url: localeUrl(locale),
       locale,
     },
     twitter: {
@@ -45,7 +45,7 @@ export async function generateMetadata({
       card: "summary_large_image",
     },
     alternates: {
-      canonical: `${SITE_URL}/${locale}`,
+      canonical: localeUrl(locale),
       languages: languageAlternates(""),
     },
     // Set these in the hosting environment to verify the site with search engines.

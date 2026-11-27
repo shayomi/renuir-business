@@ -15,6 +15,19 @@ export default function middleware(request: NextRequest) {
     return NextResponse.rewrite(url);
   }
 
+  // The German home page lives at the domain root so search engines treat it as the
+  // site's home page. "/" renders it in place; "/de" points permanently at "/".
+  if (request.nextUrl.pathname === '/') {
+    const url = request.nextUrl.clone();
+    url.pathname = '/de';
+    return NextResponse.rewrite(url);
+  }
+  if (request.nextUrl.pathname === '/de' || request.nextUrl.pathname === '/de/') {
+    const url = request.nextUrl.clone();
+    url.pathname = '/';
+    return NextResponse.redirect(url, 308);
+  }
+
   return intlMiddleware(request);
 }
 

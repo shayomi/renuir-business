@@ -24,6 +24,15 @@ export const ROUTES = [
   '/imprint',
 ] as const;
 
+/**
+ * The public URL of a page. The German home page is the domain root (Google only
+ * reads a site name from a domain-level home page); every other page keeps its
+ * locale prefix.
+ */
+export function localeUrl(locale: string, route = ''): string {
+  return locale === 'de' && route === '' ? `${SITE_URL}/` : `${SITE_URL}/${locale}${route}`;
+}
+
 /** Routes published only in German and English; other locales redirect them to English. */
 export const EN_DE_ONLY_ROUTES = new Set<string>([
   '/privacy',
@@ -43,7 +52,7 @@ export function routeLocales(route: string): readonly (typeof locales)[number][]
 /** Build the hreflang alternates map for a route, listing only the language versions that exist. */
 export function languageAlternates(route: string): Record<string, string> {
   return {
-    ...Object.fromEntries(routeLocales(route).map((locale) => [locale, `${SITE_URL}/${locale}${route}`])),
+    ...Object.fromEntries(routeLocales(route).map((locale) => [locale, localeUrl(locale, route)])),
     // Visitors whose language we do not offer are sent to the English page.
     'x-default': `${SITE_URL}/en${route}`,
   };
