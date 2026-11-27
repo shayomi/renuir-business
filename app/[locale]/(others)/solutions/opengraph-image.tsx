@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { RenuirMark } from '@/lib/brand-mark';
 
 export const alt = "Renuir for Business — lost-and-found, run like your operation";
 export const size = { width: 1200, height: 630 };
@@ -21,23 +22,7 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              width: 64,
-              height: 64,
-              borderRadius: 16,
-              background: "#ffffff",
-              color: "#2438eb",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 44,
-              fontWeight: 700,
-              letterSpacing: "-0.05em",
-            }}
-          >
-            R
-          </div>
+          <RenuirMark size={60} />
           <div style={{ fontSize: 32, fontWeight: 600, letterSpacing: "-0.02em" }}>
             Renuir for Business
           </div>
