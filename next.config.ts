@@ -30,7 +30,7 @@ const securityHeaders = [
       "default-src 'self'",
       `script-src 'self' 'unsafe-inline'${ads('https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net')}`,
       "style-src 'self' 'unsafe-inline'",
-      `img-src 'self' data: blob:${ads('https://www.google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.googletagmanager.com')}`,
+      `img-src 'self' data: blob:${ads('https://www.google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}`,
       "font-src 'self' data:",
       `connect-src 'self'${ads('https://www.google.com https://google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}`,
       ...(adsOn ? ["frame-src https://td.doubleclick.net https://www.googletagmanager.com"] : []),
