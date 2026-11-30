@@ -531,7 +531,8 @@
       "changesTitle": "9. Cambios en esta política",
       "changesBody": "Podemos actualizar esta política de privacidad periódicamente. Los cambios sustanciales se comunicarán por correo electrónico o mediante un aviso en nuestro sitio web. La versión vigente está siempre disponible en esta URL.",
       "dataActivity": "Búsquedas e interacciones: búsquedas, filtros, visitas, contactos y coincidencias, incluidos eventos vinculados a la cuenta para calcular los resultados de los Boosts y mejorar el servicio",
-      "processorCommunications": "Correo y entrega: Zoho ZeptoMail utiliza tu dirección y el contenido del mensaje para enviar correos de verificación, restablecimiento de contraseña y servicio. Los transportistas reciben los datos de contacto, dirección y paquete necesarios cuando solicitas una entrega."
+      "processorCommunications": "Correo y entrega: Zoho ZeptoMail utiliza tu dirección y el contenido del mensaje para enviar correos de verificación, restablecimiento de contraseña y servicio. Los transportistas reciben los datos de contacto, dirección y paquete necesarios cuando solicitas una entrega.",
+      "processorAds": "Medición publicitaria en el sitio web, solo con tu consentimiento (art. 6.1.a del RGPD): medición de conversiones de Google Ads por Google Ireland Limited, para saber si los anuncios generan descargas de la app"
     },
     "terms": {
       "title": "Condiciones del servicio",
@@ -604,7 +605,8 @@
       "withdrawTitle": "7. Cómo retirar el consentimiento",
       "withdrawBody": "Puede retirar o modificar su consentimiento de cookies en cualquier momento haciendo clic en el enlace de configuración de cookies del pie de página del sitio web, o eliminando las cookies en la configuración de su navegador. Tenga en cuenta que la desactivación de determinadas cookies puede afectar a la funcionalidad de nuestro sitio web.",
       "contactTitle": "8. Contacto",
-      "contactBody": "Si tiene preguntas sobre nuestro uso de cookies, póngase en contacto con nosotros en privacy@renuir.com."
+      "contactBody": "Si tiene preguntas sobre nuestro uso de cookies, póngase en contacto con nosotros en privacy@renuir.com.",
+      "thirdPartyAdsBody": "Si aceptas la medición publicitaria, este sitio web carga la medición de conversiones de Google Ads de Google Ireland Limited. Puede instalar cookies y tratar tu dirección IP, información del dispositivo y el hecho de que hayas pulsado un botón de una tienda de aplicaciones, para saber si nuestros anuncios generan descargas de la app. Google también puede tratar estos datos en Estados Unidos; Google LLC está certificada en el Marco de Privacidad de Datos UE-EE. UU. Sin tu consentimiento no se carga la etiqueta de Google. Puedes retirar tu consentimiento en cualquier momento en la configuración de cookies."
     },
     "accessibility": {
       "title": "Declaración de accesibilidad",
@@ -646,7 +648,9 @@
       "acceptAll": "Aceptar todo",
       "decline": "Rechazar",
       "declineAll": "Rechazar todo",
-      "savePreferences": "Guardar preferencias"
+      "savePreferences": "Guardar preferencias",
+      "marketing": "Medición publicitaria",
+      "marketingDesc": "Nos permite ver si nuestros anuncios de Google generan descargas de la app."
     }
   },
   "downloads": {

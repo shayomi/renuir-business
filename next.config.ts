@@ -6,6 +6,11 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 // Security response headers applied to every route. CSP is intentionally
 // permissive-but-scoped for a Next.js app (framer-motion / next-intl inline
 // styles, self scripts). Tighten with nonces if the app grows.
+// Google Ads conversion measurement needs these hosts. They are added only when a
+// conversion is configured (see lib/ads.ts); the tag itself loads only after consent.
+const adsOn = /^AW-\d+$/.test(process.env.NEXT_PUBLIC_GOOGLE_ADS_ID ?? '') && !!process.env.NEXT_PUBLIC_GOOGLE_ADS_DOWNLOAD_LABEL;
+const ads = (hosts: string) => (adsOn ? ` ${hosts}` : '');
+
 const securityHeaders = [
   { key: "X-Frame-Options", value: "DENY" },
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -22,11 +27,12 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline'",
+      `script-src 'self' 'unsafe-inline'${ads('https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net')}`,
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: blob:",
+      `img-src 'self' data: blob:${ads('https://www.google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.googletagmanager.com')}`,
       "font-src 'self' data:",
-      "connect-src 'self'",
+      `connect-src 'self'${ads('https://www.google.com https://google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}`,
+      ...(adsOn ? ["frame-src https://td.doubleclick.net https://www.googletagmanager.com"] : []),
       "frame-ancestors 'none'",
       "base-uri 'self'",
       "form-action 'self'",

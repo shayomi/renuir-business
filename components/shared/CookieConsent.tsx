@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { googleAdsEnabled as adsEnabled } from "@/lib/ads";
 
 const CONSENT_KEY = "renuir-cookie-consent";
 
@@ -12,6 +13,8 @@ interface ConsentState {
   necessary: boolean;
   analytics: boolean;
   functional: boolean;
+  /** Advertising measurement (Google Ads conversions). Absent in older saved choices, which counts as off. */
+  marketing?: boolean;
   timestamp: string;
 }
 
@@ -38,6 +41,7 @@ export function CookieConsent() {
   const [showDetails, setShowDetails] = useState(false);
   const [analytics, setAnalytics] = useState(false);
   const [functional, setFunctional] = useState(false);
+  const [marketing, setMarketing] = useState(false);
   const [closing, setClosing] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -57,6 +61,7 @@ export function CookieConsent() {
       const stored = getStoredConsent();
       setAnalytics(stored?.analytics ?? false);
       setFunctional(stored?.functional ?? false);
+      setMarketing(stored?.marketing ?? false);
       setClosing(false);
       setShowDetails(true);
       setVisible(true);
@@ -88,6 +93,7 @@ export function CookieConsent() {
       necessary: true,
       analytics: true,
       functional: true,
+      marketing: adsEnabled,
       timestamp: new Date().toISOString(),
     });
     dismiss();
@@ -98,6 +104,7 @@ export function CookieConsent() {
       necessary: true,
       analytics: false,
       functional: false,
+      marketing: false,
       timestamp: new Date().toISOString(),
     });
     dismiss();
@@ -108,10 +115,11 @@ export function CookieConsent() {
       necessary: true,
       analytics,
       functional,
+      marketing: adsEnabled && marketing,
       timestamp: new Date().toISOString(),
     });
     dismiss();
-  }, [analytics, functional, dismiss]);
+  }, [analytics, functional, marketing, dismiss]);
 
   if (!visible) return null;
 
@@ -175,6 +183,19 @@ export function CookieConsent() {
                   <span className="absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform duration-300 ease-(--ease-out-expo) peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
                 </span>
               </label>
+              {adsEnabled && (
+                <label className="flex cursor-pointer items-center justify-between gap-4 border-t border-line py-3.5">
+                  <span>
+                    <span className="block text-[0.9375rem] font-medium text-ink">{t("marketing")}</span>
+                    <span className="mt-0.5 block text-sm text-ink-3">{t("marketingDesc")}</span>
+                  </span>
+                  <span className="relative shrink-0">
+                    <input type="checkbox" checked={marketing} onChange={(e) => setMarketing(e.target.checked)} className="peer sr-only" />
+                    <span className="block h-6 w-11 rounded-full bg-ink-3 transition-colors duration-300 peer-checked:bg-brand peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-ink" />
+                    <span className="absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform duration-300 ease-(--ease-out-expo) peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
+                  </span>
+                </label>
+              )}
             </div>
           )}
 

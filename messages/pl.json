@@ -531,7 +531,8 @@
       "changesTitle": "9. Zmiany w polityce",
       "changesBody": "Możemy okresowo aktualizować niniejszą politykę prywatności. O istotnych zmianach poinformujemy za pośrednictwem poczty elektronicznej lub powiadomienia na stronie. Aktualna wersja jest zawsze dostępna pod tym adresem URL.",
       "dataActivity": "Wyszukiwanie i interakcje: zapytania, filtry, wyświetlenia, kontakty i dopasowania, w tym zdarzenia powiązane z kontem służące obliczaniu wyników Boostów i ulepszaniu usługi",
-      "processorCommunications": "E-mail i dostawa: Zoho ZeptoMail wykorzystuje adres e-mail i treść wiadomości do wysyłania kodów weryfikacji, resetowania hasła i wiadomości usługowych. Przewoźnicy otrzymują niezbędne dane kontaktowe, adresowe i przesyłki, gdy zamawiasz dostawę."
+      "processorCommunications": "E-mail i dostawa: Zoho ZeptoMail wykorzystuje adres e-mail i treść wiadomości do wysyłania kodów weryfikacji, resetowania hasła i wiadomości usługowych. Przewoźnicy otrzymują niezbędne dane kontaktowe, adresowe i przesyłki, gdy zamawiasz dostawę.",
+      "processorAds": "Pomiar reklam na stronie internetowej, wyłącznie za Twoją zgodą (art. 6 ust. 1 lit. a RODO): pomiar konwersji Google Ads przez Google Ireland Limited, aby sprawdzić, czy reklamy prowadzą do pobrań aplikacji"
     },
     "terms": {
       "title": "Regulamin",
@@ -604,7 +605,8 @@
       "withdrawTitle": "7. Wycofanie zgody",
       "withdrawBody": "Mogą Państwo wycofać lub zmodyfikować zgodę na pliki cookie w dowolnym momencie, klikając link ustawień plików cookie w stopce strony lub usuwając pliki cookie w ustawieniach przeglądarki. Wyłączenie niektórych plików cookie może wpłynąć na funkcjonalność strony.",
       "contactTitle": "8. Kontakt",
-      "contactBody": "W razie pytań dotyczących naszego wykorzystania plików cookie prosimy o kontakt pod adresem privacy@renuir.com."
+      "contactBody": "W razie pytań dotyczących naszego wykorzystania plików cookie prosimy o kontakt pod adresem privacy@renuir.com.",
+      "thirdPartyAdsBody": "Jeśli wyrazisz zgodę na pomiar reklam, ta strona wczyta pomiar konwersji Google Ads od Google Ireland Limited. Może on zapisywać pliki cookie oraz przetwarzać Twój adres IP, informacje o urządzeniu i fakt dotknięcia przycisku sklepu z aplikacjami, abyśmy mogli sprawdzić, czy nasze reklamy prowadzą do pobrań aplikacji. Google może przetwarzać te dane także w Stanach Zjednoczonych; Google LLC posiada certyfikat w ramach Ram Ochrony Danych UE-USA. Bez Twojej zgody tag Google nie jest wczytywany. Zgodę możesz wycofać w każdej chwili w ustawieniach plików cookie."
     },
     "accessibility": {
       "title": "Oświadczenie o dostępności",
@@ -646,7 +648,9 @@
       "acceptAll": "Zaakceptuj wszystkie",
       "decline": "Odrzuć",
       "declineAll": "Odrzuć wszystkie",
-      "savePreferences": "Zapisz preferencje"
+      "savePreferences": "Zapisz preferencje",
+      "marketing": "Pomiar reklam",
+      "marketingDesc": "Pozwala nam sprawdzić, czy nasze reklamy Google prowadzą do pobrań aplikacji."
     }
   },
   "downloads": {

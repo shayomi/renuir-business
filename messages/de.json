@@ -545,7 +545,8 @@
       "changesTitle": "9. Änderungen dieser Richtlinie",
       "changesBody": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wesentliche Änderungen werden per E-Mail oder durch einen Hinweis auf unserer Website mitgeteilt. Die aktuelle Version ist stets unter dieser URL verfügbar.",
       "dataActivity": "Such- und Interaktionsdaten: Suchanfragen und Filter, Aufrufe von Meldungen, Kontakte und Trefferaktivitäten, einschließlich kontobezogener Ereignisse zur Berechnung von Boost-Ergebnissen und zur Verbesserung des Dienstes",
-      "processorCommunications": "E-Mail und Versand: Zoho ZeptoMail versendet Bestätigungs-, Passwort-Reset- und Dienst-E-Mails mit deiner E-Mail-Adresse und dem Nachrichteninhalt. Versanddienstleister erhalten die erforderlichen Kontakt-, Adress- und Paketdaten, wenn du eine Lieferung anforderst. Anfragen über das Kontaktformular dieser Website werden mit Name, E-Mail-Adresse, optionaler Organisation und Nachricht über Resend an unser Team übermittelt."
+      "processorCommunications": "E-Mail und Versand: Zoho ZeptoMail versendet Bestätigungs-, Passwort-Reset- und Dienst-E-Mails mit deiner E-Mail-Adresse und dem Nachrichteninhalt. Versanddienstleister erhalten die erforderlichen Kontakt-, Adress- und Paketdaten, wenn du eine Lieferung anforderst. Anfragen über das Kontaktformular dieser Website werden mit Name, E-Mail-Adresse, optionaler Organisation und Nachricht über Resend an unser Team übermittelt.",
+      "processorAds": "Werbemessung auf der Website, nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO): Conversion-Messung von Google Ads durch Google Ireland Limited, um zu sehen, ob Anzeigen zu App-Downloads führen"
     },
     "terms": {
       "title": "Allgemeine Geschäftsbedingungen",
@@ -618,7 +619,8 @@
       "withdrawTitle": "7. Widerruf der Einwilligung",
       "withdrawBody": "Öffne die Cookie-Einstellungen im Footer, um deine Auswahl zu ändern. Du kannst auch die Websitedaten einschließlich des lokalen Speichers in deinem Browser löschen. Die Analysekomponente wird deaktiviert, wenn du die Analyse-Einwilligung zurückziehst.",
       "contactTitle": "8. Kontakt",
-      "contactBody": "Bei Fragen zu unserer Verwendung von Cookies kontaktieren Sie uns unter privacy@renuir.com."
+      "contactBody": "Bei Fragen zu unserer Verwendung von Cookies kontaktieren Sie uns unter privacy@renuir.com.",
+      "thirdPartyAdsBody": "Wenn du der Werbemessung zustimmst, lädt diese Website die Conversion-Messung von Google Ads (Google Ireland Limited). Dabei können Cookies gesetzt und deine IP-Adresse, Geräteinformationen sowie die Tatsache verarbeitet werden, dass du auf einen App-Store-Button getippt hast. So sehen wir, ob unsere Anzeigen zu App-Downloads führen. Google kann diese Daten auch in den USA verarbeiten; Google LLC ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Ohne deine Zustimmung wird das Google-Tag nicht geladen. Du kannst deine Zustimmung jederzeit über die Cookie-Einstellungen widerrufen."
     },
     "accessibility": {
       "title": "Erklärung zur Barrierefreiheit",
@@ -660,7 +662,9 @@
       "acceptAll": "Alle akzeptieren",
       "decline": "Ablehnen",
       "declineAll": "Alle ablehnen",
-      "savePreferences": "Einstellungen speichern"
+      "savePreferences": "Einstellungen speichern",
+      "marketing": "Werbemessung",
+      "marketingDesc": "Zeigt uns, ob unsere Google-Anzeigen zu App-Downloads führen."
     }
   },
   "downloads": {

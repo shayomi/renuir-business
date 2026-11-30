@@ -1,5 +1,6 @@
 import { pageMetadata } from "@/lib/page-metadata";
 import { useTranslations } from "next-intl";
+import { googleAdsEnabled } from "@/lib/ads";
 import { LegalPageLayout } from "@/components/shared/legal/LegalPageLayout";
 
 export default function PrivacyPage() {
@@ -45,6 +46,7 @@ export default function PrivacyPage() {
           <li>{t("processorPayments")}</li>
           <li>{t("processorAI")}</li>
           <li>{t("processorAnalytics")}</li>
+          {googleAdsEnabled && <li>{t("processorAds")}</li>}
           <li>{t("processorCommunications")}</li>
         </ul>
       </section>

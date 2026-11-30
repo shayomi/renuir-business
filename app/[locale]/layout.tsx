@@ -12,6 +12,7 @@ import { RevealObserver } from "@/components/site/Reveal";
 import { getLanding } from "@/content/landing";
 import { CookieConsent } from "@/components/shared/CookieConsent";
 import { ConsentedAnalytics } from "@/components/shared/ConsentedAnalytics";
+import { ConsentedAds } from "@/components/shared/ConsentedAds";
 
 export async function generateMetadata({
   params,
@@ -115,6 +116,7 @@ export default async function LocaleLayout({
           <RevealObserver />
           <CookieConsent />
           <ConsentedAnalytics />
+          <ConsentedAds />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -531,7 +531,8 @@
       "changesTitle": "9. Alterações a esta política",
       "changesBody": "Poderemos atualizar esta política de privacidade periodicamente. As alterações materiais serão comunicadas por correio eletrónico ou através de um aviso no nosso website. A versão atual está sempre disponível neste URL.",
       "dataActivity": "Pesquisas e interações: pesquisas, filtros, visualizações, contactos e correspondências, incluindo eventos associados à conta para calcular resultados dos Boosts e melhorar o serviço",
-      "processorCommunications": "E-mail e entrega: Zoho ZeptoMail utiliza o endereço e o conteúdo da mensagem para enviar e-mails de verificação, reposição de palavra-passe e serviço. As transportadoras recebem os dados de contacto, morada e encomenda necessários quando pede uma entrega."
+      "processorCommunications": "E-mail e entrega: Zoho ZeptoMail utiliza o endereço e o conteúdo da mensagem para enviar e-mails de verificação, reposição de palavra-passe e serviço. As transportadoras recebem os dados de contacto, morada e encomenda necessários quando pede uma entrega.",
+      "processorAds": "Medição de publicidade no site, apenas com o seu consentimento (art. 6.º, n.º 1, alínea a) do RGPD): medição de conversões do Google Ads pela Google Ireland Limited, para saber se os anúncios levam a descarregamentos da app"
     },
     "terms": {
       "title": "Termos de Serviço",
@@ -604,7 +605,8 @@
       "withdrawTitle": "7. Como retirar o consentimento",
       "withdrawBody": "Pode retirar ou alterar o seu consentimento de cookies a qualquer momento clicando na ligação para as definições de cookies no rodapé do website, ou eliminando os cookies nas definições do seu navegador. Tenha em atenção que a desativação de certos cookies pode afetar a funcionalidade do nosso website.",
       "contactTitle": "8. Contacto",
-      "contactBody": "Para questões sobre a nossa utilização de cookies, contacte-nos através de privacy@renuir.com."
+      "contactBody": "Para questões sobre a nossa utilização de cookies, contacte-nos através de privacy@renuir.com.",
+      "thirdPartyAdsBody": "Se aceitar a medição de publicidade, este site carrega a medição de conversões do Google Ads da Google Ireland Limited. Pode definir cookies e tratar o seu endereço IP, informações do dispositivo e o facto de ter tocado num botão de uma loja de aplicações, para sabermos se os nossos anúncios levam a descarregamentos da app. A Google também pode tratar estes dados nos Estados Unidos; a Google LLC está certificada ao abrigo do Quadro de Privacidade de Dados UE-EUA. Sem o seu consentimento, a etiqueta da Google não é carregada. Pode retirar o consentimento a qualquer momento nas definições de cookies."
     },
     "accessibility": {
       "title": "Declaração de Acessibilidade",
@@ -646,7 +648,9 @@
       "acceptAll": "Aceitar tudo",
       "decline": "Recusar",
       "declineAll": "Recusar tudo",
-      "savePreferences": "Guardar preferências"
+      "savePreferences": "Guardar preferências",
+      "marketing": "Medição de publicidade",
+      "marketingDesc": "Permite-nos ver se os nossos anúncios Google levam a descarregamentos da app."
     }
   },
   "downloads": {
