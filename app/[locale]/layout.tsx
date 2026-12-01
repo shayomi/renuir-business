@@ -13,6 +13,7 @@ import { getLanding } from "@/content/landing";
 import { CookieConsent } from "@/components/shared/CookieConsent";
 import { ConsentedAnalytics } from "@/components/shared/ConsentedAnalytics";
 import { ConsentedAds } from "@/components/shared/ConsentedAds";
+import { ConsentedClarity } from "@/components/shared/ConsentedClarity";
 
 export async function generateMetadata({
   params,
@@ -117,6 +118,7 @@ export default async function LocaleLayout({
           <CookieConsent />
           <ConsentedAnalytics />
           <ConsentedAds />
+          <ConsentedClarity />
         </NextIntlClientProvider>
       </body>
     </html>

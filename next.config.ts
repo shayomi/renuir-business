@@ -11,6 +11,9 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 // Defaults mirror lib/ads.ts; NEXT_PUBLIC_GOOGLE_ADS_ID=off switches it off.
 const adsOn = /^AW-\d+$/.test(process.env.NEXT_PUBLIC_GOOGLE_ADS_ID ?? 'AW-18599770956') && !!(process.env.NEXT_PUBLIC_GOOGLE_ADS_DOWNLOAD_LABEL ?? '6gtVCNzPxcIdEMz2h6VF');
 const ads = (hosts: string) => (adsOn ? ` ${hosts}` : '');
+// Microsoft Clarity hosts, added only when a project is configured (see lib/clarity.ts).
+const clarityOn = /^[a-z0-9]{6,20}$/.test(process.env.NEXT_PUBLIC_CLARITY_ID ?? '');
+const clarity = (hosts: string) => (clarityOn ? ` ${hosts}` : '');
 
 const securityHeaders = [
   { key: "X-Frame-Options", value: "DENY" },
@@ -28,11 +31,11 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      `script-src 'self' 'unsafe-inline'${ads('https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net')}`,
+      `script-src 'self' 'unsafe-inline'${ads('https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net')}${clarity('https://*.clarity.ms')}`,
       "style-src 'self' 'unsafe-inline'",
-      `img-src 'self' data: blob:${ads('https://www.google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}`,
+      `img-src 'self' data: blob:${ads('https://www.google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}${clarity('https://*.clarity.ms https://c.bing.com')}`,
       "font-src 'self' data:",
-      `connect-src 'self'${ads('https://www.google.com https://google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}`,
+      `connect-src 'self'${ads('https://www.google.com https://google.com https://www.google.de https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.googletagmanager.com')}${clarity('https://*.clarity.ms https://c.bing.com')}`,
       ...(adsOn ? ["frame-src https://td.doubleclick.net https://www.googletagmanager.com"] : []),
       "frame-ancestors 'none'",
       "base-uri 'self'",

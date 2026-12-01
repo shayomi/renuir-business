@@ -1,6 +1,7 @@
 import { pageMetadata } from "@/lib/page-metadata";
 import { useTranslations } from "next-intl";
 import { googleAdsEnabled } from "@/lib/ads";
+import { clarityEnabled } from "@/lib/clarity";
 import { LegalPageLayout } from "@/components/shared/legal/LegalPageLayout";
 
 export default function CookiesPage() {
@@ -36,6 +37,7 @@ export default function CookiesPage() {
       <section>
         <h2>{t("thirdPartyTitle")}</h2>
         <p>{t("thirdPartyBody")}</p>
+        {clarityEnabled && <p>{t("thirdPartyClarityBody")}</p>}
         {googleAdsEnabled && <p>{t("thirdPartyAdsBody")}</p>}
       </section>
 

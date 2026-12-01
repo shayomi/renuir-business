@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { googleAdsEnabled as adsEnabled } from "@/lib/ads";
+import { clarityEnabled } from "@/lib/clarity";
 
 const CONSENT_KEY = "renuir-cookie-consent";
 
@@ -164,7 +165,7 @@ export function CookieConsent() {
               <label className="flex cursor-pointer items-center justify-between gap-4 border-t border-line py-3.5">
                 <span>
                   <span className="block text-[0.9375rem] font-medium text-ink">{t("analytics")}</span>
-                  <span className="mt-0.5 block text-sm text-ink-3">{t("analyticsDesc")}</span>
+                  <span className="mt-0.5 block text-sm text-ink-3">{t(clarityEnabled ? "analyticsDescRecording" : "analyticsDesc")}</span>
                 </span>
                 <span className="relative shrink-0">
                   <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} className="peer sr-only" />

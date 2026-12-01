@@ -532,7 +532,8 @@
       "changesBody": "Nous sommes susceptibles de mettre a jour la presente politique de confidentialite de temps a autre. Les modifications substantielles seront communiquees par e-mail ou par un avis sur notre site internet. La version en vigueur est toujours disponible a cette adresse URL.",
       "dataActivity": "Recherches et interactions : recherches, filtres, consultations, contacts et correspondances, y compris les événements liés au compte servant à calculer les résultats des Boosts et à améliorer le service",
       "processorCommunications": "E-mails et livraison : Zoho ZeptoMail utilise votre adresse et le contenu du message pour envoyer les e-mails de vérification, réinitialisation du mot de passe et service. Les transporteurs reçoivent les coordonnées, adresses et informations de colis nécessaires lorsque vous demandez une livraison.",
-      "processorAds": "Mesure publicitaire sur le site web, uniquement avec votre consentement (art. 6, paragraphe 1, point a du RGPD) : mesure des conversions Google Ads par Google Ireland Limited, afin de savoir si les annonces mènent à des téléchargements de l’app"
+      "processorAds": "Mesure publicitaire sur le site web, uniquement avec votre consentement (art. 6, paragraphe 1, point a du RGPD) : mesure des conversions Google Ads par Google Ireland Limited, afin de savoir si les annonces mènent à des téléchargements de l’app",
+      "processorClarity": "Analyse de l’utilisation du site web, uniquement avec votre consentement (art. 6, paragraphe 1, point a du RGPD) : Microsoft Clarity de Microsoft Ireland Operations Limited, pour des cartes de chaleur et des enregistrements de l’utilisation du site"
     },
     "terms": {
       "title": "Conditions d'utilisation",
@@ -606,7 +607,8 @@
       "withdrawBody": "Vous pouvez retirer ou modifier votre consentement aux cookies a tout moment en cliquant sur le lien des parametres des cookies en pied de page du site, ou en supprimant les cookies dans les parametres de votre navigateur. Veuillez noter que la desactivation de certains cookies peut affecter le fonctionnement de notre site internet.",
       "contactTitle": "8. Contact",
       "contactBody": "Pour toute question relative a notre utilisation des cookies, contactez-nous a l'adresse privacy@renuir.com.",
-      "thirdPartyAdsBody": "Si vous acceptez la mesure publicitaire, ce site charge la mesure des conversions Google Ads de Google Ireland Limited. Elle peut déposer des cookies et traiter votre adresse IP, des informations sur votre appareil et le fait que vous avez appuyé sur un bouton de boutique d’applications, afin de savoir si nos annonces mènent à des téléchargements de l’app. Google peut également traiter ces données aux États-Unis ; Google LLC est certifiée au titre du cadre de protection des données UE-États-Unis. Sans votre consentement, la balise Google n’est pas chargée. Vous pouvez retirer votre consentement à tout moment dans les paramètres des cookies."
+      "thirdPartyAdsBody": "Si vous acceptez la mesure publicitaire, ce site charge la mesure des conversions Google Ads de Google Ireland Limited. Elle peut déposer des cookies et traiter votre adresse IP, des informations sur votre appareil et le fait que vous avez appuyé sur un bouton de boutique d’applications, afin de savoir si nos annonces mènent à des téléchargements de l’app. Google peut également traiter ces données aux États-Unis ; Google LLC est certifiée au titre du cadre de protection des données UE-États-Unis. Sans votre consentement, la balise Google n’est pas chargée. Vous pouvez retirer votre consentement à tout moment dans les paramètres des cookies.",
+      "thirdPartyClarityBody": "Si vous acceptez les cookies d’analyse, ce site charge Microsoft Clarity de Microsoft Ireland Operations Limited. Clarity dépose des cookies et enregistre la façon dont vous utilisez le site : clics, défilement, mouvements de la souris, pages consultées, ainsi que l’appareil, le navigateur et la localisation approximative. Le texte saisi dans les formulaires est masqué et n’est pas enregistré. Nous nous en servons pour repérer et corriger les problèmes d’utilisation. Microsoft peut également traiter ces données aux États-Unis ; Microsoft Corporation est certifiée au titre du cadre de protection des données UE-États-Unis. Sans votre consentement, Clarity n’est pas chargé. Vous pouvez retirer votre consentement à tout moment dans les paramètres des cookies."
     },
     "accessibility": {
       "title": "Declaration d'accessibilite",
@@ -650,7 +652,8 @@
       "declineAll": "Tout refuser",
       "savePreferences": "Enregistrer les préférences",
       "marketing": "Mesure publicitaire",
-      "marketingDesc": "Nous permet de voir si nos annonces Google mènent à des téléchargements de l’app."
+      "marketingDesc": "Nous permet de voir si nos annonces Google mènent à des téléchargements de l’app.",
+      "analyticsDescRecording": "Nous aident à comprendre votre utilisation du site, y compris par des enregistrements anonymisés des clics et du défilement."
     }
   },
   "downloads": {

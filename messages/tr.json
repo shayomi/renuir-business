@@ -532,7 +532,8 @@
       "changesBody": "Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Esaslı değişiklikler e-posta yoluyla veya web sitemizdeki bir bildirimle iletilecektir. Güncel sürüm her zaman bu URL'de mevcuttur.",
       "dataActivity": "Arama ve etkileşim: aramalar, filtreler, ilan görüntülemeleri, iletişimler ve eşleşmeler; Boost sonuçlarını hesaplamak ve hizmeti iyileştirmek için hesapla bağlantılı olaylar dâhil",
       "processorCommunications": "E-posta ve teslimat: Zoho ZeptoMail doğrulama, parola sıfırlama ve hizmet e-postalarını göndermek için e-posta adresinizi ve mesaj içeriğini kullanır. Teslimat istediğinizde taşıyıcılara gerekli iletişim, adres ve paket bilgileri iletilir.",
-      "processorAds": "Web sitesinde reklam ölçümü, yalnızca izninizle (GDPR md. 6(1)(a)): reklamların uygulama indirmelerine yol açıp açmadığını görmek için Google Ireland Limited tarafından Google Ads dönüşüm ölçümü"
+      "processorAds": "Web sitesinde reklam ölçümü, yalnızca izninizle (GDPR md. 6(1)(a)): reklamların uygulama indirmelerine yol açıp açmadığını görmek için Google Ireland Limited tarafından Google Ads dönüşüm ölçümü",
+      "processorClarity": "Web sitesi kullanım analizi, yalnızca izninizle (GDPR md. 6(1)(a)): Microsoft Ireland Operations Limited tarafından sunulan Microsoft Clarity, ısı haritaları ve sitenin nasıl kullanıldığına dair kayıtlar için"
     },
     "terms": {
       "title": "Hizmet Şartları",
@@ -606,7 +607,8 @@
       "withdrawBody": "Çerez onayınızı, web sitesi alt bilgisindeki çerez ayarları bağlantısına tıklayarak veya tarayıcı ayarlarınızdan çerezleri silerek istediğiniz zaman geri çekebilir veya değiştirebilirsiniz. Belirli çerezleri devre dışı bırakmanın web sitemizin işlevselliğini etkileyebileceğini unutmayın.",
       "contactTitle": "8. İletişim",
       "contactBody": "Çerez kullanımımızla ilgili sorularınız için privacy@renuir.com adresinden bizimle iletişime geçin.",
-      "thirdPartyAdsBody": "Reklam ölçümüne izin verirseniz bu web sitesi, Google Ireland Limited tarafından sunulan Google Ads dönüşüm ölçümünü yükler. Reklamlarımızın uygulama indirmelerine yol açıp açmadığını görebilmemiz için çerez yerleştirebilir ve IP adresinizi, cihaz bilgilerinizi ve bir uygulama mağazası düğmesine dokunduğunuz bilgisini işleyebilir. Google bu verileri Amerika Birleşik Devletleri’nde de işleyebilir; Google LLC, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. İzniniz olmadan Google etiketi yüklenmez. İzninizi dilediğiniz zaman çerez ayarlarından geri alabilirsiniz."
+      "thirdPartyAdsBody": "Reklam ölçümüne izin verirseniz bu web sitesi, Google Ireland Limited tarafından sunulan Google Ads dönüşüm ölçümünü yükler. Reklamlarımızın uygulama indirmelerine yol açıp açmadığını görebilmemiz için çerez yerleştirebilir ve IP adresinizi, cihaz bilgilerinizi ve bir uygulama mağazası düğmesine dokunduğunuz bilgisini işleyebilir. Google bu verileri Amerika Birleşik Devletleri’nde de işleyebilir; Google LLC, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. İzniniz olmadan Google etiketi yüklenmez. İzninizi dilediğiniz zaman çerez ayarlarından geri alabilirsiniz.",
+      "thirdPartyClarityBody": "Analiz çerezlerine izin verirseniz bu web sitesi, Microsoft Ireland Operations Limited tarafından sunulan Microsoft Clarity hizmetini yükler. Clarity çerez yerleştirir ve siteyi nasıl kullandığınızı kaydeder: tıklamalar, kaydırma, fare hareketleri, ziyaret ettiğiniz sayfalar ile cihaz, tarayıcı ve yaklaşık konum. Formlara yazdığınız metin maskelenir ve kaydedilmez. Bunu kullanım sorunlarını bulup gidermek için kullanırız. Microsoft bu verileri Amerika Birleşik Devletleri'nde de işleyebilir; Microsoft Corporation, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. İzniniz olmadan Clarity yüklenmez. İzninizi dilediğiniz zaman Çerez Ayarları üzerinden geri alabilirsiniz."
     },
     "accessibility": {
       "title": "Erişilebilirlik Bildirimi",
@@ -650,7 +652,8 @@
       "declineAll": "Tümünü reddet",
       "savePreferences": "Tercihleri kaydet",
       "marketing": "Reklam ölçümü",
-      "marketingDesc": "Google reklamlarımızın uygulama indirmelerine yol açıp açmadığını görmemizi sağlar."
+      "marketingDesc": "Google reklamlarımızın uygulama indirmelerine yol açıp açmadığını görmemizi sağlar.",
+      "analyticsDescRecording": "Tıklama ve kaydırma hareketlerinin anonimleştirilmiş kayıtları dahil, siteyi nasıl kullandığınızı anlamamıza yardımcı olur."
     }
   },
   "downloads": {

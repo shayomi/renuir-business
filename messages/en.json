@@ -546,7 +546,8 @@
       "changesBody": "We may update this privacy policy from time to time. Material changes will be communicated via email or a notice on our website. The current version is always available at this URL.",
       "dataActivity": "Search and interaction data: searches and filters, item views, contacts and matching activity, including account-linked events used to calculate Boost results and improve the service",
       "processorCommunications": "Email and delivery: Zoho ZeptoMail sends verification, password-reset and service emails using your email address and message content. Shipping providers receive the contact, address and parcel details needed when you request delivery. Enquiries through this website’s contact form are delivered to our team by Resend, including your name, email address, optional organization and message.",
-      "processorAds": "Advertising measurement on the website, only with your consent (Art. 6(1)(a) GDPR): Google Ads conversion measurement by Google Ireland Limited, to see whether ads lead to app downloads"
+      "processorAds": "Advertising measurement on the website, only with your consent (Art. 6(1)(a) GDPR): Google Ads conversion measurement by Google Ireland Limited, to see whether ads lead to app downloads",
+      "processorClarity": "Website usage analysis, only with your consent (Art. 6(1)(a) GDPR): Microsoft Clarity by Microsoft Ireland Operations Limited, for heatmaps and recordings of how visitors use the site"
     },
     "terms": {
       "title": "Terms of Service",
@@ -620,7 +621,8 @@
       "withdrawBody": "Open Cookie Settings in the footer to change your choices. You can also clear this website’s data, including local storage, in your browser. The analytics component is disabled when you withdraw analytics consent.",
       "contactTitle": "8. Contact",
       "contactBody": "For questions about our use of cookies, contact us at privacy@renuir.com.",
-      "thirdPartyAdsBody": "If you allow advertising measurement, this website loads Google Ads conversion measurement from Google Ireland Limited. It may set cookies and process your IP address, device information and the fact that you tapped an app store button, so we can see whether our ads lead to app downloads. Google may also process this data in the United States; Google LLC is certified under the EU-U.S. Data Privacy Framework. Without your consent the Google tag is not loaded. You can withdraw consent at any time in Cookie Settings."
+      "thirdPartyAdsBody": "If you allow advertising measurement, this website loads Google Ads conversion measurement from Google Ireland Limited. It may set cookies and process your IP address, device information and the fact that you tapped an app store button, so we can see whether our ads lead to app downloads. Google may also process this data in the United States; Google LLC is certified under the EU-U.S. Data Privacy Framework. Without your consent the Google tag is not loaded. You can withdraw consent at any time in Cookie Settings.",
+      "thirdPartyClarityBody": "If you allow analytics, this website loads Microsoft Clarity from Microsoft Ireland Operations Limited. Clarity sets cookies and records how you use the site: clicks, scrolling, mouse movement, the pages you visit, and your device, browser and approximate location. Text you type into forms is masked and not recorded. We use this to find and fix usability problems. Microsoft may also process this data in the United States; Microsoft Corporation is certified under the EU-U.S. Data Privacy Framework. Without your consent Clarity is not loaded. You can withdraw consent at any time in Cookie Settings."
     },
     "accessibility": {
       "title": "Accessibility Statement",
@@ -664,7 +666,8 @@
       "declineAll": "Decline all",
       "savePreferences": "Save preferences",
       "marketing": "Advertising measurement",
-      "marketingDesc": "Lets us see whether our Google ads lead to app downloads."
+      "marketingDesc": "Lets us see whether our Google ads lead to app downloads.",
+      "analyticsDescRecording": "Help us understand how you use the site, including anonymised recordings of clicks and scrolling."
     }
   },
   "downloads": {
