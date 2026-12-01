@@ -11,8 +11,9 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 // Defaults mirror lib/ads.ts; NEXT_PUBLIC_GOOGLE_ADS_ID=off switches it off.
 const adsOn = /^AW-\d+$/.test(process.env.NEXT_PUBLIC_GOOGLE_ADS_ID ?? 'AW-18599770956') && !!(process.env.NEXT_PUBLIC_GOOGLE_ADS_DOWNLOAD_LABEL ?? '6gtVCNzPxcIdEMz2h6VF');
 const ads = (hosts: string) => (adsOn ? ` ${hosts}` : '');
-// Microsoft Clarity hosts, added only when a project is configured (see lib/clarity.ts).
-const clarityOn = /^[a-z0-9]{6,20}$/.test(process.env.NEXT_PUBLIC_CLARITY_ID ?? '');
+// Microsoft Clarity hosts. Default mirrors lib/clarity.ts; NEXT_PUBLIC_CLARITY_ID=off switches it off.
+const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID ?? 'v89a5xmtf2';
+const clarityOn = clarityId !== 'off' && /^[a-z0-9]{6,20}$/.test(clarityId);
 const clarity = (hosts: string) => (clarityOn ? ` ${hosts}` : '');
 
 const securityHeaders = [
