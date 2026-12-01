@@ -35,10 +35,8 @@ export function localeUrl(locale: string, route = ''): string {
 
 /** Routes published only in German and English; other locales redirect them to English. */
 export const EN_DE_ONLY_ROUTES = new Set<string>([
-  '/privacy',
   '/support',
   '/terms',
-  '/cookies',
   '/delete-account',
   '/accessibility',
   '/imprint',

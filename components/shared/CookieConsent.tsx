@@ -16,7 +16,6 @@ export function CookieConsent() {
   const [visible, setVisible] = useState(false);
   const [showDetails, setShowDetails] = useState(false);
   const [analytics, setAnalytics] = useState(false);
-  const [functional, setFunctional] = useState(false);
   const [marketing, setMarketing] = useState(false);
   const [closing, setClosing] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -37,7 +36,6 @@ export function CookieConsent() {
       returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       const stored = getStoredConsent();
       setAnalytics(stored?.analytics ?? false);
-      setFunctional(stored?.functional ?? false);
       setMarketing(stored?.marketing ?? false);
       setClosing(false);
       setShowDetails(true);
@@ -66,19 +64,19 @@ export function CookieConsent() {
   }, [visible, dismiss]);
 
   const handleAcceptAll = useCallback(() => {
-    saveConsent({ analytics: true, functional: true, marketing: adsEnabled });
+    saveConsent({ analytics: true, marketing: adsEnabled });
     dismiss();
   }, [dismiss]);
 
   const handleDecline = useCallback(() => {
-    saveConsent({ analytics: false, functional: false, marketing: false });
+    saveConsent({ analytics: false, marketing: false });
     dismiss();
   }, [dismiss]);
 
   const handleSavePreferences = useCallback(() => {
-    saveConsent({ analytics, functional, marketing: adsEnabled && marketing });
+    saveConsent({ analytics, marketing: adsEnabled && marketing });
     dismiss();
-  }, [analytics, functional, marketing, dismiss]);
+  }, [analytics, marketing, dismiss]);
 
   if (!visible) return null;
 
@@ -131,17 +129,6 @@ export function CookieConsent() {
                 </span>
                 <span className="relative shrink-0">
                   <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} className="peer sr-only" />
-                  <span className="block h-6 w-11 rounded-full bg-ink-3 transition-colors duration-300 peer-checked:bg-brand peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-ink" />
-                  <span className="absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform duration-300 ease-(--ease-out-expo) peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
-                </span>
-              </label>
-              <label className="flex cursor-pointer items-center justify-between gap-4 border-t border-line py-3.5">
-                <span>
-                  <span className="block text-[0.9375rem] font-medium text-ink">{t("functional")}</span>
-                  <span className="mt-0.5 block text-sm text-ink-3">{t("functionalDesc")}</span>
-                </span>
-                <span className="relative shrink-0">
-                  <input type="checkbox" checked={functional} onChange={(e) => setFunctional(e.target.checked)} className="peer sr-only" />
                   <span className="block h-6 w-11 rounded-full bg-ink-3 transition-colors duration-300 peer-checked:bg-brand peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-ink" />
                   <span className="absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform duration-300 ease-(--ease-out-expo) peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
                 </span>

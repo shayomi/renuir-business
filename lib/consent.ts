@@ -2,7 +2,7 @@
  * The visitor's cookie choice, shared by the dialog and every consent-gated tool.
  *
  * A stored choice counts only if it was made under the current CONSENT_VERSION
- * and is less than a year old. Raise the version whenever what a category covers
+ * and is less than six months old. Raise the version whenever what a category covers
  * changes (a new tool, a new recipient, a new purpose): every visitor is then
  * asked again, and nothing optional runs for them until they answer.
  *
@@ -13,18 +13,18 @@
 export const CONSENT_KEY = 'renuir-cookie-consent';
 export const CONSENT_VERSION = 2;
 export const CONSENT_CHANGE_EVENT = 'renuir-consent-change';
-const MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000;
+// Asked again after six months, in line with regulator guidance and within Clarity's own nine-month limit.
+const MAX_AGE_MS = 183 * 24 * 60 * 60 * 1000;
 
 export interface ConsentState {
   version: number;
   necessary: true;
   analytics: boolean;
-  functional: boolean;
   marketing: boolean;
   timestamp: string;
 }
 
-export type ConsentChoice = Pick<ConsentState, 'analytics' | 'functional' | 'marketing'>;
+export type ConsentChoice = Pick<ConsentState, 'analytics' | 'marketing'>;
 
 /** The current, valid choice, or null when the visitor has to be asked (again). */
 export function readConsent(): ConsentState | null {
@@ -40,7 +40,6 @@ export function readConsent(): ConsentState | null {
       version: CONSENT_VERSION,
       necessary: true,
       analytics: parsed.analytics === true,
-      functional: parsed.functional === true,
       marketing: parsed.marketing === true,
       timestamp: parsed.timestamp,
     };
@@ -83,7 +82,7 @@ export function saveConsent(choice: ConsentChoice): void {
   const previous = readConsent();
   const next: ConsentState = { version: CONSENT_VERSION, necessary: true, ...choice, timestamp: new Date().toISOString() };
   window.localStorage.setItem(CONSENT_KEY, JSON.stringify(next));
-  const withdrawn = previous !== null && (['analytics', 'functional', 'marketing'] as const).some((key) => previous[key] && !next[key]);
+  const withdrawn = previous !== null && (['analytics', 'marketing'] as const).some((key) => previous[key] && !next[key]);
   if (withdrawn) {
     stopOptionalTools();
     return;
