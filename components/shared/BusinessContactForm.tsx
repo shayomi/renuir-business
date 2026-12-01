@@ -46,7 +46,7 @@ export function BusinessContactForm({ source = 'contact', cta, className }: Busi
 
   const fields = ['name', 'company', 'email'] as const;
   return (
-    <form onSubmit={handleSubmit(submit)} noValidate aria-busy={status === 'loading'} className={cn('grid gap-6', className)}>
+    <form onSubmit={handleSubmit(submit)} noValidate data-clarity-mask="true" aria-busy={status === 'loading'} className={cn('grid gap-6', className)}>
       <input type="text" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" {...register('website')} />
       <div className="grid gap-6 sm:grid-cols-2">
         {fields.map((name) => (

@@ -2,34 +2,24 @@
 
 import { useEffect, useState } from 'react';
 import { Analytics } from '@vercel/analytics/react';
-
-const CONSENT_KEY = 'renuir-cookie-consent';
-
-function hasAnalyticsConsent(): boolean {
-  if (typeof window === 'undefined') return false;
-  try {
-    const raw = localStorage.getItem(CONSENT_KEY);
-    if (!raw) return false;
-    return JSON.parse(raw)?.analytics === true;
-  } catch {
-    return false;
-  }
-}
+import { hasConsent, watchConsent } from '@/lib/consent';
 
 /**
  * Loads Vercel Analytics ONLY after the visitor grants analytics consent via
- * the cookie banner. Reacts live to consent changes (the banner dispatches
- * 'renuir-consent-change' on save), so accepting activates it immediately and
- * withdrawing stops it on the next navigation.
+ * the cookie banner (under the current consent version). Accepting activates it
+ * at once; withdrawing reloads the page, so the script is gone (see lib/consent.ts).
  */
 export function ConsentedAnalytics() {
   const [enabled, setEnabled] = useState(false);
 
   useEffect(() => {
-    const update = () => setEnabled(hasAnalyticsConsent());
+    let running = false;
+    const update = () => {
+      running = hasConsent('analytics');
+      setEnabled(running);
+    };
     update();
-    window.addEventListener('renuir-consent-change', update);
-    return () => window.removeEventListener('renuir-consent-change', update);
+    return watchConsent(update, () => running, 'analytics');
   }, []);
 
   return enabled ? <Analytics /> : null;

@@ -2,8 +2,8 @@
 
 import { useEffect } from 'react';
 import { googleAds, googleAdsEnabled } from '@/lib/ads';
+import { hasConsent, watchConsent } from '@/lib/consent';
 
-const CONSENT_KEY = 'renuir-cookie-consent';
 const STORE_LINK = 'a[href*="apps.apple.com"], a[href*="play.google.com"]';
 
 type Gtag = (...args: unknown[]) => void;
@@ -14,26 +14,20 @@ declare global {
   }
 }
 
-function hasMarketingConsent(): boolean {
-  try {
-    const raw = localStorage.getItem(CONSENT_KEY);
-    return raw ? JSON.parse(raw)?.marketing === true : false;
-  } catch {
-    return false;
-  }
-}
+// Module-level so a remount can never inject the tag twice.
+let loaded = false;
 
 /**
  * Loads the Google Ads tag ONLY after the visitor allows advertising measurement,
  * then reports a tap on an App Store or Google Play link as a conversion. Without
- * consent, or without a configured conversion, no request to Google is made.
- * Withdrawing consent stops reporting at once.
+ * consent (under the current consent version), or without a configured conversion,
+ * no request to Google is made. Withdrawing consent stops reporting, deletes the
+ * Google cookies and reloads the page (see lib/consent.ts).
  */
 export function ConsentedAds() {
   useEffect(() => {
     if (!googleAdsEnabled) return;
     let allowed = false;
-    let loaded = false;
 
     const load = () => {
       if (loaded) return;
@@ -54,7 +48,7 @@ export function ConsentedAds() {
     };
 
     const sync = () => {
-      allowed = hasMarketingConsent();
+      allowed = hasConsent('marketing');
       if (allowed) load();
       // Measurement only; never ad personalisation.
       window.gtag?.('consent', 'update', { ad_storage: allowed ? 'granted' : 'denied', ad_user_data: allowed ? 'granted' : 'denied', ad_personalization: 'denied' });
@@ -68,10 +62,10 @@ export function ConsentedAds() {
     };
 
     sync();
-    window.addEventListener('renuir-consent-change', sync);
+    const unwatch = watchConsent(sync, () => loaded, 'marketing');
     document.addEventListener('click', onClick, true);
     return () => {
-      window.removeEventListener('renuir-consent-change', sync);
+      unwatch();
       document.removeEventListener('click', onClick, true);
     };
   }, []);

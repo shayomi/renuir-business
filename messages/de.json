@@ -503,7 +503,7 @@
   "legal": {
     "privacy": {
       "title": "Datenschutzerklärung",
-      "lastUpdated": "Stand: 30. November 2026",
+      "lastUpdated": "Stand: 1. Dezember 2026",
       "controllerTitle": "1. Verantwortlicher",
       "controllerBody": "Verantwortlicher für die Verarbeitung personenbezogener Daten auf dieser Website und innerhalb der Renuir-Plattform im Sinne des Art. 4 Nr. 7 DSGVO ist die Renuir UG (haftungsbeschränkt), Hönower Wiesenweg 57, 10318 Berlin, Deutschland. Für alle Datenschutzangelegenheiten, einschließlich der Kontaktaufnahme mit der für den Datenschutz verantwortlichen Person, erreichen Sie uns unter privacy@renuir.com. Wir haben keinen gesetzlichen Datenschutzbeauftragten bestellt, da wir hierzu derzeit nicht nach Art. 37 DSGVO verpflichtet sind; sollte sich dies ändern, werden die Kontaktdaten hier veröffentlicht.",
       "dataCollectedTitle": "2. Erhobene Daten",
@@ -516,7 +516,7 @@
       "dataTechnical": "Technische und Diagnosedaten: IP-Adresse, Browser- und Geräteinformationen, eine stabile installationsbezogene Kennung, Push-Token, Absturzberichte, Leistungsmessungen, Sicherheitsprotokolle und Cookies",
       "legalBasisTitle": "3. Rechtsgrundlage der Verarbeitung",
       "legalBasisBody": "Wir verarbeiten personenbezogene Daten auf folgenden Rechtsgrundlagen gemäß Art. 6 Abs. 1 DSGVO:",
-      "basisConsent": "Einwilligung (Art. 6 Abs. 1 lit. a DSGVO): für optionale KI-Foto- und Dokumentverarbeitung, optionalen Standortzugriff und Benachrichtigungen, Analyse-Cookies und optionale Mitteilungen. Die KI-Einwilligung kannst du unter Profil → Berechtigungen widerrufen; manuelle Meldungen bleiben möglich.",
+      "basisConsent": "Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; für Cookies und ähnliche Speicherungen auf deinem Gerät außerdem § 25 Abs. 1 TDDDG): für optionale KI-Foto- und Dokumentverarbeitung, optionalen Standortzugriff und Benachrichtigungen, die Analyse der Website-Nutzung einschließlich Aufzeichnungen der Nutzung, Werbemessung und optionale Mitteilungen. Deine Einwilligung für die Website kannst du jederzeit über die Cookie-Einstellungen im Footer widerrufen, die KI-Einwilligung unter Profil → Berechtigungen; manuelle Meldungen bleiben möglich.",
       "basisContract": "Vertragserfüllung (Art. 6 Abs. 1 lit. b): zur Erbringung des Renuir-Dienstes, Bearbeitung von Ansprüchen und Abwicklung von Rückgaben",
       "basisLegitimate": "Berechtigtes Interesse (Art. 6 Abs. 1 lit. f): zur Betrugsprävention, Plattformsicherheit und Serviceverbesserung",
       "basisLegal": "Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c): für Steuerunterlagen, regulatorische Compliance und behördliche Anfragen",
@@ -529,7 +529,7 @@
       "retentionTitle": "5. Speicherdauer",
       "retentionBody": "Wir speichern personenbezogene Daten nur so lange, wie dies für die genannten Zwecke erforderlich ist. Die Löschung registrierter Konten erfolgt normalerweise nach einer 14-tägigen Widerrufsfrist. Offene Zahlungen oder rechtliche Aufbewahrungspflichten können eine Einzelfallprüfung erfordern und den Abschluss verzögern; bei einer verzögerten Anfrage wende dich an privacy@renuir.com. Erledigte Meldungen werden normalerweise nach 60 Tagen entfernt. Mit anderen geteilte Nachrichten sowie Anspruchs-, Moderations-, Zahlungs-, Steuer-, Sicherheits-, Betrugspräventions- und Rechtsunterlagen können für einen konkreten rechtmäßigen Zweck erforderlich bleiben. Deine gesetzlichen Rechte auf Löschung und Einschränkung gelten weiterhin.",
       "transfersTitle": "6. Hosting und internationale Verarbeitung",
-      "transfersBody": "Unsere App-API, die primäre Datenbank und der produktive Medienspeicher werden bei Google Cloud in Belgien (EU) gehostet. Die Verwaltungsanwendung wird derzeit in den USA gehostet. Stripe, das wir für Identitätsprüfungen nutzen, sieht in seiner Datenverarbeitungsvereinbarung Übermittlungen in die USA und an weitere internationale Dienstleister vor. Das EU-Hosting unserer Kerndaten bedeutet daher nicht, dass jede Verarbeitung ausschließlich im EWR stattfindet. Für Übermittlungen außerhalb des EWR sind die jeweils anwendbaren Übermittlungsmechanismen erforderlich, etwa ein Angemessenheitsbeschluss oder EU-Standardvertragsklauseln. Informationen zu den für deine Daten geltenden Schutzmaßnahmen erhältst du unter privacy@renuir.com.",
+      "transfersBody": "Unsere App-API, die primäre Datenbank und der produktive Medienspeicher werden bei Google Cloud in Belgien (EU) gehostet. Die Verwaltungsanwendung wird derzeit in den USA gehostet. Stripe, das wir für Identitätsprüfungen nutzen, sieht in seiner Datenverarbeitungsvereinbarung Übermittlungen in die USA und an weitere internationale Dienstleister vor. Das EU-Hosting unserer Kerndaten bedeutet daher nicht, dass jede Verarbeitung ausschließlich im EWR stattfindet. Für Übermittlungen außerhalb des EWR sind die jeweils anwendbaren Übermittlungsmechanismen erforderlich, etwa ein Angemessenheitsbeschluss oder EU-Standardvertragsklauseln. Informationen zu den für deine Daten geltenden Schutzmaßnahmen erhältst du unter privacy@renuir.com. Wenn du der Website-Analyse oder der Werbemessung zustimmst, können Microsoft und Google die zugehörigen Daten in den USA verarbeiten; die Microsoft Corporation und Google LLC sind nach dem EU-U.S. Data Privacy Framework zertifiziert. Einzelheiten stehen in unserer Cookie-Richtlinie.",
       "rightsTitle": "7. Ihre Rechte",
       "rightsIntro": "Gemäß der DSGVO haben Sie folgende Rechte bezüglich Ihrer personenbezogenen Daten:",
       "rightAccess": "Auskunftsrecht (Art. 15): Erhalt einer Kopie Ihrer Daten",
@@ -547,7 +547,7 @@
       "dataActivity": "Such- und Interaktionsdaten: Suchanfragen und Filter, Aufrufe von Meldungen, Kontakte und Trefferaktivitäten, einschließlich kontobezogener Ereignisse zur Berechnung von Boost-Ergebnissen und zur Verbesserung des Dienstes",
       "processorCommunications": "E-Mail und Versand: Zoho ZeptoMail versendet Bestätigungs-, Passwort-Reset- und Dienst-E-Mails mit deiner E-Mail-Adresse und dem Nachrichteninhalt. Versanddienstleister erhalten die erforderlichen Kontakt-, Adress- und Paketdaten, wenn du eine Lieferung anforderst. Anfragen über das Kontaktformular dieser Website werden mit Name, E-Mail-Adresse, optionaler Organisation und Nachricht über Resend an unser Team übermittelt.",
       "processorAds": "Werbemessung auf der Website, nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO): Conversion-Messung von Google Ads durch Google Ireland Limited, um zu sehen, ob Anzeigen zu App-Downloads führen",
-      "processorClarity": "Analyse der Website-Nutzung, nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO): Microsoft Clarity von Microsoft Ireland Operations Limited, für Heatmaps und Aufzeichnungen der Nutzung der Website"
+      "processorClarity": "Analyse der Website-Nutzung, nur mit deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG): Microsoft Clarity von Microsoft Ireland Operations Limited, für Heatmaps und Aufzeichnungen der Nutzung der Website. Microsoft nutzt diese Daten auch als eigener Verantwortlicher für eigene Zwecke, darunter Produktverbesserung und Werbung"
     },
     "terms": {
       "title": "Allgemeine Geschäftsbedingungen",
@@ -601,7 +601,7 @@
     },
     "cookies": {
       "title": "Cookie-Richtlinie",
-      "lastUpdated": "Stand: 30. November 2026",
+      "lastUpdated": "Stand: 1. Dezember 2026",
       "whatTitle": "1. Was sind Cookies",
       "whatBody": "Diese Website nutzt Browser-Speicher für deine Datenschutzauswahl und kann ein Cookie für die Sprachauswahl verwenden. Diese Hinweise beschreiben die Website; die Verarbeitung in der mobilen App ist in der Datenschutzerklärung erläutert.",
       "necessaryTitle": "2. Unbedingt notwendige Cookies",
@@ -610,7 +610,7 @@
       "necessaryLocale": "Die gewählte Sprache ist in der Seitenadresse erkennbar. Eine gespeicherte Sprachpräferenz kann dir helfen, beim nächsten Besuch dieselbe Sprache zu verwenden.",
       "necessaryConsent": "Deine Datenschutzauswahl wird in deinem Browser gespeichert, bis du sie änderst oder die Websitedaten löschst.",
       "analyticsTitle": "3. Analyse-Cookies",
-      "analyticsBody": "Vercel Web Analytics wird erst nach deiner Zustimmung zur Analyse geladen. Es misst Seitenaufrufe und technische Besuchsdaten und verwendet laut Vercel keine Analyse-Cookies. Du kannst diese Analyse jederzeit über die Cookie-Einstellungen abschalten.",
+      "analyticsBody": "Vercel Web Analytics wird erst nach deiner Zustimmung zur Analyse geladen. Es misst Seitenaufrufe und technische Besuchsdaten und verwendet laut Vercel keine Analyse-Cookies. Du kannst diese Analyse jederzeit über die Cookie-Einstellungen abschalten. Mit derselben Einwilligung nutzen wir außerdem Microsoft Clarity, das Cookies setzt und die Nutzung der Website aufzeichnet; siehe Abschnitt 5.",
       "functionalTitle": "4. Funktionale Cookies",
       "functionalBody": "Derzeit lädt die Einstellung für funktionale Dienste keine zusätzlichen Funktionen oder Drittanbieter. Bilder und Schriften werden über die Website ausgeliefert.",
       "thirdPartyTitle": "5. Drittanbieter-Cookies",
@@ -618,11 +618,11 @@
       "consentTitle": "6. Einwilligungsverwaltung",
       "consentBody": "Beim ersten Besuch unserer Website ermöglicht Ihnen ein Cookie-Banner, nicht wesentliche Cookies zu akzeptieren oder abzulehnen. Ihre Wahl wird gespeichert und sitzungsübergreifend respektiert. Sie können Ihre Einstellungen jederzeit über den Link zu den Cookie-Einstellungen in der Fußzeile ändern.",
       "withdrawTitle": "7. Widerruf der Einwilligung",
-      "withdrawBody": "Öffne die Cookie-Einstellungen im Footer, um deine Auswahl zu ändern. Du kannst auch die Websitedaten einschließlich des lokalen Speichers in deinem Browser löschen. Die Analysekomponente wird deaktiviert, wenn du die Analyse-Einwilligung zurückziehst.",
+      "withdrawBody": "Öffne die Cookie-Einstellungen im Footer, um deine Auswahl zu ändern. Du kannst auch die Websitedaten einschließlich des lokalen Speichers in deinem Browser löschen. Wenn du deine Einwilligung für Analyse oder Werbemessung widerrufst, werden die Dienste gestoppt, die von ihnen für diese Website gesetzten Cookies gelöscht und die Seite neu geladen. Cookies, die Microsoft oder Google unter ihren eigenen Domains setzen, kannst du nur in deinem Browser löschen. Wir fragen dich nach 12 Monaten erneut und immer dann, wenn sich die eingesetzten Dienste ändern.",
       "contactTitle": "8. Kontakt",
       "contactBody": "Bei Fragen zu unserer Verwendung von Cookies kontaktieren Sie uns unter privacy@renuir.com.",
-      "thirdPartyAdsBody": "Wenn du der Werbemessung zustimmst, lädt diese Website die Conversion-Messung von Google Ads (Google Ireland Limited). Dabei können Cookies gesetzt und deine IP-Adresse, Geräteinformationen sowie die Tatsache verarbeitet werden, dass du auf einen App-Store-Button getippt hast. So sehen wir, ob unsere Anzeigen zu App-Downloads führen. Google kann diese Daten auch in den USA verarbeiten; Google LLC ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Ohne deine Zustimmung wird das Google-Tag nicht geladen. Du kannst deine Zustimmung jederzeit über die Cookie-Einstellungen widerrufen.",
-      "thirdPartyClarityBody": "Wenn du Analyse-Cookies zustimmst, lädt diese Website Microsoft Clarity (Microsoft Ireland Operations Limited). Clarity setzt Cookies und zeichnet auf, wie du die Website nutzt: Klicks, Scrollen, Mausbewegungen, besuchte Seiten sowie Gerät, Browser und ungefähren Standort. Texte, die du in Formulare eingibst, werden maskiert und nicht aufgezeichnet. Wir nutzen das, um Probleme bei der Bedienung zu finden und zu beheben. Microsoft kann diese Daten auch in den USA verarbeiten; die Microsoft Corporation ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Ohne deine Zustimmung wird Clarity nicht geladen. Du kannst deine Zustimmung jederzeit über die Cookie-Einstellungen widerrufen."
+      "thirdPartyAdsBody": "Wenn du der Werbemessung zustimmst, lädt diese Website die Conversion-Messung von Google Ads (Google Ireland Limited). Ab dann erhält Google bei jeder Seite, die du öffnest, die Seitenadresse, die verweisende Seite, eine etwaige Anzeigen-Klick-ID, deine IP-Adresse und Geräteinformationen und erfährt, wenn du auf einen App-Store-Button tippst. So sehen wir, ob unsere Anzeigen zu App-Downloads führen. Google setzt das Cookie _gcl_au (90 Tage) und einen Eintrag im lokalen Speicher deines Browsers. Für personalisierte Werbung nutzen wir das nicht. Google kann diese Daten auch in den USA verarbeiten; Google LLC ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Ohne deine Zustimmung wird das Google-Tag nicht geladen. Wenn du deine Einwilligung in den Cookie-Einstellungen widerrufst, endet die Messung, die Google-Cookies werden gelöscht und die Seite wird neu geladen.",
+      "thirdPartyClarityBody": "Wenn du der Analyse zustimmst, lädt diese Website Microsoft Clarity (Microsoft Ireland Operations Limited). Clarity zeichnet unter einer pseudonymen Kennung auf, wie du die Website nutzt: Klicks, Scrollen, Mausbewegungen, die Adressen der besuchten Seiten sowie Gerät, Browser und den aus deiner IP-Adresse abgeleiteten ungefähren Standort. Texte, die du in Formulare eingibst, werden maskiert und nicht aufgezeichnet. Clarity setzt die Cookies _clck (12 Monate) und _clsk (1 Tag) und nutzt den Sitzungsspeicher deines Browsers. Wir verwenden die Daten, um Probleme bei der Bedienung zu finden und zu beheben; Aufzeichnungen werden 30 Tage gespeichert, markierte Aufzeichnungen und eine Zufallsstichprobe nach Angaben von Microsoft bis zu 9 Monate. Die Werbe-Cookies von Clarity lassen wir nicht zu. Microsoft ist für diese Daten selbst Verantwortlicher und nutzt sie nach eigenen Angaben auch, um eigene Produkte zu verbessern und zu vermarkten, sowie für Werbung; siehe die Microsoft-Datenschutzerklärung unter https://www.microsoft.com/privacy/privacystatement. Microsoft kann die Daten auch in den USA verarbeiten; die Microsoft Corporation ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Ohne deine Zustimmung wird Clarity nicht geladen. Wenn du deine Einwilligung in den Cookie-Einstellungen widerrufst, wird Clarity gestoppt, seine Cookies werden gelöscht und die Seite wird neu geladen."
     },
     "accessibility": {
       "title": "Erklärung zur Barrierefreiheit",
@@ -667,7 +667,8 @@
       "savePreferences": "Einstellungen speichern",
       "marketing": "Werbemessung",
       "marketingDesc": "Zeigt uns, ob unsere Google-Anzeigen zu App-Downloads führen.",
-      "analyticsDescRecording": "Helfen uns zu verstehen, wie du die Website nutzt, auch mit anonymisierten Aufzeichnungen von Klicks und Scrollen."
+      "analyticsDescRecording": "Hilft uns zu verstehen, wie du die Website nutzt. Microsoft Clarity zeichnet dazu Klicks, Scrollen und Mausbewegungen unter einer pseudonymen Kennung auf. Außerdem zählen wir Seitenaufrufe mit Vercel Web Analytics.",
+      "descriptionTools": "Mit deiner Einwilligung nutzen wir Microsoft Clarity, um die Nutzung der Website zu analysieren, auch mit Aufzeichnungen von Klicks, Scrollen und Mausbewegungen, und Google Ads, um zu messen, ob unsere Anzeigen zu App-Downloads führen. Beide setzen Cookies, und Daten können in den USA verarbeitet werden. Du kannst ablehnen; die Website funktioniert genauso. Deine Auswahl kannst du jederzeit unter Cookie-Einstellungen im Footer ändern."
     }
   },
   "downloads": {

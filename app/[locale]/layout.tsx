@@ -91,7 +91,7 @@ export default async function LocaleLayout({
     cookies: pick("cookies"),
     errors: pick("errors"),
     downloads: pick("downloads"),
-    legal: { cookies: { title: legal?.cookies?.title } },
+    legal: { cookies: { title: legal?.cookies?.title }, privacy: { title: legal?.privacy?.title } },
   } as typeof messages;
   const t = await getTranslations("nav");
   const dir = locale === "ar" ? "rtl" : "ltr";

@@ -7,37 +7,12 @@ import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { googleAdsEnabled as adsEnabled } from "@/lib/ads";
 import { clarityEnabled } from "@/lib/clarity";
-
-const CONSENT_KEY = "renuir-cookie-consent";
-
-interface ConsentState {
-  necessary: boolean;
-  analytics: boolean;
-  functional: boolean;
-  /** Advertising measurement (Google Ads conversions). Absent in older saved choices, which counts as off. */
-  marketing?: boolean;
-  timestamp: string;
-}
-
-function getStoredConsent(): ConsentState | null {
-  if (typeof window === "undefined") return null;
-  try {
-    const raw = localStorage.getItem(CONSENT_KEY);
-    return raw ? JSON.parse(raw) : null;
-  } catch {
-    return null;
-  }
-}
-
-function storeConsent(consent: ConsentState) {
-  localStorage.setItem(CONSENT_KEY, JSON.stringify(consent));
-  // Notify consent-gated integrations (e.g. analytics) to re-evaluate.
-  window.dispatchEvent(new Event("renuir-consent-change"));
-}
+import { readConsent as getStoredConsent, saveConsent } from "@/lib/consent";
 
 export function CookieConsent() {
   const t = useTranslations("cookies.banner");
   const policy = useTranslations("legal.cookies");
+  const privacy = useTranslations("legal.privacy");
   const [visible, setVisible] = useState(false);
   const [showDetails, setShowDetails] = useState(false);
   const [analytics, setAnalytics] = useState(false);
@@ -47,7 +22,8 @@ export function CookieConsent() {
   const dialogRef = useRef<HTMLDivElement>(null);
   const returnFocus = useRef<HTMLElement | null>(null);
 
-  // Show on the first frame after hydration when no choice is stored yet.
+  // Show on the first frame after hydration when no valid choice is stored: none yet,
+  // one made before the categories last changed, or one older than a year.
   useEffect(() => {
     if (getStoredConsent()) return;
     const frame = requestAnimationFrame(() => setVisible(true));
@@ -90,35 +66,17 @@ export function CookieConsent() {
   }, [visible, dismiss]);
 
   const handleAcceptAll = useCallback(() => {
-    storeConsent({
-      necessary: true,
-      analytics: true,
-      functional: true,
-      marketing: adsEnabled,
-      timestamp: new Date().toISOString(),
-    });
+    saveConsent({ analytics: true, functional: true, marketing: adsEnabled });
     dismiss();
   }, [dismiss]);
 
   const handleDecline = useCallback(() => {
-    storeConsent({
-      necessary: true,
-      analytics: false,
-      functional: false,
-      marketing: false,
-      timestamp: new Date().toISOString(),
-    });
+    saveConsent({ analytics: false, functional: false, marketing: false });
     dismiss();
   }, [dismiss]);
 
   const handleSavePreferences = useCallback(() => {
-    storeConsent({
-      necessary: true,
-      analytics,
-      functional,
-      marketing: adsEnabled && marketing,
-      timestamp: new Date().toISOString(),
-    });
+    saveConsent({ analytics, functional, marketing: adsEnabled && marketing });
     dismiss();
   }, [analytics, functional, marketing, dismiss]);
 
@@ -137,9 +95,13 @@ export function CookieConsent() {
         <div className="max-h-[75dvh] overflow-y-auto p-6">
           <h2 className="text-[1.0625rem] font-medium text-ink">{t("title")}</h2>
           <p className="mt-2 text-[0.9375rem] leading-normal text-ink-2">
-            {t("description")}{" "}
+            {t(clarityEnabled || adsEnabled ? "descriptionTools" : "description")}{" "}
             <Link href="/cookies" className="link">
               {policy("title")}
+            </Link>
+            {" · "}
+            <Link href="/privacy" className="link">
+              {privacy("title")}
             </Link>
           </p>
 
@@ -201,15 +163,15 @@ export function CookieConsent() {
           )}
 
           <div className="mt-5 grid grid-cols-2 gap-2.5">
-            <button type="button" onClick={handleDecline} className="btn btn-quiet min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+            <button type="button" onClick={handleDecline} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
               {showDetails ? t("declineAll") : t("decline")}
             </button>
             {showDetails ? (
-              <button type="button" onClick={handleSavePreferences} className="btn btn-brand min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+              <button type="button" onClick={handleSavePreferences} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
                 {t("savePreferences")}
               </button>
             ) : (
-              <button type="button" onClick={handleAcceptAll} className="btn btn-brand min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+              <button type="button" onClick={handleAcceptAll} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
                 {t("acceptAll")}
               </button>
             )}
