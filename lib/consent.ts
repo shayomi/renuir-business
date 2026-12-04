@@ -66,10 +66,16 @@ function parse(raw: string | null): ConsentState | null {
 /** The current, valid choice, or null when the visitor has to be asked (again). */
 export function readConsent(): ConsentState | null {
   if (typeof window === 'undefined') return null;
+  // An answer that could not be written to storage wins over whatever storage still holds.
+  if (memoryConsent) return memoryConsent;
   try {
-    return parse(window.localStorage.getItem(CONSENT_KEY));
+    const raw = window.localStorage.getItem(CONSENT_KEY);
+    const consent = parse(raw);
+    // A record that no longer counts (older version, or expired) is not kept.
+    if (raw !== null && consent === null) window.localStorage.removeItem(CONSENT_KEY);
+    return consent;
   } catch {
-    return memoryConsent;
+    return null;
   }
 }
 
@@ -164,7 +170,14 @@ export function saveConsent(choice: ConsentChoice): void {
     window.localStorage.setItem(CONSENT_KEY, JSON.stringify(next));
     memoryConsent = null;
   } catch {
+    // The browser refused the write. The answer holds for this page, and an older stored
+    // record is removed if possible so it cannot come back after a reload.
     memoryConsent = next;
+    try {
+      window.localStorage.removeItem(CONSENT_KEY);
+    } catch {
+      // Nothing more can be done; the next page will ask again or read the old record.
+    }
   }
   const withdrawn = previous !== null && CATEGORIES.some((category) => previous[category] && !next[category]);
   if (withdrawn) {
@@ -176,7 +189,12 @@ export function saveConsent(choice: ConsentChoice): void {
 }
 
 /** Silences running tools, clears what the visitor no longer agrees to and reloads. Also used when another tab withdraws. */
+let stopping = false;
+
 export function stopOptionalTools(): void {
+  // Several tools watch the same change; one reload is enough.
+  if (stopping) return;
+  stopping = true;
   silenceTools();
   clearUnconsentedStorage();
   window.location.reload();

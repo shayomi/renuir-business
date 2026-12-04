@@ -164,15 +164,15 @@ export function CookieConsent() {
         {/* Outside the scrolling area, so both answers stay in view on small screens. */}
         <div className="shrink-0 px-6 pb-6 pt-3">
           <div className="grid grid-cols-2 gap-2.5">
-            <button type="button" onClick={handleDecline} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+            <button type="button" onClick={handleDecline} className="btn btn-ink min-h-11 cursor-pointer px-3 text-center text-[0.9375rem] leading-tight whitespace-normal">
               {showDetails ? t("declineAll") : t("decline")}
             </button>
             {showDetails ? (
-              <button type="button" onClick={handleSavePreferences} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+              <button type="button" onClick={handleSavePreferences} className="btn btn-ink min-h-11 cursor-pointer px-3 text-center text-[0.9375rem] leading-tight whitespace-normal">
                 {t("savePreferences")}
               </button>
             ) : (
-              <button type="button" onClick={handleAcceptAll} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
+              <button type="button" onClick={handleAcceptAll} className="btn btn-ink min-h-11 cursor-pointer px-3 text-center text-[0.9375rem] leading-tight whitespace-normal">
                 {t("acceptAll")}
               </button>
             )}

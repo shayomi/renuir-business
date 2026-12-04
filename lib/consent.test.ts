@@ -133,6 +133,36 @@ describe('saveConsent', () => {
     expect(b.reload).toHaveBeenCalledTimes(1);
   });
 
+  it('honours a withdrawal even when the browser refuses to write it', () => {
+    const b = browser();
+    b.local.set(consent.CONSENT_KEY, stored());
+    seedTools(b);
+    b.win.localStorage.setItem = () => { throw new Error('quota'); };
+    consent.saveConsent({ analytics: false, marketing: false });
+    expect(consent.readConsent()).toMatchObject({ analytics: false, marketing: false });
+    expect(consent.hasConsent('analytics')).toBe(false);
+    // The old stored yes is gone, so it cannot come back after the reload.
+    expect(b.local.has(consent.CONSENT_KEY)).toBe(false);
+    expect([...b.cookies.keys()]).toEqual([]);
+    expect(b.reload).toHaveBeenCalledTimes(1);
+  });
+
+  it('reloads once when several tools react to the same withdrawal', () => {
+    const b = browser();
+    b.local.set(consent.CONSENT_KEY, stored());
+    consent.stopOptionalTools();
+    consent.stopOptionalTools();
+    consent.stopOptionalTools();
+    expect(b.reload).toHaveBeenCalledTimes(1);
+  });
+
+  it('removes a stored record that no longer counts', () => {
+    const b = browser();
+    b.local.set(consent.CONSENT_KEY, stored({ version: 1 }));
+    expect(consent.readConsent()).toBeNull();
+    expect(b.local.has(consent.CONSENT_KEY)).toBe(false);
+  });
+
   it('still records the answer for this page when the browser refuses storage', () => {
     const b = browser({ storageThrows: true });
     expect(consent.readConsent()).toBeNull();
