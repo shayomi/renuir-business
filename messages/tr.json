@@ -594,7 +594,7 @@
       "necessaryBody": "Gizlilik tercihlerinizi, sonraki ziyaretlerinizde uygulanabilmeleri için kaydederiz.",
       "necessarySession": "Herkese açık ürün web sitesi, Renuir uygulama hesabınıza giriş imkânı sunmaz ve bunun için oturum çerezi yerleştirmez.",
       "necessaryLocale": "Seçtiğiniz dil sayfa adresinde görünür. Kaydedilmiş bir dil tercihi, sonraki ziyaretlerde aynı dilin korunmasına yardımcı olabilir.",
-      "necessaryConsent": "Gizlilik tercihleriniz, siz değiştirene veya bu web sitesinin verilerini silene kadar tarayıcınızda saklanır.",
+      "necessaryConsent": "Gizlilik tercihleriniz tarayıcınızda en fazla 6 ay, ya da siz değiştirene veya bu web sitesinin verilerini silene kadar saklanır.",
       "analyticsTitle": "3. Analiz çerezleri",
       "analyticsBody": "Vercel Web Analytics yalnızca analize izin verdikten sonra yüklenir. Sayfa görüntülemelerini ve teknik ziyaret bilgilerini ölçer ve Vercel'e göre analiz çerezi kullanmaz. Bu analizi dilediğiniz zaman Çerez Ayarları'ndan kapatabilirsiniz. Aynı izinle, çerez yerleştiren ve sitenin nasıl kullanıldığını kaydeden Microsoft Clarity'yi de kullanırız; 5. bölüme bakın.",
       "functionalTitle": "4. İşlevsel çerezler",
@@ -644,8 +644,6 @@
       "necessaryDesc": "Sitenin düzgün çalışması için gereklidir.",
       "analytics": "Analitik",
       "analyticsDesc": "Siteyi nasıl kullandığınızı anlamamıza yardımcı olur.",
-      "functional": "İşlevsel",
-      "functionalDesc": "Kişiselleştirilmiş özellikleri etkinleştirir.",
       "alwaysOn": "Her zaman açık",
       "acceptAll": "Tümünü kabul et",
       "decline": "Reddet",
@@ -654,7 +652,7 @@
       "marketing": "Reklam ölçümü",
       "marketingDesc": "Google reklamlarımızın uygulama indirmelerine yol açıp açmadığını görmemizi sağlar.",
       "analyticsDescRecording": "Siteyi nasıl kullandığınızı anlamamıza yardımcı olur. Microsoft Clarity tıklamaları, kaydırmayı ve fare hareketlerini takma adlı bir kimlik altında kaydeder. Ayrıca sayfa görüntülemelerini Vercel Web Analytics ile sayarız.",
-      "descriptionTools": "İzninizle, sitenin nasıl kullanıldığını analiz etmek için Microsoft Clarity'yi (tıklama, kaydırma ve fare hareketlerinin kayıtları dahil) ve reklamlarımızın uygulama indirmelerine yol açıp açmadığını ölçmek için Google Ads'i kullanırız. Her ikisi de çerez yerleştirir ve veriler Amerika Birleşik Devletleri'nde işlenebilir. Reddedebilirsiniz; site aynı şekilde çalışır. Seçiminizi dilediğiniz zaman alt bilgideki Çerez Ayarları'ndan değiştirebilirsiniz."
+      "descriptionTools": "İzninizle, sitenin nasıl kullanıldığını analiz etmek için Microsoft Clarity'yi (tıklama, kaydırma ve fare hareketlerinin kayıtları dahil) ve reklamlarımızın uygulama indirmelerine yol açıp açmadığını ölçmek için Google Ads'i kullanırız. Her ikisi de çerez yerleştirir ve veriler Amerika Birleşik Devletleri'nde işlenebilir. Microsoft ve Google bu verileri reklam dahil kendi amaçları için de kullanır. Reddedebilirsiniz; site aynı şekilde çalışır. Seçiminizi dilediğiniz zaman alt bilgideki Çerez Ayarları'ndan değiştirebilirsiniz."
     }
   },
   "downloads": {

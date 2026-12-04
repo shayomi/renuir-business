@@ -594,7 +594,7 @@
       "necessaryBody": "Guardamos tus opciones de privacidad para poder respetarlas en visitas posteriores.",
       "necessarySession": "El sitio web público del producto no ofrece inicio de sesión en tu cuenta de la app Renuir y no instala ninguna cookie de sesión para ello.",
       "necessaryLocale": "El idioma que eliges se refleja en la dirección de la página. Una preferencia de idioma guardada puede ayudar a mantener el mismo idioma en visitas posteriores.",
-      "necessaryConsent": "Tus opciones de privacidad se guardan en tu navegador hasta que las cambies o borres los datos de este sitio web.",
+      "necessaryConsent": "Tus opciones de privacidad se guardan en tu navegador durante 6 meses como máximo, o hasta que las cambies o borres los datos de este sitio web.",
       "analyticsTitle": "3. Cookies de análisis",
       "analyticsBody": "Vercel Web Analytics se carga solo después de que aceptes el análisis. Mide las páginas vistas e información técnica de la visita y, según Vercel, no usa cookies de análisis. Puedes desactivar este análisis en cualquier momento en la configuración de cookies. Con el mismo consentimiento usamos también Microsoft Clarity, que sí instala cookies y graba cómo se usa el sitio; consulta la sección 5.",
       "functionalTitle": "4. Cookies funcionales",
@@ -644,8 +644,6 @@
       "necessaryDesc": "Necesarias para el funcionamiento del sitio.",
       "analytics": "Analíticas",
       "analyticsDesc": "Nos ayudan a entender cómo usa el sitio.",
-      "functional": "Funcionales",
-      "functionalDesc": "Permiten funciones personalizadas.",
       "alwaysOn": "Siempre activas",
       "acceptAll": "Aceptar todo",
       "decline": "Rechazar",
@@ -654,7 +652,7 @@
       "marketing": "Medición publicitaria",
       "marketingDesc": "Nos permite ver si nuestros anuncios de Google generan descargas de la app.",
       "analyticsDescRecording": "Nos ayuda a entender cómo usas el sitio. Microsoft Clarity graba clics, desplazamiento y movimientos del ratón con un identificador seudónimo. También contamos las páginas vistas con Vercel Web Analytics.",
-      "descriptionTools": "Con tu consentimiento usamos Microsoft Clarity para analizar cómo se usa el sitio, también con grabaciones de clics, desplazamiento y movimientos del ratón, y Google Ads para medir si nuestros anuncios llevan a descargas de la app. Ambos instalan cookies y los datos pueden tratarse en Estados Unidos. Puedes rechazarlo; el sitio funciona igual. Puedes cambiar tu elección en cualquier momento en Configuración de cookies, en el pie de página."
+      "descriptionTools": "Con tu consentimiento usamos Microsoft Clarity para analizar cómo se usa el sitio, también con grabaciones de clics, desplazamiento y movimientos del ratón, y Google Ads para medir si nuestros anuncios llevan a descargas de la app. Ambos instalan cookies y los datos pueden tratarse en Estados Unidos. Microsoft y Google también usan estos datos para sus propios fines, incluida la publicidad. Puedes rechazarlo; el sitio funciona igual. Puedes cambiar tu elección en cualquier momento en Configuración de cookies, en el pie de página."
     }
   },
   "downloads": {

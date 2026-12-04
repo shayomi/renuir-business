@@ -7,7 +7,7 @@ import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { googleAdsEnabled as adsEnabled } from "@/lib/ads";
 import { clarityEnabled } from "@/lib/clarity";
-import { readConsent as getStoredConsent, saveConsent } from "@/lib/consent";
+import { CONSENT_KEY, clearUnconsentedStorage, readConsent as getStoredConsent, saveConsent } from "@/lib/consent";
 
 export function CookieConsent() {
   const t = useTranslations("cookies.banner");
@@ -22,11 +22,22 @@ export function CookieConsent() {
   const returnFocus = useRef<HTMLElement | null>(null);
 
   // Show on the first frame after hydration when no valid choice is stored: none yet,
-  // one made before the categories last changed, or one older than a year.
+  // one made before the categories last changed, or one older than six months.
   useEffect(() => {
+    // Cookies left over from a consent that no longer counts are removed straight away.
+    clearUnconsentedStorage();
     if (getStoredConsent()) return;
     const frame = requestAnimationFrame(() => setVisible(true));
     return () => cancelAnimationFrame(frame);
+  }, []);
+
+  // Answered in another tab: this tab's first-visit dialog is no longer needed.
+  useEffect(() => {
+    const onStorage = (event: StorageEvent) => {
+      if ((event.key === null || event.key === CONSENT_KEY) && !returnFocus.current && getStoredConsent()) setVisible(false);
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
   }, []);
 
   // Allow a "Cookie settings" control (e.g. in the footer) to reopen the banner
@@ -89,8 +100,8 @@ export function CookieConsent() {
       role="dialog"
       aria-label={t("title")}
     >
-      <div ref={dialogRef} tabIndex={-1} className="lift-2 mx-auto max-w-md rounded-[1.75rem] bg-surface ring-1 ring-line outline-none sm:me-0">
-        <div className="max-h-[75dvh] overflow-y-auto p-6">
+      <div ref={dialogRef} tabIndex={-1} className="lift-2 mx-auto flex max-h-[80dvh] max-w-md flex-col overflow-hidden rounded-[1.75rem] bg-surface ring-1 ring-line outline-none sm:me-0">
+        <div className="min-h-0 overflow-y-auto p-6 pb-2">
           <h2 className="text-[1.0625rem] font-medium text-ink">{t("title")}</h2>
           <p className="mt-2 text-[0.9375rem] leading-normal text-ink-2">
             {t(clarityEnabled || adsEnabled ? "descriptionTools" : "description")}{" "}
@@ -149,7 +160,10 @@ export function CookieConsent() {
             </div>
           )}
 
-          <div className="mt-5 grid grid-cols-2 gap-2.5">
+        </div>
+        {/* Outside the scrolling area, so both answers stay in view on small screens. */}
+        <div className="shrink-0 px-6 pb-6 pt-3">
+          <div className="grid grid-cols-2 gap-2.5">
             <button type="button" onClick={handleDecline} className="btn btn-ink min-h-11 cursor-pointer px-4 text-[0.9375rem]">
               {showDetails ? t("declineAll") : t("decline")}
             </button>

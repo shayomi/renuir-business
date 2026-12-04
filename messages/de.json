@@ -608,7 +608,7 @@
       "necessaryBody": "Wir speichern deine Datenschutzauswahl, damit sie bei weiteren Besuchen berücksichtigt wird.",
       "necessarySession": "Die öffentliche Produktwebsite bietet keine Anmeldung für dein Renuir-App-Konto und setzt dafür kein Sitzungscookie.",
       "necessaryLocale": "Die gewählte Sprache ist in der Seitenadresse erkennbar. Eine gespeicherte Sprachpräferenz kann dir helfen, beim nächsten Besuch dieselbe Sprache zu verwenden.",
-      "necessaryConsent": "Deine Datenschutzauswahl wird in deinem Browser gespeichert, bis du sie änderst oder die Websitedaten löschst.",
+      "necessaryConsent": "Deine Datenschutzauswahl wird höchstens 6 Monate in deinem Browser gespeichert, oder bis du sie änderst oder die Websitedaten löschst.",
       "analyticsTitle": "3. Analyse-Cookies",
       "analyticsBody": "Vercel Web Analytics wird erst nach deiner Zustimmung zur Analyse geladen. Es misst Seitenaufrufe und technische Besuchsdaten und verwendet laut Vercel keine Analyse-Cookies. Du kannst diese Analyse jederzeit über die Cookie-Einstellungen abschalten. Mit derselben Einwilligung nutzen wir außerdem Microsoft Clarity, das Cookies setzt und die Nutzung der Website aufzeichnet; siehe Abschnitt 5.",
       "functionalTitle": "4. Funktionale Cookies",
@@ -658,8 +658,6 @@
       "necessaryDesc": "Erforderlich für die Grundfunktionen der Website.",
       "analytics": "Analyse",
       "analyticsDesc": "Helfen uns zu verstehen, wie du die Website nutzt.",
-      "functional": "Funktional",
-      "functionalDesc": "Ermöglichen personalisierte Funktionen.",
       "alwaysOn": "Immer aktiv",
       "acceptAll": "Alle akzeptieren",
       "decline": "Ablehnen",
@@ -668,7 +666,7 @@
       "marketing": "Werbemessung",
       "marketingDesc": "Zeigt uns, ob unsere Google-Anzeigen zu App-Downloads führen.",
       "analyticsDescRecording": "Hilft uns zu verstehen, wie du die Website nutzt. Microsoft Clarity zeichnet dazu Klicks, Scrollen und Mausbewegungen unter einer pseudonymen Kennung auf. Außerdem zählen wir Seitenaufrufe mit Vercel Web Analytics.",
-      "descriptionTools": "Mit deiner Einwilligung nutzen wir Microsoft Clarity, um die Nutzung der Website zu analysieren, auch mit Aufzeichnungen von Klicks, Scrollen und Mausbewegungen, und Google Ads, um zu messen, ob unsere Anzeigen zu App-Downloads führen. Beide setzen Cookies, und Daten können in den USA verarbeitet werden. Du kannst ablehnen; die Website funktioniert genauso. Deine Auswahl kannst du jederzeit unter Cookie-Einstellungen im Footer ändern."
+      "descriptionTools": "Mit deiner Einwilligung nutzen wir Microsoft Clarity, um die Nutzung der Website zu analysieren, auch mit Aufzeichnungen von Klicks, Scrollen und Mausbewegungen, und Google Ads, um zu messen, ob unsere Anzeigen zu App-Downloads führen. Beide setzen Cookies, und Daten können in den USA verarbeitet werden. Microsoft und Google nutzen diese Daten auch für eigene Zwecke, einschließlich Werbung. Du kannst ablehnen; die Website funktioniert genauso. Deine Auswahl kannst du jederzeit unter Cookie-Einstellungen im Footer ändern."
     }
   },
   "downloads": {

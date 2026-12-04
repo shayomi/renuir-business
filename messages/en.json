@@ -608,7 +608,7 @@
       "necessaryBody": "We save your privacy choices so they can be respected on later visits.",
       "necessarySession": "The public product website does not provide sign-in to your Renuir app account and does not set a login-session cookie for it.",
       "necessaryLocale": "Your chosen language is reflected in the page address. A saved language preference can help keep the same language on later visits.",
-      "necessaryConsent": "Your privacy choices are saved in your browser until you change them or clear this website’s data.",
+      "necessaryConsent": "Your privacy choices are saved in your browser for at most 6 months, or until you change them or clear this website’s data.",
       "analyticsTitle": "3. Analytics Cookies",
       "analyticsBody": "Vercel Web Analytics loads only after you consent to analytics. It measures page views and technical visit information and, according to Vercel, does not use analytics cookies. You can disable this analytics at any time through Cookie Settings. With the same consent we also use Microsoft Clarity, which does set cookies and records how the site is used; see section 5.",
       "functionalTitle": "4. Functional Cookies",
@@ -658,8 +658,6 @@
       "necessaryDesc": "Required for the site to work properly.",
       "analytics": "Analytics",
       "analyticsDesc": "Help us understand how you use the site.",
-      "functional": "Functional",
-      "functionalDesc": "Enable personalized features.",
       "alwaysOn": "Always on",
       "acceptAll": "Accept all",
       "decline": "Decline",
@@ -668,7 +666,7 @@
       "marketing": "Advertising measurement",
       "marketingDesc": "Lets us see whether our Google ads lead to app downloads.",
       "analyticsDescRecording": "Helps us understand how you use the site. Microsoft Clarity records clicks, scrolling and mouse movement under a pseudonymous ID. We also count page views with Vercel Web Analytics.",
-      "descriptionTools": "With your consent we use Microsoft Clarity to analyse how the site is used, including recordings of clicks, scrolling and mouse movement, and Google Ads to measure whether our ads lead to app downloads. Both set cookies, and data may be processed in the United States. Declining is fine; the site works the same. You can change your choice at any time under Cookie settings in the footer."
+      "descriptionTools": "With your consent we use Microsoft Clarity to analyse how the site is used, including recordings of clicks, scrolling and mouse movement, and Google Ads to measure whether our ads lead to app downloads. Both set cookies, and data may be processed in the United States. Microsoft and Google also use this data for their own purposes, including advertising. Declining is fine; the site works the same. You can change your choice at any time under Cookie settings in the footer."
     }
   },
   "downloads": {

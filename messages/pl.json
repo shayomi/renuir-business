@@ -594,7 +594,7 @@
       "necessaryBody": "Zapisujemy Twoje wybory dotyczące prywatności, aby móc je uwzględnić przy kolejnych wizytach.",
       "necessarySession": "Publiczna strona produktu nie umożliwia logowania do konta w aplikacji Renuir i nie zapisuje w tym celu pliku cookie sesji.",
       "necessaryLocale": "Wybrany język jest widoczny w adresie strony. Zapisana preferencja języka może pomóc utrzymać ten sam język przy kolejnych wizytach.",
-      "necessaryConsent": "Twoje wybory dotyczące prywatności są zapisane w przeglądarce do czasu, aż je zmienisz lub usuniesz dane tej strony.",
+      "necessaryConsent": "Twoje wybory dotyczące prywatności są zapisane w przeglądarce najwyżej przez 6 miesięcy albo do czasu, aż je zmienisz lub usuniesz dane tej strony.",
       "analyticsTitle": "3. Analityczne pliki cookie",
       "analyticsBody": "Vercel Web Analytics jest wczytywane dopiero po wyrażeniu zgody na analitykę. Mierzy odsłony stron i techniczne informacje o wizycie i, według Vercel, nie używa analitycznych plików cookie. Możesz wyłączyć tę analitykę w każdej chwili w ustawieniach plików cookie. Na podstawie tej samej zgody korzystamy też z Microsoft Clarity, które zapisuje pliki cookie i nagrywa sposób korzystania ze strony; zobacz punkt 5.",
       "functionalTitle": "4. Funkcjonalne pliki cookie",
@@ -644,8 +644,6 @@
       "necessaryDesc": "Wymagane do prawidłowego działania strony.",
       "analytics": "Analityczne",
       "analyticsDesc": "Pomagają nam zrozumieć, jak korzystasz ze strony.",
-      "functional": "Funkcjonalne",
-      "functionalDesc": "Umożliwiają spersonalizowane funkcje.",
       "alwaysOn": "Zawsze aktywne",
       "acceptAll": "Zaakceptuj wszystkie",
       "decline": "Odrzuć",
@@ -654,7 +652,7 @@
       "marketing": "Pomiar reklam",
       "marketingDesc": "Pozwala nam sprawdzić, czy nasze reklamy Google prowadzą do pobrań aplikacji.",
       "analyticsDescRecording": "Pomaga nam zrozumieć, jak korzystasz ze strony. Microsoft Clarity nagrywa kliknięcia, przewijanie i ruchy myszy pod pseudonimowym identyfikatorem. Liczymy też odsłony stron za pomocą Vercel Web Analytics.",
-      "descriptionTools": "Za Twoją zgodą korzystamy z Microsoft Clarity, aby analizować sposób korzystania ze strony, w tym za pomocą nagrań kliknięć, przewijania i ruchów myszy, oraz z Google Ads, aby mierzyć, czy nasze reklamy prowadzą do pobrań aplikacji. Oba narzędzia zapisują pliki cookie, a dane mogą być przetwarzane w Stanach Zjednoczonych. Możesz odmówić; strona działa tak samo. Wybór możesz zmienić w każdej chwili w Ustawieniach plików cookie w stopce."
+      "descriptionTools": "Za Twoją zgodą korzystamy z Microsoft Clarity, aby analizować sposób korzystania ze strony, w tym za pomocą nagrań kliknięć, przewijania i ruchów myszy, oraz z Google Ads, aby mierzyć, czy nasze reklamy prowadzą do pobrań aplikacji. Oba narzędzia zapisują pliki cookie, a dane mogą być przetwarzane w Stanach Zjednoczonych. Microsoft i Google wykorzystują te dane także do własnych celów, w tym do reklamy. Możesz odmówić; strona działa tak samo. Wybór możesz zmienić w każdej chwili w Ustawieniach plików cookie w stopce."
     }
   },
   "downloads": {
